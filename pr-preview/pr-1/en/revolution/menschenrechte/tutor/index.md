@@ -84,6 +84,8 @@ On the curve the letters A, P, M and F show which level each character wishes fo
 >
 > – Parlamentarischer Rat, Basic Law, article 1 paragraph 1, 1949
 
+Picture: A painting: two tablets like law tablets with the articles of the declaration, above them an eye in a triangle and allegorical figures. Caption: Original: The Declaration of the Rights of Man and of the Citizen of 1789, painting (attributed to Jean-Jacques-François Le Barbier), Musée Carnavalet.
+
 - **Rights of Man and of the Citizen**: Rights granted in France in 1789 to all people from birth, but which then applied only to men.
 
 - **Basic Law**: The constitution of the Federal Republic of Germany of 1949. It begins with the basic rights.

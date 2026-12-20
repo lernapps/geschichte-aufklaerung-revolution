@@ -59,11 +59,11 @@ Interaktiv: Schaubild von Napoleons Kaiserreich. Napoleon ernennt den Senat und 
 
 Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember 1804 krönte sich Napoleon in Paris zum **Kaiser der Franzosen**. Er behielt Teile der Revolution: gleiche Rechte vor dem Gesetz und ein Gesetzbuch, den **Code civil**. Frauen stellte dieses Gesetzbuch aber schlechter. Außerdem führte Napoleon 1802 die Sklaverei in den französischen Kolonien wieder ein.
 
-Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Beide Bilder sind **Nachzeichnungen** (eigene Zeichnungen, heute gemacht) nach Motiven aus Gemälden und Darstellungen.
+Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
 
 Bild: Eine Zeichnung: Ein Papst steht links und hält eine Krone über einen knienden Mann mit Umhang. Bildunterschrift: Nachzeichnung (eigene Zeichnung): Der Papst krönt Karl den Großen im Jahr 800.
 
-Bild: Eine Zeichnung: Ein Mann steht in der Mitte und hält eine Krone über eine kniende Frau. Der Papst sitzt links und schaut zu. Bildunterschrift: Nachzeichnung (eigene Zeichnung) nach dem Motiv des Gemäldes „Die Krönung Napoleons“ von Jacques-Louis David (1806/07): Napoleon krönt Josephine im Beisein des Papstes. Die Kaiserkrone hatte er sich zuvor selbst aufgesetzt.
+Bild: Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte steht Napoleon und hält eine Krone über Josephine, die vor ihm kniet. Hinter ihm sitzt der Papst. Viele Gäste schauen zu. Bildunterschrift: Darstellung (Gemälde, Original): „Die Krönung Napoleons“ von Jacques-Louis David, 1805 bis 1807, Louvre. Napoleon krönt Josephine, die Kaiserkrone hatte er sich vorher selbst aufgesetzt.
 
 Der Unterschied: **800** setzte der Papst Karl die Krone auf. **1804** krönte sich Napoleon selbst, und der Papst sah zu.
 

@@ -59,11 +59,11 @@ Interactive: Diagram of Napoleon's Empire. Napoleon appoints the Senate and the 
 
 Compare with 1791 and 1793: again power lies with one man. In December 1804 Napoleon crowned himself in Paris **Emperor of the French**. He kept parts of the revolution: equal rights before the law and a law book, the **Code civil**. But this law book put women at a disadvantage. In 1802 Napoleon also reintroduced slavery in the French colonies.
 
-You can compare the coronation of 1804 with that of Charlemagne in the year 800. Both pictures are **redrawings** (own drawings, made today) after motifs of paintings and accounts.
+You can compare the coronation of 1804 with that of Charlemagne in the year 800. You see the painting of 1804 in the original. Napoleon had it painted to show himself this way. So it is a picture with a purpose.
 
 Picture: A drawing: a pope stands on the left and holds a crown above a kneeling man in a cloak. Caption: Redrawing (own drawing): the pope crowns Charlemagne in the year 800.
 
-Picture: A drawing: a man stands in the middle and holds a crown over a kneeling woman. The pope sits on the left and watches. Caption: Redrawing (own drawing) after the motif of the painting "The Coronation of Napoleon" by Jacques-Louis David (1806/07): Napoleon crowns Josephine in the presence of the pope. He had first put the imperial crown on himself.
+Picture: A large painting of a coronation in Notre-Dame: in the middle Napoleon stands and holds a crown above Josephine, who kneels before him. Behind him sits the pope. Many guests look on. Caption: Account (painting, original): "The Coronation of Napoleon" by Jacques-Louis David, 1805 to 1807, Louvre. Napoleon crowns Josephine; he had first put the imperial crown on himself.
 
 The difference: in **800** the pope put the crown on Charlemagne. In **1804** Napoleon crowned himself, and the pope watched.
 

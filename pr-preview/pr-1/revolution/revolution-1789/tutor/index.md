@@ -66,6 +66,8 @@ Quellenkärtchen zum Ballhausschwur:
 
 Der König ließ Soldaten um Paris ziehen. Die Menschen in Paris hatten Angst und waren hungrig. Am 14. Juli 1789 stürmten sie das Staatsgefängnis, die **Bastille**. Sie suchten Waffen und Pulver. In der Bastille waren nur sieben Gefangene. Die Bastille galt aber als Zeichen der Willkür des Königs. Der Sturm wurde zum Zeichen: Das Volk greift selbst ein.
 
+Bild: Ein Aquarell: Vor der Festung Bastille kämpfen Männer, Soldaten und Bürger, Rauch steigt auf. In der Mitte wird der Gouverneur festgenommen. Bildunterschrift: Original: „Sturm auf die Bastille“, Aquarell von Jean-Pierre Houël, 1789. Der Maler zeigt den 14. Juli aus seiner Sicht.
+
 - **Nationalversammlung**: Die Versammlung, zu der sich der Dritte Stand 1789 erklärte. Sie wollte für das ganze Volk sprechen und eine Verfassung schreiben.
 
 - **Bastille**: Ein altes Staatsgefängnis in Paris. Ihr Sturm am 14. Juli 1789 gilt als Beginn der Revolution auf der Straße.

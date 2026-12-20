@@ -66,6 +66,8 @@ Source card for the Tennis Court Oath:
 
 The king moved soldiers towards Paris. People in Paris were afraid and hungry. On 14 July 1789 they stormed the state prison, the **Bastille**. They were looking for weapons and powder. Only seven prisoners were inside. But the Bastille stood for the king's arbitrary rule. The storming became a sign: the people take action themselves.
 
+Picture: A watercolour: in front of the fortress Bastille men fight, soldiers and citizens, smoke rises. In the middle the governor is arrested. Caption: Original: "Storming of the Bastille", watercolour by Jean-Pierre Houël, 1789. The painter shows 14 July from his point of view.
+
 - **National Assembly**: The assembly that the Third Estate declared itself to be in 1789. It wanted to speak for the whole people and to write a constitution.
 
 - **Bastille**: An old state prison in Paris. Its storming on 14 July 1789 counts as the start of the revolution on the street.

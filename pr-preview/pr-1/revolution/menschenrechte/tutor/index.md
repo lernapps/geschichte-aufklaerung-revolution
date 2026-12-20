@@ -84,6 +84,8 @@ Auf der Kurve zeigen die Buchstaben A, P, M und B, welche Stufe sich jede Figur 
 >
 > – Parlamentarischer Rat, Grundgesetz, Artikel 1 Absatz 1, 1949
 
+Bild: Ein Gemälde: Zwei Tafeln wie Gesetzestafeln mit den Artikeln der Erklärung, darüber ein Auge in einem Dreieck und allegorische Figuren. Bildunterschrift: Original: Die Erklärung der Menschen- und Bürgerrechte von 1789, Gemälde (zugeschrieben Jean-Jacques-François Le Barbier), Musée Carnavalet.
+
 - **Menschen- und Bürgerrechte**: Rechte, die in Frankreich 1789 allen Menschen von Geburt an zugesprochen wurden, aber damals nur Männern galten.
 
 - **Grundgesetz**: Die Verfassung der Bundesrepublik Deutschland von 1949. Sie beginnt mit den Grundrechten.
