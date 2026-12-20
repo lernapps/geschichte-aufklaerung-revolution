@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Wiederholung: Reich und Kaiserkrönung."
+  en: "Recap: the Empire and the imperial coronation."
+recap:
+  - geschichte/heiliges-roemisches-reich
+  - geschichte/kaiserkroenung-800
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - **Entstehung des Heiligen Römischen Reiches:** Ich kann erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war. Das Reich war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser.
+        - **Kaiserkrönung im Jahr 800:** Ich kann erklären, warum Karl der Große im Jahr 800 vom Papst zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete. Der Papst setzte Karl die Krone auf.
+      en: |
+        Can you do this already?
+
+        - **Origin of the Holy Roman Empire:** I can explain how the Holy Roman Empire arose under Otto the Great and why it was linked to the emperorship. The Empire was an association of many principalities and cities under one emperor.
+        - **Imperial coronation in the year 800:** I can explain why Charlemagne was crowned emperor by the pope in the year 800 and what that meant for emperor and pope. The pope put the crown on Charlemagne.
+  - type: self-test
+    question:
+      de: Wer setzte Karl dem Großen im Jahr 800 die Kaiserkrone auf?
+      en: Who put the imperial crown on Charlemagne in the year 800?
+    options:
+      - text:
+          de: Der Papst
+          en: The pope
+        correct: true
+        info:
+          de: Leo III. krönte Karl in Rom.
+          en: Leo III crowned Charlemagne in Rome.
+      - text:
+          de: Karl selbst
+          en: Charlemagne himself
+        correct: false
+        info:
+          de: Das tat erst Napoleon im Jahr 1804.
+          en: Only Napoleon did that, in 1804.

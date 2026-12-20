@@ -289,3 +289,12 @@ blocks:
         explanation:
           de: Eine Karikatur übertreibt mit Absicht. Sie will überzeugen und ist darum eine Tradition, kein neutraler Bericht.
           en: A cartoon exaggerates on purpose. It wants to convince and is therefore intentional, not a neutral report.
+      - id: ursachen-tf
+        type: true-false
+        text:
+          de: "Wahr oder falsch: Der Dritte Stand war nur eine kleine Gruppe von Menschen."
+          en: "True or false: the Third Estate was only a small group of people."
+        answer: false
+        explanation:
+          de: Falsch. Zum Dritten Stand gehörten fast alle Menschen in Frankreich.
+          en: False. Almost all people in France belonged to the Third Estate.

@@ -248,3 +248,12 @@ blocks:
         explanation:
           de: Die vier teilen den Gedanken, dass Menschen frei sind und selbst denken dürfen. Jeder setzte einen eigenen Schwerpunkt.
           en: The four share the thought that people are free and may think for themselves. Each set his own focus.
+      - id: aufklaerung-tf
+        type: true-false
+        text:
+          de: "Wahr oder falsch: Nach der Aufklärung sollte man vor allem das glauben, was der König sagt."
+          en: "True or false: according to the Enlightenment one should above all believe what the king says."
+        answer: false
+        explanation:
+          de: "Falsch. Die Aufklärung sagt: Prüfe selbst mit deiner Vernunft."
+          en: "False. The Enlightenment says: test for yourself with your reason."

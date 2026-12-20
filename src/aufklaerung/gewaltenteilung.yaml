@@ -188,28 +188,28 @@ blocks:
                 de: kontrollieren
                 en: check
           texte:
-            satz:
+            satz: &id001
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
-            wegSatz:
+            wegSatz: &id002
               de: "{satz} (Nicht mehr seit {datum}.)"
               en: "{satz} (No longer since {datum}.)"
-            weg:
+            weg: &id003
               de: bis
               en: until
-            liste:
+            liste: &id004
               de: "Die Pfeile als Sätze:"
               en: "The arrows as sentences:"
-            volk:
+            volk: &id005
               de: Volk
               en: People
-            amt:
+            amt: &id006
               de: Amt
               en: Office
-            versammlung:
+            versammlung: &id007
               de: Versammlung
               en: Assembly
-            herrscher:
+            herrscher: &id008
               de: Herrscher
               en: Ruler
             titel:
@@ -220,18 +220,142 @@ blocks:
           en: Diagram of the separation of powers. The citizens elect parliament. Parliament checks the government. The courts check government and parliament.
       - type: text
         text:
-          de: |
-            Zum Vergleich: Im Absolutismus hatte der König alle drei Gewalten in einer Hand.
-
-            - **Gesetze machen:** im Absolutismus der König, bei der Gewaltenteilung das Parlament.
-            - **Gesetze ausführen:** im Absolutismus der König, bei der Gewaltenteilung die Regierung.
-            - **Recht sprechen:** im Absolutismus der König, bei der Gewaltenteilung unabhängige Gerichte.
-          en: |
-            For comparison: in absolutism the king held all three powers in one hand.
-
-            - **Making laws:** in absolutism the king, with separation of powers parliament.
-            - **Carrying out laws:** in absolutism the king, with separation of powers the government.
-            - **Giving judgement:** in absolutism the king, with separation of powers independent courts.
+          de: "Zum Vergleich: So sah der Absolutismus aus. Alle Strahlen laufen zum König in der Mitte. Er macht die Gesetze, führt sie aus und spricht Recht. Das Schaubild der Gewaltenteilung hat dagegen mehrere Zentren, die sich kontrollieren."
+          en: For comparison, this is what absolutism looked like. All rays lead to the king in the middle. He makes the laws, carries them out and gives judgement. The diagram of the separation of powers, by contrast, has several centres that check one another.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: koenig
+              art: herrscher
+              platz: mitte
+              name:
+                de: Ludwig XIV.
+                en: Louis XIV
+              zeile:
+                de: König von Frankreich
+                en: King of France
+              satzVon:
+                de: Der König
+                en: The king
+              satzNach:
+                de: den König
+                en: the king
+              satzDat:
+                de: dem König
+                en: the king
+            - id: minister
+              art: amt
+              platz: oben
+              name:
+                de: Minister
+                en: Ministers
+              zeile:
+                de: vom König ausgewählt
+                en: chosen by the king
+              satzVon:
+                de: Die Minister
+                en: The ministers
+              satzNach:
+                de: die Minister
+                en: the ministers
+              mehrzahl: true
+            - id: adel
+              art: versammlung
+              platz: links
+              name:
+                de: Adel
+                en: Nobility
+              zeile:
+                de: reiche Familien
+                en: rich families
+              satzVon:
+                de: Der Adel
+                en: The nobility
+              satzNach:
+                de: den Adel
+                en: the nobility
+              satzDat:
+                de: dem Adel
+                en: the nobility
+            - id: untertanen
+              art: volk
+              platz: rechts
+              name:
+                de: Untertanen
+                en: Subjects
+              zeile:
+                de: alle im Land
+                en: everyone in the country
+              satzVon:
+                de: Die Untertanen
+                en: The subjects
+              satzNach:
+                de: die Untertanen
+                en: the subjects
+              mehrzahl: true
+          pfeile:
+            - von: koenig
+              nach: minister
+              verb: ernennt
+            - von: minister
+              nach: koenig
+              verb: beraet
+            - von: adel
+              nach: koenig
+              verb: gehorcht
+            - von: untertanen
+              nach: koenig
+              verb: gehorcht
+            - von: untertanen
+              nach: koenig
+              verb: zahlt
+          verben:
+            - id: ernennt
+              text:
+                de: ernennt
+                en: appoints
+              mehr:
+                de: ernennen
+                en: appoint
+            - id: beraet
+              text:
+                de: berät
+                en: advises
+              mehr:
+                de: beraten
+                en: advise
+            - id: gehorcht
+              text:
+                de: gehorcht
+                en: obeys
+              mehr:
+                de: gehorchen
+                en: obey
+              dativ: true
+            - id: zahlt
+              text:
+                de: zahlt Steuern an
+                en: pays taxes to
+              mehr:
+                de: zahlen Steuern an
+                en: pay taxes to
+          texte:
+            satz: *id001
+            wegSatz: *id002
+            weg: *id003
+            liste: *id004
+            volk: *id005
+            amt: *id006
+            versammlung: *id007
+            herrscher: *id008
+            titel:
+              de: "Schaubild: Absolutismus (Sonne)"
+              en: "Diagram: absolutism (sun)"
+          form: sonne
+        nojs:
+          de: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Minister. Die Minister beraten den König. Adel und Untertanen gehorchen dem König. Die Untertanen zahlen Steuern an den König.
+          en: Diagram of absolutism in sun form. The king appoints the ministers. The ministers advise the king. Nobility and subjects obey the king. The subjects pay taxes to the king.
       - type: definition
         term:
           de: Gewaltenteilung

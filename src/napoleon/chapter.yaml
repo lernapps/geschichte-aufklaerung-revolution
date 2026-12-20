@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Napoleon verändert Europa
+  en: Napoleon changes Europe
+summary:
+  de: Napoleons Herrschaft, das Ende des Reiches und die Reformen.
+  en: Napoleon's rule, the end of the Empire and the reforms.
+pages:
+  - wiederholung
+  - napoleon
+  - ende-des-reiches
+  - reformen

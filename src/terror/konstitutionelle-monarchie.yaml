@@ -283,6 +283,9 @@ blocks:
               satzNach:
                 de: die Gesetzgebende Versammlung
                 en: the Legislative Assembly
+              satzDat:
+                de: der Gesetzgebenden Versammlung
+                en: the Legislative Assembly
             - id: koenig
               art: herrscher
               platz: oben
@@ -365,6 +368,7 @@ blocks:
               mehr:
                 de: gehorchen
                 en: obey
+              dativ: true
           texte:
             satz:
               de: "{von} {verb} {nach}."
