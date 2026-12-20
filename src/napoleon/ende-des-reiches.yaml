@@ -168,29 +168,29 @@ blocks:
           en: Why can the end of the Empire in 1806 not be traced back to Napoleon's force alone?
         options:
           - text:
-              de: Weil auch deutsche Fürsten das Reich verließen und im Rheinbund eigene Vorteile suchten.
-              en: Because German princes also left the Empire and sought their own advantages in the Confederation of the Rhine.
+              de: Weil auch deutsche Fürsten austraten und im Rheinbund Vorteile suchten.
+              en: Because German princes also left and sought advantages in the Confederation of the Rhine.
             correct: true
             info:
               de: Napoleon drängte, doch die Fürsten machten mit.
               en: Napoleon pressed, but the princes went along.
           - text:
-              de: Weil das Volk das Reich in einer Revolution stürzte.
-              en: Because the people overthrew the Empire in a revolution.
+              de: Weil das Volk im Reich in einer großen Revolution den Kaiser stürzte.
+              en: Because the people in the Empire overthrew the emperor in a great revolution.
             correct: false
             info:
               de: Es gab keine Revolution wie in Frankreich.
               en: There was no revolution as in France.
           - text:
-              de: Weil der Papst das Reich für beendet erklärte.
-              en: Because the pope declared the Empire ended.
+              de: Weil der Papst das Reich durch einen Beschluss für beendet erklärte.
+              en: Because the pope declared the Empire ended by a decree.
             correct: false
             info:
               de: Der Papst war nicht beteiligt.
               en: The pope was not involved.
           - text:
-              de: Weil Preußen das Reich in einem Krieg besiegte.
-              en: Because Prussia defeated the Empire in a war.
+              de: Weil Preußen das Reich in einem langen Krieg militärisch besiegte.
+              en: Because Prussia defeated the Empire militarily in a long war.
             correct: false
             info:
               de: Preußen wurde 1806 selbst von Napoleon besiegt.
@@ -235,29 +235,29 @@ blocks:
           en: 'A classmate says: "In 1806 Germany became a single state." Which answer with evidence is right?'
         options:
           - text:
-              de: Nein, es entstanden Rheinbund, Österreich und Preußen nebeneinander. Ein deutscher Staat kam erst 1871.
-              en: No, the Confederation of the Rhine, Austria and Prussia arose side by side. A German state only came in 1871.
+              de: Nein, Rheinbund, Österreich und Preußen standen nebeneinander. Ein deutscher Staat kam 1871.
+              en: No, the Confederation of the Rhine, Austria and Prussia stood side by side. A German state came in 1871.
             correct: true
             info:
               de: Die Karte zeigt mehrere Staaten statt eines Reiches.
               en: The map shows several states instead of one empire.
           - text:
-              de: Ja, denn der Rheinbund umfasste alle deutschen Länder.
-              en: Yes, because the Confederation of the Rhine included all German lands.
+              de: Ja, denn der Rheinbund umfasste damals alle deutschen Länder zusammen.
+              en: Yes, because the Confederation of the Rhine then included all German lands together.
             correct: false
             info:
               de: Österreich und Preußen waren nicht dabei.
               en: Austria and Prussia were not part of it.
           - text:
-              de: Ja, denn Napoleon wurde auch Kaiser von Deutschland.
-              en: Yes, because Napoleon also became emperor of Germany.
+              de: Ja, denn Napoleon wurde 1806 auch zum Kaiser von Deutschland gekrönt.
+              en: Yes, because Napoleon was also crowned emperor of Germany in 1806.
             correct: false
             info:
               de: Er wurde nie Kaiser von Deutschland.
               en: He never became emperor of Germany.
           - text:
-              de: Nein, denn das Reich bestand weiter und wurde nur umbenannt.
-              en: No, because the Empire continued and was only renamed.
+              de: Nein, denn das Reich bestand weiter und wurde nur anders benannt.
+              en: No, because the Empire continued and was only given another name.
             correct: false
             info:
               de: Es endete am 6. August 1806.

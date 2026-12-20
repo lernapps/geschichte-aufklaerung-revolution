@@ -180,8 +180,8 @@ blocks:
           en: Which answer to the key question is best justified?
         options:
           - text:
-              de: Lange Ursachen und ein plötzlicher Anlass führten zur Revolution. Sie nützte vor allem dem Dritten Stand, doch Frauen blieben außen vor.
-              en: Long causes and a sudden trigger led to the revolution. It helped mainly the Third Estate, yet women were left out.
+              de: Lange Ursachen und ein Anlass führten dazu. Sie nützte dem Dritten Stand, Frauen blieben außen vor.
+              en: Long causes and a trigger led to it. It helped the Third Estate, women were left out.
             correct: true
             info:
               de: Sie trennt Ursachen und Anlass und fragt, wem es nützte.

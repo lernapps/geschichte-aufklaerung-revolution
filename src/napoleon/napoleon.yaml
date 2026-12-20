@@ -640,29 +640,36 @@ blocks:
         type: single-choice
         text:
           de: "Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort ist am besten begründet?"
-          en: "Key question: Did Napoleon complete the revolution or end it?  Which answer is best justified?"
+          en: "Key question: Did Napoleon complete the revolution or end it? Which answer is best justified?"
         options:
           - text:
-              de: "Beides: Er sicherte Rechte wie die Gleichheit vor dem Gesetz, beendete aber Freiheit und Mitbestimmung."
-              en: "Both: he secured rights such as equality before the law but ended freedom and participation."
+              de: "Beides: Er sicherte die Gleichheit vor dem Gesetz, beendete aber die Mitbestimmung."
+              en: "Both: he secured equality before the law but ended participation."
             correct: true
             info:
               de: "Das nennt Belege auf beiden Seiten: Code civil und Kaisertum."
               en: "This names evidence on both sides: Code civil and Empire."
           - text:
-              de: Er vollendete sie, denn er wurde mächtig.
-              en: He completed it because he became powerful.
+              de: Er vollendete sie, denn er schützte die Freiheit der Presse und der Wahl.
+              en: He completed it, because he protected freedom of the press and of voting.
             correct: false
             info:
-              de: "Macht allein sagt nichts über die Ziele der Revolution: Freiheit und Gleichheit."
-              en: "Power alone says nothing about the aims of the revolution: freedom and equality."
+              de: "Das stimmt nicht: Wahlen und Presse waren gelenkt oder eingeschränkt."
+              en: "That is not right: elections and press were steered or restricted."
           - text:
-              de: Er beendete sie, denn er schaffte alle Gesetze ab.
-              en: He ended it because he abolished all laws.
+              de: Er beendete sie, denn er schaffte alle Gesetze der Revolution wieder ab.
+              en: He ended it, because he abolished all laws of the revolution again.
             correct: false
             info:
               de: Er behielt viele Gesetze und gab sogar ein neues Gesetzbuch.
               en: He kept many laws and even gave a new law book.
+          - text:
+              de: Er vollendete sie, denn er wurde mächtig und beendete die Unruhen.
+              en: He completed it, because he became powerful and ended the unrest.
+            correct: false
+            info:
+              de: Macht und Ruhe sagen nichts über die Ziele Freiheit und Gleichheit.
+              en: Power and calm say nothing about the aims of freedom and equality.
         explanation:
           de: "Eine gute Antwort wägt ab: Was blieb, was ging verloren?"
           en: "A good answer weighs up: what stayed, what was lost?"

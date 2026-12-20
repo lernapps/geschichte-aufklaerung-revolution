@@ -317,29 +317,29 @@ blocks:
           en: 'A classmate says: "The revolution happened only because bread was expensive." Which reply is best?'
         options:
           - text:
-              de: Das war der Anlass. Ohne Schulden, Ungleichheit und neue Ideen hätte er keine Revolution ausgelöst.
-              en: That was the trigger. Without debts, inequality and new ideas it would not have set off a revolution.
+              de: Das war der Anlass. Ohne die älteren Ursachen hätte er nichts ausgelöst.
+              en: That was the trigger. Without the older causes it would have set off nothing.
             correct: true
             info:
               de: So trennst du Anlass und Ursachen.
               en: This is how you separate trigger and causes.
           - text:
-              de: Stimmt, denn Hunger macht jeden Menschen zum Revolutionär.
-              en: True, because hunger turns every person into a revolutionary.
+              de: Stimmt, denn Hunger allein macht aus Menschen schnell Revolutionäre.
+              en: True, because hunger alone quickly turns people into revolutionaries.
             correct: false
             info:
               de: Hunger gab es oft, ohne dass eine Revolution folgte.
               en: Hunger was common without a revolution following.
           - text:
-              de: Falsch, denn Brot spielte gar keine Rolle.
-              en: Wrong, because bread played no role at all.
+              de: Falsch, denn der Brotpreis spielte bei der Revolution gar keine Rolle.
+              en: Wrong, because the price of bread played no role at all in the revolution.
             correct: false
             info:
               de: Der Brotpreis war der Anlass.
               en: The price of bread was the trigger.
           - text:
-              de: Stimmt, denn der König hat nur das Brot verteuert.
-              en: True, because the king alone made bread dear.
+              de: Stimmt, denn der König allein hatte das Brot absichtlich verteuert.
+              en: True, because the king alone had made bread dear on purpose.
             correct: false
             info:
               de: Die schlechte Ernte war der Grund für den Preis.
