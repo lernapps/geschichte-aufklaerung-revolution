@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Aufklärung
+  en: The Enlightenment
+summary:
+  de: Ideen, Gewaltenteilung und die amerikanische Unabhängigkeit.
+  en: Ideas, separation of powers and American independence.
+pages:
+  - wiederholung
+  - aufklaerung
+  - gewaltenteilung
+  - amerika

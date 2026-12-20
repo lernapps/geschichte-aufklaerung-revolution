@@ -1,0 +1,234 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Amerikanische Unabhängigkeit
+  en: American independence
+description:
+  de: Warum sich die Kolonien von England lösten und was die Unabhängigkeitserklärung von 1776 sagte.
+  en: Why the colonies broke away from England and what the Declaration of Independence of 1776 said.
+competencies:
+  - amerikanische-unabhaengigkeit
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Satz, der die Welt veränderte
+      en: A sentence that changed the world
+    blocks:
+      - type: text
+        text:
+          de: "Dreizehn Kolonien an der Ostküste Nordamerikas gehörten zum englischen Königreich. 1776 erklärten sie sich für unabhängig. Hier ein Satz aus ihrer Erklärung:"
+          en: "Thirteen colonies on the east coast of North America belonged to the English kingdom. In 1776 they declared their independence. Here is a sentence from their declaration:"
+      - type: quote
+        text:
+          de: "Wir halten diese Wahrheiten für selbstverständlich: dass alle Menschen gleich geschaffen sind und dass sie unveräußerliche Rechte haben, darunter Leben, Freiheit und das Streben nach Glück."
+          en: "We hold these truths to be self-evident: that all men are created equal and that they have unalienable rights, among them life, liberty and the pursuit of happiness."
+        origin:
+          author: Thomas Jefferson und andere
+          work:
+            de: Unabhängigkeitserklärung der Vereinigten Staaten
+            en: Declaration of Independence of the United States
+          year:
+            de: 4. Juli 1776
+            en: 4 July 1776
+        source:
+          de: Gekürzt; deutsch in eigener Übersetzung, englisch nach dem gemeinfreien Original
+          en: Shortened; German in own translation, English after the public-domain original
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Unabhängigkeitserklärung
+          en: Source card for the Declaration of Independence
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus der Erklärung der Kolonien
+              en: A sentence from the colonies' declaration
+          - - de: Wer?
+              en: Who?
+            - de: Thomas Jefferson schrieb den Text, ein Ausschuss und der Kongress änderten ihn
+              en: Thomas Jefferson wrote the text, a committee and Congress changed it
+          - - de: Wann?
+              en: When?
+            - de: 4. Juli 1776
+              en: 4 July 1776
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den englischen König, die Kolonisten und die Welt
+              en: For the English king, the colonists and the world
+          - - de: Warum?
+              en: Why?
+            - de: Sie wollten ihren Krieg gegen England rechtfertigen.
+              en: They wanted to justify their war against England.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, um zu überzeugen"
+              en: "Intentional: written on purpose to convince"
+  - type: section
+    id: erklaerung
+    title:
+      de: Vom Streit um Steuern zum Krieg
+      en: From a quarrel about taxes to war
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Warum lösten sich die Kolonien von England?** England hatte nach einem großen Krieg hohe Schulden. Es verlangte neue Steuern von den Kolonisten, zum Beispiel auf Papier und Tee. Die Kolonisten durften aber im Parlament in London nicht mitbestimmen. Sie riefen: „Keine Steuern ohne Vertretung!“ 1773 warfen Kolonisten in Boston Tee ins Hafenbecken, die **Boston Tea Party**. England reagierte hart. 1775 begann der Krieg.
+
+            Die Kolonisten beriefen sich auf die **Aufklärung**: Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. 1776 erklärten sie sich unabhängig. Frankreich half ihnen im Krieg. 1783 erkannte England die **Vereinigten Staaten von Amerika** an.
+
+            Die Verfassung von 1787 setzte Montesquieus Idee um: Der **Kongress** macht die Gesetze, der **Präsident** führt sie aus, und ein **Oberstes Gericht** wacht über das Recht.
+          en: |
+            **Why did the colonies break away from England?** After a big war England had large debts. It demanded new taxes from the colonists, for example on paper and tea. But the colonists had no say in the parliament in London. They shouted: "No taxation without representation!" In 1773 colonists in Boston threw tea into the harbour, the **Boston Tea Party**. England reacted harshly. In 1775 the war began.
+
+            The colonists relied on the **Enlightenment**: all people are free and equal, and a government needs the consent of the people. In 1776 they declared themselves independent. France helped them in the war. In 1783 England recognised the **United States of America**.
+
+            The constitution of 1787 put Montesquieu's idea into practice: **Congress** makes the laws, the **president** carries them out, and a **Supreme Court** watches over the law.
+      - type: text
+        text:
+          de: Aber „alle Menschen“ galt damals nicht für alle. Sklavinnen und Sklaven blieben unfrei, Frauen und die Ureinwohner waren ohne Rechte. Das gehört zur ganzen Geschichte dazu.
+          en: But "all men" did not apply to everyone then. Enslaved people stayed unfree, and women and the native peoples were without rights. That belongs to the whole story.
+      - type: definition
+        term:
+          de: Unabhängigkeitserklärung
+          en: Declaration of Independence
+        explanation:
+          de: Der Text von 1776, in dem sich die 13 Kolonien von England lossagten und Rechte aller Menschen nannten.
+          en: The text of 1776 in which the 13 colonies broke from England and named the rights of all people.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: amerika-reihenfolge
+        type: ordering
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge. Das früheste kommt zuerst.
+          en: Put the events in the right order. The earliest comes first.
+        items:
+          - de: England verlangt neue Steuern von den Kolonien
+            en: England demands new taxes from the colonies
+          - de: Die Boston Tea Party
+            en: The Boston Tea Party
+          - de: Die Unabhängigkeitserklärung
+            en: The Declaration of Independence
+          - de: England erkennt die Vereinigten Staaten an
+            en: England recognises the United States
+          - de: Die Verfassung der Vereinigten Staaten
+            en: The constitution of the United States
+        explanation:
+          de: Steuern ab 1765, Tea Party 1773, Erklärung 1776, Frieden 1783, Verfassung 1787.
+          en: Taxes from 1765, Tea Party 1773, declaration 1776, peace 1783, constitution 1787.
+      - id: amerika-gruende
+        type: multiple-choice
+        text:
+          de: Warum wollten sich die Kolonisten von England lösen? Wähle alle richtigen Gründe.
+          en: Why did the colonists want to break away from England? Choose all correct reasons.
+        options:
+          - text:
+              de: Sie sollten Steuern zahlen, ohne im Parlament mitzubestimmen.
+              en: They were to pay taxes without having a say in parliament.
+            correct: true
+            info:
+              de: Das war der Hauptstreit.
+              en: That was the main quarrel.
+          - text:
+              de: Sie beriefen sich auf Rechte, die allen Menschen zustehen.
+              en: They relied on rights that belong to all people.
+            correct: true
+            info:
+              de: Der Gedanke kam aus der Aufklärung.
+              en: The thought came from the Enlightenment.
+          - text:
+              de: Sie wollten zu Frankreich gehören.
+              en: They wanted to belong to France.
+            correct: false
+            info:
+              de: Sie wollten selbst regieren. Frankreich war nur Helfer im Krieg.
+              en: They wanted to govern themselves. France was only a helper in the war.
+        explanation:
+          de: Der Streit begann mit Steuern. Gewonnen haben die Kolonisten auch mit den Ideen der Aufklärung.
+          en: The quarrel began with taxes. The colonists also won with the ideas of the Enlightenment.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage
+      en: Judgement on the key question
+    blocks:
+      - type: text
+        text:
+          de: Am Anfang stand die **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die Macht der Könige in Frage, und was wollten sie stattdessen?
+          en: At the start stood the **key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
+      - id: urteil-kapitel-1
+        type: single-choice
+        text:
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best justified?
+        options:
+          - text:
+              de: Sie hielten alle Menschen für frei und gleich. Darum wollten sie die Macht begrenzen und auf mehrere Gruppen verteilen.
+              en: They saw all people as free and equal. So they wanted to limit power and divide it among several groups.
+            correct: true
+            info:
+              de: Das verbindet die Idee der Menschenrechte mit der Gewaltenteilung.
+              en: This links the idea of human rights with the separation of powers.
+          - text:
+              de: Sie mochten keine Könige und wollten Krieg.
+              en: They did not like kings and wanted war.
+            correct: false
+            info:
+              de: Das ist keine Begründung aus ihren Schriften.
+              en: That is not a reason from their writings.
+          - text:
+              de: Sie wollten, dass der König mehr Macht bekommt.
+              en: They wanted the king to get more power.
+            correct: false
+            info:
+              de: Das Gegenteil ist richtig.
+              en: The opposite is right.
+        explanation:
+          de: Die Aufklärung begründete Freiheit, Gleichheit und die Teilung der Macht mit der Vernunft.
+          en: The Enlightenment justified freedom, equality and the division of power with reason.
+      - id: belege-kapitel-1
+        type: multiple-choice
+        text:
+          de: Welche Belege stützen die Antwort „Die Macht soll begrenzt werden“? Wähle alle.
+          en: Which pieces of evidence support the answer "Power should be limited"? Choose all.
+        options:
+          - text:
+              de: "Montesquieu: Macht soll der Macht Grenzen setzen."
+              en: "Montesquieu: power should set limits to power."
+            correct: true
+            info:
+              de: Das sagt es fast wörtlich.
+              en: It says that almost word for word.
+          - text:
+              de: "Kant: Habe Mut, dich deines eigenen Verstandes zu bedienen."
+              en: "Kant: Have the courage to use your own reason."
+            correct: true
+            info:
+              de: Wer selbst denkt, folgt Herrschern nicht blind.
+              en: Whoever thinks for themselves does not follow rulers blindly.
+          - text:
+              de: Die Amerikaner gaben ihrem Staat eine Verfassung mit drei Gewalten.
+              en: The Americans gave their state a constitution with three powers.
+            correct: true
+            info:
+              de: Hier wurde die Idee zum ersten Mal in einem großen Staat umgesetzt.
+              en: Here the idea was put into practice for the first time in a large state.
+          - text:
+              de: Der König von England erhöhte die Steuern.
+              en: The king of England raised the taxes.
+            correct: false
+            info:
+              de: Das ist ein Anlass des Streits, aber kein Beleg für den Gedanken der Machtbegrenzung.
+              en: That is a trigger of the quarrel but no evidence for the thought of limiting power.
+        explanation:
+          de: Gute Belege zeigen den Gedanken in Quellen und Taten.
+          en: Good evidence shows the thought in sources and deeds.

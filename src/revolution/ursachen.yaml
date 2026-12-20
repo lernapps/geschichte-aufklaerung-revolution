@@ -112,6 +112,7 @@ blocks:
         source:
           de: eigene Zeichnung
           en: own drawing
+        author: Oliver Jägle
         licence: CC-BY-4.0
         labels:
           - marker: ▲
@@ -159,6 +160,7 @@ blocks:
         source:
           de: eigene Zeichnung
           en: own drawing
+        author: Oliver Jägle
         licence: CC-BY-4.0
       - type: table
         caption:

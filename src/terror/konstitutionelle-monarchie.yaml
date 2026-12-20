@@ -1,0 +1,662 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Konstitutionelle Monarchie
+  en: Constitutional monarchy
+description:
+  de: "Die Verfassung von 1791: Der König bleibt, aber seine Macht ist begrenzt."
+  en: "The constitution of 1791: the king stays, but his power is limited."
+competencies:
+  - konstitutionelle-monarchie
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage
+      en: Key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage:** Warum wurde die Revolution radikaler, und für wen war sie gut?
+
+            Nach 1789 wollte die Nationalversammlung eine Ordnung, die hält. Dafür schrieb sie eine **Verfassung**, also ein Grundgesetz des Staates. Du schätzt wieder, wie radikal dieser Schritt war.
+          en: |
+            **Key question:** Why did the revolution become more radical, and who was it good for?
+
+            After 1789 the National Assembly wanted an order that lasts. For this it wrote a **constitution**, a basic law of the state. You estimate again how radical this step was.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1791
+            bis: 1794
+            name:
+              de: 1791 bis 1794
+              en: 1791 to 1794
+          frueher:
+            - name:
+                de: Absolutismus
+                en: Absolutism
+              jahr: 1661
+            - name:
+                de: Revolution beginnt
+                en: Revolution begins
+              jahr: 1789
+          ereignisse:
+            - name:
+                de: Verfassung
+                en: Constitution
+              jahr: 1791
+            - name:
+                de: Schreckensherrschaft
+                en: Reign of Terror
+              jahr: 1793
+          texte:
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: large timeline"
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
+            satz:
+              de: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1791 bis 1794 mit der Verfassung von 1791 und der Schreckensherrschaft 1793. Davor liegt der Beginn der Revolution 1789.
+              en: Timeline of modern times. Marked are the years 1791 to 1794 with the constitution of 1791 and the Reign of Terror in 1793. Before it comes the start of the revolution in 1789.
+        nojs:
+          de: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1791 bis 1794 mit der Verfassung von 1791 und der Schreckensherrschaft 1793. Davor liegt der Beginn der Revolution 1789.
+          en: Timeline of modern times. Marked are the years 1791 to 1794 with the constitution of 1791 and the Reign of Terror in 1793. Before it comes the start of the revolution in 1789.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+            - jahr: 1789
+              name:
+                de: Menschenrechte
+                en: Declaration of Rights
+              stufe: 2
+          offen:
+            jahr: 1791
+            name:
+              de: Verfassung
+              en: Constitution
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
+          texte:
+            titel: &id001
+              de: Revolutionskurve
+              en: Revolution curve
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 3 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 3 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 3 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2). Als Nächstes folgt: 1791 Verfassung."
+          en: "Curve of the revolution with 3 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2). Next comes: 1791 Constitution."
+  - type: section
+    id: erklaerung
+    title:
+      de: Ein König mit Grenzen
+      en: A king with limits
+    blocks:
+      - type: text
+        text:
+          de: Am 3. September 1791 trat die Verfassung in Kraft. Frankreich blieb ein Königreich, aber der König war an die Verfassung gebunden. Man nennt das **konstitutionelle Monarchie**. Das Schaubild zeigt, wer was bestimmte.
+          en: On 3 September 1791 the constitution came into force. France stayed a kingdom, but the king was bound by the constitution. This is called a **constitutional monarchy**. The diagram shows who decided what.
+      - type: quote
+        text:
+          de: Alle Gewalt geht von der Nation aus. Die Nation kann sie nur durch Vertreter ausüben.
+          en: All power comes from the nation. The nation can only exercise it through representatives.
+        origin:
+          author: Nationalversammlung
+          work:
+            de: Verfassung von 1791, Titel 3, Artikel 2
+            en: Constitution of 1791, title 3, article 2
+          year:
+            de: "1791"
+            en: "1791"
+        source:
+          de: Gekürzt, eigene Übersetzung aus dem Französischen
+          en: Shortened, own translation from the French
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Verfassung
+          en: Source card for the constitution
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Artikel der Verfassung
+              en: An article of the constitution
+          - - de: Wer?
+              en: Who?
+            - de: Die Nationalversammlung, Männer aus dem Dritten Stand und dem Adel
+              en: The National Assembly, men from the Third Estate and the nobility
+          - - de: Wann?
+              en: When?
+            - de: "1791"
+              en: "1791"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für ganz Frankreich, auch für den König
+              en: For all France, also for the king
+          - - de: Warum?
+              en: Why?
+            - de: Sie wollten die Macht regeln und den Staat ordnen.
+              en: They wanted to regulate power and put the state in order.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, um Regeln festzulegen"
+              en: "Intentional: written on purpose to fix rules"
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: buerger
+              art: volk
+              platz: unten
+              name:
+                de: Aktivbürger
+                en: Active citizens
+              zeile:
+                de: Männer mit Steuern
+                en: men who pay taxes
+              satzVon:
+                de: Die Aktivbürger
+                en: The active citizens
+              satzNach:
+                de: die Aktivbürger
+                en: the active citizens
+              mehrzahl: true
+            - id: versammlung
+              art: versammlung
+              platz: links
+              name:
+                de: Gesetzgebende Versammlung
+                en: Legislative Assembly
+              zeile:
+                de: macht die Gesetze
+                en: makes the laws
+              satzVon:
+                de: Die Gesetzgebende Versammlung
+                en: The Legislative Assembly
+              satzNach:
+                de: die Gesetzgebende Versammlung
+                en: the Legislative Assembly
+            - id: koenig
+              art: herrscher
+              platz: oben
+              name:
+                de: König
+                en: King
+              zeile:
+                de: bleibt im Amt, kann Gesetze aufhalten
+                en: stays in office, can delay laws
+              satzVon:
+                de: Der König
+                en: The king
+              satzNach:
+                de: den König
+                en: the king
+            - id: minister
+              art: amt
+              platz: rechts
+              name:
+                de: Minister
+                en: Ministers
+              zeile:
+                de: führen die Gesetze aus
+                en: carry out the laws
+              satzVon:
+                de: Die Minister
+                en: The ministers
+              satzNach:
+                de: die Minister
+                en: the ministers
+              mehrzahl: true
+            - id: gerichte
+              art: amt
+              platz: unten-rechts
+              name:
+                de: Richter
+                en: Judges
+              zeile:
+                de: gewählt, sprechen Recht
+                en: elected, give judgement
+              satzVon:
+                de: Die Richter
+                en: The judges
+              satzNach:
+                de: die Richter
+                en: the judges
+              mehrzahl: true
+          pfeile:
+            - von: buerger
+              nach: versammlung
+              verb: waehlt
+            - von: buerger
+              nach: gerichte
+              verb: waehlt
+            - von: koenig
+              nach: minister
+              verb: ernennt
+            - von: minister
+              nach: versammlung
+              verb: gehorcht
+          verben:
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+            - id: ernennt
+              text:
+                de: ernennt
+                en: appoints
+              mehr:
+                de: ernennen
+                en: appoint
+            - id: gehorcht
+              text:
+                de: gehorcht
+                en: obeys
+              mehr:
+                de: gehorchen
+                en: obey
+          texte:
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+            weg:
+              de: bis
+              en: until
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
+            titel:
+              de: "Schaubild: Verfassung von 1791"
+              en: "Diagram: constitution of 1791"
+        nojs:
+          de: Schaubild der Verfassung von 1791. Die Aktivbürger wählen die Gesetzgebende Versammlung und die Richter. Der König ernennt die Minister. Die Minister gehorchen der Versammlung.
+          en: Diagram of the constitution of 1791. The active citizens elect the Legislative Assembly and the judges. The king appoints the ministers. The ministers obey the Assembly.
+      - type: text
+        text:
+          de: "Das Schaubild sieht aus wie die Gewaltenteilung von Montesquieu. Aber es gibt Unterschiede: Nur **Aktivbürger** durften wählen, das waren Männer, die genug Steuern zahlten. Frauen und Arme, die **Passivbürger**, waren ausgeschlossen. Der König konnte Gesetze für eine Zeit aufhalten (das **Veto**). Im Juni 1791 floh er aus Paris, wurde aber erkannt und zurückgebracht. Danach misstrauten viele ihm."
+          en: "The diagram looks like Montesquieu's separation of powers. But there are differences: only **active citizens** could vote, men who paid enough taxes. Women and the poor, the **passive citizens**, were excluded. The king could hold up laws for a time (the **veto**). In June 1791 he fled Paris but was recognised and brought back. After that many distrusted him."
+      - type: definition
+        term:
+          de: konstitutionelle Monarchie
+          en: Constitutional monarchy
+        explanation:
+          de: Ein König regiert, aber die Verfassung begrenzt seine Macht.
+          en: A king rules, but a constitution limits his power.
+      - type: definition
+        term:
+          de: Aktivbürger
+          en: Active citizens
+        explanation:
+          de: 1791 die Männer, die genug Steuern zahlten und deshalb wählen durften.
+          en: In 1791 the men who paid enough taxes and therefore were allowed to vote.
+      - type: definition
+        term:
+          de: Veto
+          en: Veto
+        explanation:
+          de: Das Recht, einen Beschluss aufzuhalten. Der König konnte 1791 Gesetze eine Zeit lang aufhalten.
+          en: The right to hold up a decision. In 1791 the king could hold up laws for a time.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: koenig-1791
+        type: single-choice
+        text:
+          de: Was konnte der König nach der Verfassung von 1791?
+          en: What could the king do under the constitution of 1791?
+        options:
+          - text:
+              de: Er ernannte die Minister und konnte Gesetze eine Zeit aufhalten, aber nicht allein bestimmen.
+              en: He appointed the ministers and could hold up laws for a time but not decide alone.
+            correct: true
+            info:
+              de: "So ist die Macht geteilt: Der König ist nicht mehr absolut."
+              en: "That is how power is divided: the king is no longer absolute."
+          - text:
+              de: Er bestimmte weiter alles allein.
+              en: He still decided everything alone.
+            correct: false
+            info:
+              de: Das war im Absolutismus so, nicht mehr 1791.
+              en: That was so in absolutism, not any more in 1791.
+          - text:
+              de: Er hatte gar keine Rechte mehr.
+              en: He had no rights at all any more.
+            correct: false
+            info:
+              de: Er blieb König mit begrenzten Rechten.
+              en: He stayed king with limited rights.
+        explanation:
+          de: Eine konstitutionelle Monarchie lässt den König im Amt, aber an die Verfassung gebunden.
+          en: A constitutional monarchy keeps the king in office, but bound by the constitution.
+      - id: verfassung-vergleich
+        type: matching
+        text:
+          de: "Ordne zu: Welche Ordnung passt zu welcher Beschreibung?"
+          en: "Match: which order fits which description?"
+        pairs:
+          - left:
+              de: Absolutismus
+              en: Absolutism
+            right:
+              de: Der König macht die Gesetze, führt sie aus und spricht Recht.
+              en: The king makes the laws, carries them out and gives judgement.
+          - left:
+              de: Konstitutionelle Monarchie 1791
+              en: Constitutional monarchy 1791
+            right:
+              de: Eine gewählte Versammlung macht die Gesetze, der König bleibt im Amt.
+              en: An elected assembly makes the laws, the king stays in office.
+        explanation:
+          de: Die Verfassung verteilt die Macht neu. Der König bleibt, aber nicht allein.
+          en: The constitution divides power anew. The king stays, but not alone.
+        distractors:
+          - de: Das Volk hat keine Rechte.
+            en: The people have no rights.
+      - id: hoehe-verfassung
+        type: multiple-choice
+        text:
+          de: Auf der Kurve steht der Sturm auf die Bastille bei „entschlossen“, die Menschenrechte bei „reformfreudig“. Die Verfassung von 1791 behält den König und ordnet die Macht. Welche Stufen passen für die Verfassung? Wähle alle, die du begründen kannst.
+          en: On the curve the storming of the Bastille stands at "determined", the human rights at "reform-minded". The constitution of 1791 keeps the king and orders power. Which levels fit the constitution? Choose all you can justify.
+        options:
+          - text:
+              de: "Stufe 1: gemäßigt"
+              en: "Level 1: moderate"
+            correct: true
+            info:
+              de: Der König bleibt, die Revolution beruhigt sich und ordnet.
+              en: The king stays, the revolution calms down and orders things.
+          - text:
+              de: "Stufe 2: reformfreudig"
+              en: "Level 2: reform-minded"
+            correct: true
+            info:
+              de: Es sind große Änderungen, aber auf Ordnung ausgelegt.
+              en: They are big changes, but aimed at order.
+          - text:
+              de: "Stufe 3: entschlossen"
+              en: "Level 3: determined"
+            correct: false
+            info:
+              de: Der Wille zum Umbruch ist schon kleiner geworden.
+              en: The will to upheaval has already become smaller.
+          - text:
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
+            correct: false
+            info:
+              de: Es gibt keine Härte in dieser Verfassung.
+              en: There is no harshness in this constitution.
+          - text:
+              de: "Stufe 5: radikal"
+              en: "Level 5: radical"
+            correct: false
+            info:
+              de: "Das war das Gegenteil: Man wollte die Revolution beenden."
+              en: "That was the opposite: people wanted to end the revolution."
+        explanation:
+          de: Hier erreicht die Revolution ihren ruhigsten Punkt.
+          en: Here the revolution reaches its calmest point.
+      - id: grund-verfassung
+        type: single-choice
+        text:
+          de: Warum steht die Verfassung von 1791 tief auf der Kurve?
+          en: Why does the constitution of 1791 stand low on the curve?
+        options:
+          - text:
+              de: Sie wollte die Revolution mit einer festen Ordnung beenden und ließ den König im Amt.
+              en: It wanted to end the revolution with a firm order and left the king in office.
+            correct: true
+            info:
+              de: Das ist der Grund für die niedrige Stufe.
+              en: That is the reason for the low level.
+          - text:
+              de: Sie schaffte alle Vorrechte nicht ab.
+              en: It did not abolish any privileges.
+            correct: false
+            info:
+              de: "Doch: Die Vorrechte der Stände fielen schon 1789."
+              en: "Yes it did: the privileges of the estates fell already in 1789."
+          - text:
+              de: Sie gab allen Menschen das Wahlrecht.
+              en: It gave all people the right to vote.
+            correct: false
+            info:
+              de: Frauen und Passivbürger waren ausgeschlossen.
+              en: Women and passive citizens were excluded.
+        explanation:
+          de: "Eine ruhige Stufe heißt: Man wollte ordnen und halten, nicht umwerfen."
+          en: "A calm level means: people wanted to order and keep, not overthrow."
+  - type: section
+    id: ausblick
+    title:
+      de: Die Kurve wächst
+      en: The curve grows
+    blocks:
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+            - jahr: 1789
+              name:
+                de: Menschenrechte
+                en: Declaration of Rights
+              stufe: 2
+            - jahr: 1791
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 1
+          offen:
+            jahr: 1792
+            name:
+              de: Sturz des Königs
+              en: Fall of the king
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+                - 2
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+                - 2
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+                - 3
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
+                - 3
+          texte:
+            titel: *id001
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 4 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 4 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 4 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1). Als Nächstes folgt: 1792 Sturz des Königs."
+          en: "Curve of the revolution with 4 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2); 1791 Constitution: moderate (1). Next comes: 1792 Fall of the king."

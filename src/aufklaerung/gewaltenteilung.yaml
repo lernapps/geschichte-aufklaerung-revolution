@@ -1,0 +1,304 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gewaltenteilung
+  en: Separation of powers
+description:
+  de: "Montesquieus Idee: Die Macht im Staat wird geteilt. Das erste Verfassungsschaubild."
+  en: "Montesquieu's idea: power in the state is divided. The first constitution diagram."
+competencies:
+  - gewaltenteilung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Vergleich
+      en: A comparison
+    blocks:
+      - type: text
+        text:
+          de: "Im Absolutismus liegt alle Macht bei einem Mann, dem König. Was ist daran gefährlich? Montesquieu, ein französischer Denker, schrieb 1748 über diese Gefahr:"
+          en: "In absolutism all power lies with one man, the king. What is dangerous about that? Montesquieu, a French thinker, wrote about this danger in 1748:"
+      - type: quote
+        text:
+          de: Damit man die Macht nicht missbrauchen kann, muss durch die Ordnung der Dinge die Macht der Macht Grenzen setzen.
+          en: So that power cannot be abused, the order of things must make power set limits to power.
+        origin:
+          author: Montesquieu
+          work:
+            de: Vom Geist der Gesetze (Buch 11, Kapitel 4)
+            en: The Spirit of the Laws (book 11, chapter 4)
+          year:
+            de: "1748"
+            en: "1748"
+        source:
+          de: Eigene Übersetzung aus dem Französischen
+          en: Own translation from the French
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Montesquieu
+          en: Source card for Montesquieu
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einem Buch über Staat und Gesetze
+              en: A sentence from a book about state and laws
+          - - de: Wer?
+              en: Who?
+            - de: Montesquieu, französischer Richter und Denker
+              en: Montesquieu, French judge and thinker
+          - - de: Wann?
+              en: When?
+            - de: "1748"
+              en: "1748"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gebildete Leserinnen und Leser in Europa
+              en: For educated readers in Europe
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte zeigen, wie ein Staat die Freiheit schützt.
+              en: He wanted to show how a state protects freedom.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, um zu überzeugen"
+              en: "Intentional: written on purpose to convince"
+  - type: section
+    id: erklaerung
+    title:
+      de: Drei Gewalten, ein Schaubild
+      en: Three powers, one diagram
+    blocks:
+      - type: text
+        text:
+          de: |
+            Montesquieus Lösung heißt **Gewaltenteilung**: Die Macht im Staat wird auf drei Gruppen verteilt, die sich gegenseitig kontrollieren.
+
+            - Die **Gesetzgebung** macht die Gesetze. Das ist das Parlament, das das Volk wählt.
+            - Die **Regierung** führt die Gesetze aus. Im Beispiel unten ist das der König mit seinen Ministern.
+            - Die **Gerichte** sprechen Recht. Sie sind unabhängig und folgen nur den Gesetzen.
+
+            So kann keiner allein alles bestimmen. Das Schaubild zeigt, wer wen wählt und kontrolliert.
+          en: |
+            Montesquieu's solution is called **separation of powers**: power in the state is spread over three groups that check one another.
+
+            - The **legislature** makes the laws. That is parliament, which the people elect.
+            - The **government** carries out the laws. In the example below this is the king with his ministers.
+            - The **courts** give judgement. They are independent and follow only the laws.
+
+            So no one can decide everything alone. The diagram shows who elects and checks whom.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: volk
+              art: volk
+              platz: unten
+              name:
+                de: Bürger
+                en: Citizens
+              zeile:
+                de: wählen das Parlament
+                en: elect parliament
+              satzVon:
+                de: Die Bürger
+                en: The citizens
+              satzNach:
+                de: die Bürger
+                en: the citizens
+              mehrzahl: true
+            - id: parlament
+              art: versammlung
+              platz: links
+              name:
+                de: Parlament
+                en: Parliament
+              zeile:
+                de: macht die Gesetze
+                en: makes the laws
+              satzVon:
+                de: Das Parlament
+                en: Parliament
+              satzNach:
+                de: das Parlament
+                en: parliament
+            - id: regierung
+              art: amt
+              platz: rechts
+              name:
+                de: Regierung
+                en: Government
+              zeile:
+                de: führt die Gesetze aus
+                en: carries out the laws
+              satzVon:
+                de: Die Regierung
+                en: The government
+              satzNach:
+                de: die Regierung
+                en: the government
+            - id: gerichte
+              art: amt
+              platz: oben
+              name:
+                de: Gerichte
+                en: Courts
+              zeile:
+                de: sprechen Recht
+                en: give judgement
+              satzVon:
+                de: Die Gerichte
+                en: The courts
+              satzNach:
+                de: die Gerichte
+                en: the courts
+              mehrzahl: true
+          pfeile:
+            - von: volk
+              nach: parlament
+              verb: waehlt
+            - von: parlament
+              nach: regierung
+              verb: kontrolliert
+            - von: gerichte
+              nach: regierung
+              verb: kontrolliert
+            - von: gerichte
+              nach: parlament
+              verb: kontrolliert
+          verben:
+            - id: waehlt
+              text:
+                de: wählt
+                en: elects
+              mehr:
+                de: wählen
+                en: elect
+            - id: kontrolliert
+              text:
+                de: kontrolliert
+                en: checks
+              mehr:
+                de: kontrollieren
+                en: check
+          texte:
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+            weg:
+              de: bis
+              en: until
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
+            titel:
+              de: "Schaubild: Gewaltenteilung nach Montesquieu"
+              en: "Diagram: separation of powers after Montesquieu"
+        nojs:
+          de: Schaubild der Gewaltenteilung. Die Bürger wählen das Parlament. Das Parlament kontrolliert die Regierung. Die Gerichte kontrollieren Regierung und Parlament.
+          en: Diagram of the separation of powers. The citizens elect parliament. Parliament checks the government. The courts check government and parliament.
+      - type: text
+        text:
+          de: |
+            Zum Vergleich: Im Absolutismus hatte der König alle drei Gewalten in einer Hand.
+
+            - **Gesetze machen:** im Absolutismus der König, bei der Gewaltenteilung das Parlament.
+            - **Gesetze ausführen:** im Absolutismus der König, bei der Gewaltenteilung die Regierung.
+            - **Recht sprechen:** im Absolutismus der König, bei der Gewaltenteilung unabhängige Gerichte.
+          en: |
+            For comparison: in absolutism the king held all three powers in one hand.
+
+            - **Making laws:** in absolutism the king, with separation of powers parliament.
+            - **Carrying out laws:** in absolutism the king, with separation of powers the government.
+            - **Giving judgement:** in absolutism the king, with separation of powers independent courts.
+      - type: definition
+        term:
+          de: Gewaltenteilung
+          en: Separation of powers
+        explanation:
+          de: Die Macht im Staat ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig.
+          en: Power in the state is divided between legislature, government and courts. They check one another.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: gewalten-aufgaben
+        type: matching
+        text:
+          de: Welche Aufgabe gehört zu welcher Gewalt?
+          en: Which task belongs to which power?
+        pairs:
+          - left:
+              de: Das Parlament
+              en: Parliament
+            right:
+              de: beschließt ein neues Gesetz
+              en: passes a new law
+          - left:
+              de: Die Regierung
+              en: The government
+            right:
+              de: baut nach dem Gesetz neue Straßen
+              en: builds new roads according to the law
+          - left:
+              de: Die Gerichte
+              en: The courts
+            right:
+              de: verurteilen einen Dieb nach dem Gesetz
+              en: sentence a thief according to the law
+        explanation:
+          de: "Gesetze machen, ausführen und Recht sprechen: drei Aufgaben, drei Hände."
+          en: "Making laws, carrying them out and giving judgement: three tasks, three hands."
+      - id: warum-teilen
+        type: single-choice
+        text:
+          de: Warum soll die Macht im Staat geteilt sein?
+          en: Why should power in the state be divided?
+        options:
+          - text:
+              de: Damit keiner die Macht missbrauchen kann, weil die anderen ihn kontrollieren.
+              en: So that no one can abuse power, because the others check him.
+            correct: true
+            info:
+              de: "Das ist Montesquieus Gedanke: Macht begrenzt Macht."
+              en: "That is Montesquieu's thought: power limits power."
+          - text:
+              de: Damit der Staat weniger Arbeit hat.
+              en: So that the state has less work.
+            correct: false
+            info:
+              de: Es geht nicht um Arbeitsteilung, sondern um Kontrolle.
+              en: It is not about dividing work but about control.
+          - text:
+              de: Damit der König mehr Freunde hat.
+              en: So that the king has more friends.
+            correct: false
+            info:
+              de: Es geht um den Schutz der Freiheit.
+              en: It is about protecting freedom.
+        explanation:
+          de: Geteilte Macht schützt vor Willkür.
+          en: Divided power protects against arbitrary rule.

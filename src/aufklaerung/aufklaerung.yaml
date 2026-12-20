@@ -1,0 +1,250 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Aufklärung
+  en: The Enlightenment
+description:
+  de: "Vernunft, Freiheit, Gleichheit: die Ideen der Aufklärung und Kants Satz."
+  en: "Reason, freedom, equality: the ideas of the Enlightenment and Kant's sentence."
+competencies:
+  - aufklaerung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage
+      en: Key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die Macht der Könige in Frage, und was wollten sie stattdessen?
+
+            Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Es liegt zwischen dem Absolutismus und den Revolutionen.
+          en: |
+            **Key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
+
+            The 18th century is also called the **age of the Enlightenment**. It lies between absolutism and the revolutions.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1700
+            bis: 1800
+            name:
+              de: Aufklärung
+              en: Enlightenment
+          frueher:
+            - name:
+                de: Absolutismus
+                en: Absolutism
+              jahr: 1661
+          ereignisse:
+            - name:
+                de: "Kant: Was ist Aufklärung?"
+                en: "Kant: What is Enlightenment?"
+              jahr: 1784
+          texte:
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: large timeline"
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
+            satz:
+              de: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
+              en: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
+        nojs:
+          de: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
+          en: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
+  - type: section
+    id: erklaerung
+    title:
+      de: Mut zum eigenen Denken
+      en: The courage to think for yourself
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Aufklärung** war eine Bewegung von Denkern in Europa. Sie sagten: Jeder Mensch hat **Vernunft**, also die Fähigkeit, selbst nachzudenken. Man soll nicht einfach glauben, was König oder Kirche sagen, sondern prüfen. Aus dieser Idee folgte mehr: Alle Menschen sind **frei** und von Geburt an **gleich**. Sie haben **Menschenrechte**. Und ein König darf nicht tun, was er will.
+
+            Der Philosoph Immanuel Kant schrieb 1784 den berühmten Satz:
+          en: |
+            The **Enlightenment** was a movement of thinkers in Europe. They said: every person has **reason**, the ability to think for themselves. One should not simply believe what king or church say, but test it. More followed from this idea: all people are **free** and **equal** from birth. They have **human rights**. And a king may not do whatever he wants.
+
+            The philosopher Immanuel Kant wrote the famous sentence in 1784:
+      - type: quote
+        text:
+          de: Habe Mut, dich deines eigenen Verstandes zu bedienen!
+          en: Have the courage to use your own reason!
+        origin:
+          author: Immanuel Kant
+          work:
+            de: "Beantwortung der Frage: Was ist Aufklärung?"
+            en: "Answering the question: What is Enlightenment?"
+          year:
+            de: "1784"
+            en: "1784"
+        source:
+          de: Originaltext von 1784 (gemeinfrei), englisch in eigener Übersetzung
+          en: Original text of 1784 (public domain), English in own translation
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Kants Satz
+          en: Source card for Kant's sentence
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einem Zeitschriftenartikel
+              en: A sentence from a magazine article
+          - - de: Wer?
+              en: Who?
+            - de: Immanuel Kant, Philosoph aus Königsberg
+              en: Immanuel Kant, philosopher from Königsberg
+          - - de: Wann?
+              en: When?
+            - de: "1784"
+              en: "1784"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gebildete Leserinnen und Leser in der Berlinischen Monatsschrift
+              en: For educated readers of the Berlinische Monatsschrift
+          - - de: Warum?
+              en: Why?
+            - de: Kant wollte Menschen ermutigen, selbst zu denken.
+              en: Kant wanted to encourage people to think for themselves.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, um zu überzeugen"
+              en: "Intentional: written on purpose to convince"
+      - type: text
+        text:
+          de: "Vier Denker prägten die Aufklärung besonders. **John Locke** (England) sagte: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum. **Voltaire** (Frankreich) kämpfte für Toleranz und freie Meinung. **Jean-Jacques Rousseau** (Frankreich) sagte: Die Macht gehört dem Volk. Und **Montesquieu** (Frankreich) wollte die Macht teilen. Das ist das Thema der nächsten Seite."
+          en: "Four thinkers shaped the Enlightenment in particular. **John Locke** (England) said: every person has rights to life, freedom and property by nature. **Voltaire** (France) fought for tolerance and free opinion. **Jean-Jacques Rousseau** (France) said: power belongs to the people. And **Montesquieu** (France) wanted to divide power. That is the topic of the next page."
+      - type: definition
+        term:
+          de: Aufklärung
+          en: Enlightenment
+        explanation:
+          de: "Eine Bewegung des 18. Jahrhunderts: Menschen sollen mit ihrer Vernunft selbst denken. Sie sind frei und gleich."
+          en: "A movement of the 18th century: people should think for themselves with their reason. They are free and equal."
+      - type: definition
+        term:
+          de: Vernunft
+          en: Reason
+        explanation:
+          de: Die Fähigkeit, selbst nachzudenken und Dinge zu prüfen.
+          en: The ability to think for yourself and to test things.
+      - type: definition
+        term:
+          de: Menschenrechte
+          en: Human rights
+        explanation:
+          de: Rechte, die jeder Mensch von Geburt an hat, zum Beispiel auf Leben und Freiheit.
+          en: Rights that every person has from birth, for example to life and freedom.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: kant-eigene-worte
+        type: single-choice
+        text:
+          de: "Kant schreibt: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“ Welche Aussage erklärt den Satz in eigenen Worten am besten?"
+          en: 'Kant writes: "Have the courage to use your own reason!" Which statement explains the sentence best in other words?'
+        options:
+          - text:
+              de: Trau dich, selbst nachzudenken, und glaube nicht alles, nur weil Mächtige es sagen.
+              en: Dare to think for yourself and do not believe everything just because the powerful say it.
+            correct: true
+            info:
+              de: "Das ist die Kernidee: selbst denken statt blind folgen."
+              en: "That is the core idea: think for yourself instead of following blindly."
+          - text:
+              de: Lerne alles auswendig, was in Büchern steht.
+              en: Learn by heart everything that stands in books.
+            correct: false
+            info:
+              de: Kant will gerade nicht, dass man nur wiederholt, was andere sagen.
+              en: Kant does not want people to only repeat what others say.
+          - text:
+              de: Sammle möglichst viel Wissen über die Natur.
+              en: Collect as much knowledge about nature as possible.
+            correct: false
+            info:
+              de: Wissen ist gut. Kant meint aber den Mut, selbst zu urteilen.
+              en: Knowledge is good. But Kant means the courage to judge for yourself.
+        explanation:
+          de: "Aufklärung heißt: den eigenen Verstand benutzen und Dinge prüfen."
+          en: "Enlightenment means: using your own reason and testing things."
+      - id: denker-ideen
+        type: matching
+        text:
+          de: Ordne den Denkern ihre Idee zu.
+          en: Match the thinkers to their idea.
+        pairs:
+          - left:
+              de: John Locke
+              en: John Locke
+            right:
+              de: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum.
+              en: Every person has rights to life, freedom and property by nature.
+          - left:
+              de: Voltaire
+              en: Voltaire
+            right:
+              de: Toleranz und freie Meinung
+              en: Tolerance and free opinion
+          - left:
+              de: Rousseau
+              en: Rousseau
+            right:
+              de: Die Macht gehört dem Volk.
+              en: Power belongs to the people.
+          - left:
+              de: Kant
+              en: Kant
+            right:
+              de: Habe Mut, selbst zu denken.
+              en: Have the courage to think for yourself.
+        explanation:
+          de: Die vier teilen den Gedanken, dass Menschen frei sind und selbst denken dürfen. Jeder setzte einen eigenen Schwerpunkt.
+          en: The four share the thought that people are free and may think for themselves. Each set his own focus.
