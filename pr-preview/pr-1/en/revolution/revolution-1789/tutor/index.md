@@ -64,6 +64,8 @@ Source card for the Tennis Court Oath:
 - Why? | They wanted to show: we stay together until there is a constitution.
 - Unintentional or intentional? | Intentional: decided on purpose so that it is remembered
 
+Picture: A black-and-white engraving of a large hall: below, many deputies crowd round a table with raised arms; above, on the gallery, spectators look on. Caption: Account (engraving, original): the Tennis Court Oath, engraving by Pierre-Gabriel Berthault after Jean-Louis Prieur, 1804. It was made 15 years after the event and shows how it was seen in hindsight.
+
 The king moved soldiers towards Paris. People in Paris were afraid and hungry. On 14 July 1789 they stormed the state prison, the **Bastille**. They were looking for weapons and powder. Only seven prisoners were inside. But the Bastille stood for the king's arbitrary rule. The storming became a sign: the people take action themselves.
 
 Picture: A watercolour: in front of the fortress Bastille men fight, soldiers and citizens, smoke rises. In the middle the governor is arrested. Caption: Original: "Storming of the Bastille", watercolour by Jean-Pierre Houël, 1789. The painter shows 14 July from his point of view.

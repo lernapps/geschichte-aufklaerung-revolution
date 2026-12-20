@@ -61,7 +61,7 @@ Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember
 
 Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
 
-Bild: Eine Zeichnung: Ein Papst steht links und hält eine Krone über einen knienden Mann mit Umhang. Bildunterschrift: Nachzeichnung (eigene Zeichnung): Der Papst krönt Karl den Großen im Jahr 800.
+Bild: Eine mittelalterliche Buchmalerei: In einer Kirche setzt der Papst einem knienden Kaiser die Krone auf. Viele Geistliche und Ritter schauen zu. Bildunterschrift: Darstellung (Buchmalerei, Original): Die Krönung Karls des Großen im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, also lange danach. Kleidung und Kirche stammen aus der Zeit des Malers.
 
 Bild: Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte steht Napoleon und hält eine Krone über Josephine, die vor ihm kniet. Hinter ihm sitzt der Papst. Viele Gäste schauen zu. Bildunterschrift: Darstellung (Gemälde, Original): „Die Krönung Napoleons“ von Jacques-Louis David, 1805 bis 1807, Louvre. Napoleon krönt Josephine, die Kaiserkrone hatte er sich vorher selbst aufgesetzt.
 

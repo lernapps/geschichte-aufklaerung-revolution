@@ -55,15 +55,15 @@ In 1789 France was divided into three **estates**. The **First Estate** was the 
 
 Picture: A pyramid of three layers. At the top is 1 the First Estate, the clergy. In the middle is 2 the Second Estate, the nobility. At the bottom is 3 the Third Estate, everyone else: townspeople, craftspeople and farmers. At the top are few people, at the bottom almost everyone. Caption: France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Representation (own drawing). Labels: ▲ A few people, 1 First Estate: clergy, 2 Second Estate: nobility, 3 Third Estate: everyone else, ▼ Almost everyone
 
-In 1789 cartoons spread. One shows a farmer who carries a clergyman and a nobleman on his back. Here you see a **redrawing**: it is a picture made today after the motif of the cartoon.
+In 1789 cartoons spread. This one shows a woman of the Third Estate with a child and a spindle. She carries a nobleman and a nun on her back. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). The picture is an original of the year 1789.
 
-Picture: A drawing: a bent farmer carries a clergyman with a pointed hat on his back, and on the clergyman sits a nobleman with a hat. Caption: Redrawing (own drawing) after the motif of the anonymous cartoon "Il faut espérer que ce jeu-là finira bientôt" of 1789: the farmer carries the first two estates.
+Picture: A coloured engraving: a woman with a straw hat, a child in her arm and a spindle carries a man in a blue coat on her back. Next to her stands a nun in a black habit. Caption: Original: French cartoon "Vive le Roi, Vive la Nation", 1789, artist unknown. The Third Estate carries nobility and clergy.
 
 Source card for the cartoon:
 - Question | Answer
-- What? | A cartoon: a farmer carries a clergyman and a nobleman.
-- Who? | Unknown artists (the redrawing is from today)
-- When? | 1789 and the years before
+- What? | A cartoon: a woman carries a nobleman and a nun.
+- Who? | Unknown artists in France
+- When? | 1789
 - For whom? | For people in the street who bought the pictures
 - Why? | It wanted to show: the Third Estate carries the burden of the others.
 - Unintentional or intentional? | Intentional: drawn on purpose to convince

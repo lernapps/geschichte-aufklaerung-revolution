@@ -55,15 +55,15 @@ Frankreich war 1789 in drei **Stände** geteilt. Der **Erste Stand** waren die G
 
 Bild: Eine Pyramide aus drei Stufen. Oben steht 1 der Erste Stand, die Geistlichen. In der Mitte steht 2 der Zweite Stand, der Adel. Unten steht 3 der Dritte Stand, alle anderen: Bürger, Handwerker und Bauern. Oben sind wenige Menschen, unten fast alle. Bildunterschrift: Frankreich vor 1789 als Pyramide. Je höher die Stufe, desto weniger Menschen und desto mehr Vorrechte. Darstellung (eigene Zeichnung). Beschriftungen: ▲ Wenige Menschen, 1 Erster Stand: Geistliche, 2 Zweiter Stand: Adel, 3 Dritter Stand: alle anderen, ▼ Fast alle Menschen
 
-Im Jahr 1789 verbreiteten sich Karikaturen. Eine zeigt einen Bauern, der einen Geistlichen und einen Adligen auf dem Rücken trägt. Hier siehst du eine **Nachzeichnung**: Sie ist eine Darstellung von heute nach dem Motiv der Karikatur.
+Im Jahr 1789 verbreiteten sich Karikaturen. Diese hier zeigt eine Frau aus dem Dritten Stand mit Kind und Spindel. Sie trägt einen Adligen und eine Geistliche auf dem Rücken. Der Spruch darunter lautet „Vive le Roi, Vive la Nation“ („Es lebe der König, es lebe die Nation“). Das Bild ist ein Original aus dem Jahr 1789.
 
-Bild: Eine Zeichnung: Ein gebeugter Bauer trägt einen Geistlichen mit spitzer Mütze auf dem Rücken, auf dem Geistlichen sitzt ein Adliger mit Hut. Bildunterschrift: Nachzeichnung (eigene Zeichnung) nach dem Motiv der anonymen Karikatur „Il faut espérer que ce jeu-là finira bientôt“ von 1789: Der Bauer trägt die ersten beiden Stände.
+Bild: Ein kolorierter Stich: Eine Frau mit Strohhut, Kind auf dem Arm und Spindel trägt einen Mann in blauem Rock auf dem Rücken. Daneben steht eine Ordensfrau in schwarzem Habit. Bildunterschrift: Original: französische Karikatur „Vive le Roi, Vive la Nation“, 1789, Urheber unbekannt. Der Dritte Stand trägt Adel und Klerus.
 
 Quellenkärtchen zur Karikatur:
 - Frage | Antwort
-- Was? | Eine Karikatur: Ein Bauer trägt einen Geistlichen und einen Adligen.
-- Wer? | Unbekannte Zeichner (die Nachzeichnung ist von heute)
-- Wann? | 1789 und in den Jahren davor
+- Was? | Eine Karikatur: Eine Frau trägt einen Adligen und eine Geistliche.
+- Wer? | Unbekannte Zeichner in Frankreich
+- Wann? | 1789
 - Für wen? | Für Menschen auf der Straße, die die Bilder kauften
 - Warum? | Sie wollte zeigen: Der Dritte Stand trägt die Last der anderen.
 - Überrest oder Tradition? | Tradition: absichtlich gezeichnet, um zu überzeugen

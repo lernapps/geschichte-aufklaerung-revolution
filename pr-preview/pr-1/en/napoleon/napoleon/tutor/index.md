@@ -61,7 +61,7 @@ Compare with 1791 and 1793: again power lies with one man. In December 1804 Napo
 
 You can compare the coronation of 1804 with that of Charlemagne in the year 800. You see the painting of 1804 in the original. Napoleon had it painted to show himself this way. So it is a picture with a purpose.
 
-Picture: A drawing: a pope stands on the left and holds a crown above a kneeling man in a cloak. Caption: Redrawing (own drawing): the pope crowns Charlemagne in the year 800.
+Picture: A medieval book illumination: in a church the pope puts the crown on a kneeling emperor. Many clergy and knights look on. Caption: Account (book illumination, original): the coronation of Charlemagne in the year 800, painted about 1455 to 1460 in France, that is, long afterwards. Clothes and church come from the painter's time.
 
 Picture: A large painting of a coronation in Notre-Dame: in the middle Napoleon stands and holds a crown above Josephine, who kneels before him. Behind him sits the pope. Many guests look on. Caption: Account (painting, original): "The Coronation of Napoleon" by Jacques-Louis David, 1805 to 1807, Louvre. Napoleon crowns Josephine; he had first put the imperial crown on himself.
 
