@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#f5efe0"/>
+<path d="M0 262 Q200 248 400 262 L400 300 L0 300Z" fill="#c9b98a"/>
+<!-- Bauer, gebeugt -->
+<g stroke="#3a2f1f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M150 262 L162 205 M200 262 L192 205" fill="none"/>
+<path d="M140 205 Q175 150 230 175 L222 215 Q180 198 168 232Z" fill="#8a6a3b"/>
+<circle cx="132" cy="205" r="16" fill="#e8c9a0"/>
+<path d="M118 196 Q132 178 148 196Z" fill="#6b4f2a"/>
+<path d="M150 215 L122 258 M172 218 L150 262" fill="none"/>
+<!-- Geistlicher auf dem Rücken -->
+<path d="M165 170 Q190 120 215 150 L228 178 Q195 190 165 170Z" fill="#5a3a7a"/>
+<circle cx="200" cy="118" r="15" fill="#e8c9a0"/>
+<path d="M186 110 L200 84 L214 110Z" fill="#5a3a7a"/>
+<!-- Adliger obendrauf -->
+<path d="M212 142 Q245 80 275 112 L282 150 Q245 170 212 142Z" fill="#b3342b"/>
+<circle cx="262" cy="84" r="15" fill="#e8c9a0"/>
+<path d="M244 78 Q262 52 282 78 Q262 70 244 78Z" fill="#e0b84a"/>
+<path d="M255 100 L262 118 L270 100" fill="none"/>
+</g>
+</svg>
