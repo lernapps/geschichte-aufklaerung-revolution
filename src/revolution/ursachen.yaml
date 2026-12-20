@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: Ursachen der Französischen Revolution
-  en: Causes of the French Revolution
+  en: Causes of the Revolution
 description:
   de: "Warum es 1789 in Frankreich zur Revolution kam: Ursachen und Anlass."
   en: "Why the revolution came in France in 1789: causes and trigger."
@@ -32,8 +32,8 @@ blocks:
             von: 1789
             bis: 1795
             name:
-              de: Die Revolution
-              en: The revolution
+              de: Revolution
+              en: Revolution
           frueher:
             - name:
                 de: Absolutismus
