@@ -147,21 +147,21 @@ blocks:
               en: Almost everyone
       - type: text
         text:
-          de: "Im Jahr 1789 verbreiteten sich Karikaturen. Eine zeigt einen Bauern, der einen Geistlichen und einen Adligen auf dem Rücken trägt. Hier siehst du eine **Nachzeichnung**: Sie ist eine Darstellung von heute nach dem Motiv der Karikatur."
-          en: "In 1789 cartoons spread. One shows a farmer who carries a clergyman and a nobleman on his back. Here you see a **redrawing**: it is a picture made today after the motif of the cartoon."
+          de: Im Jahr 1789 verbreiteten sich Karikaturen. Diese hier zeigt eine Frau aus dem Dritten Stand mit Kind und Spindel. Sie trägt einen Adligen und eine Geistliche auf dem Rücken. Der Spruch darunter lautet „Vive le Roi, Vive la Nation“ („Es lebe der König, es lebe die Nation“). Das Bild ist ein Original aus dem Jahr 1789.
+          en: In 1789 cartoons spread. This one shows a woman of the Third Estate with a child and a spindle. She carries a nobleman and a nun on her back. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). The picture is an original of the year 1789.
       - type: figure
-        image: images/karikatur-drei-staende.svg
+        image: images/karikatur-1789-dritter-stand-traegt-adel-klerus.jpg
         alt:
-          de: "Eine Zeichnung: Ein gebeugter Bauer trägt einen Geistlichen mit spitzer Mütze auf dem Rücken, auf dem Geistlichen sitzt ein Adliger mit Hut."
-          en: "A drawing: a bent farmer carries a clergyman with a pointed hat on his back, and on the clergyman sits a nobleman with a hat."
+          de: "Ein kolorierter Stich: Eine Frau mit Strohhut, Kind auf dem Arm und Spindel trägt einen Mann in blauem Rock auf dem Rücken. Daneben steht eine Ordensfrau in schwarzem Habit."
+          en: "A coloured engraving: a woman with a straw hat, a child in her arm and a spindle carries a man in a blue coat on her back. Next to her stands a nun in a black habit."
         caption:
-          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv der anonymen Karikatur „Il faut espérer que ce jeu-là finira bientôt“ von 1789: Der Bauer trägt die ersten beiden Stände."
-          en: 'Redrawing (own drawing) after the motif of the anonymous cartoon "Il faut espérer que ce jeu-là finira bientôt" of 1789: the farmer carries the first two estates.'
+          de: "Original: französische Karikatur „Vive le Roi, Vive la Nation“, 1789, Urheber unbekannt. Der Dritte Stand trägt Adel und Klerus."
+          en: 'Original: French cartoon "Vive le Roi, Vive la Nation", 1789, artist unknown. The Third Estate carries nobility and clergy.'
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        author: Oliver Jägle
-        licence: CC-BY-4.0
+          de: Library of Congress (keine bekannten Beschränkungen), verkleinert
+          en: Library of Congress (no known restrictions), reduced
+        author: unbekannt
+        licence: gemeinfrei
       - type: table
         caption:
           de: Quellenkärtchen zur Karikatur
@@ -175,16 +175,16 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: "Eine Karikatur: Ein Bauer trägt einen Geistlichen und einen Adligen."
-              en: "A cartoon: a farmer carries a clergyman and a nobleman."
+            - de: "Eine Karikatur: Eine Frau trägt einen Adligen und eine Geistliche."
+              en: "A cartoon: a woman carries a nobleman and a nun."
           - - de: Wer?
               en: Who?
-            - de: Unbekannte Zeichner (die Nachzeichnung ist von heute)
-              en: Unknown artists (the redrawing is from today)
+            - de: Unbekannte Zeichner in Frankreich
+              en: Unknown artists in France
           - - de: Wann?
               en: When?
-            - de: 1789 und in den Jahren davor
-              en: 1789 and the years before
+            - de: "1789"
+              en: "1789"
           - - de: Für wen?
               en: For whom?
             - de: Für Menschen auf der Straße, die die Bilder kauften

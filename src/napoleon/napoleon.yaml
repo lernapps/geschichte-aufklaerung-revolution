@@ -374,18 +374,18 @@ blocks:
           de: Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
           en: You can compare the coronation of 1804 with that of Charlemagne in the year 800. You see the painting of 1804 in the original. Napoleon had it painted to show himself this way. So it is a picture with a purpose.
       - type: figure
-        image: images/kroenung-800.svg
+        image: images/karl-kaiserkroenung-800.jpg
         alt:
-          de: "Eine Zeichnung: Ein Papst steht links und hält eine Krone über einen knienden Mann mit Umhang."
-          en: "A drawing: a pope stands on the left and holds a crown above a kneeling man in a cloak."
+          de: "Eine mittelalterliche Buchmalerei: In einer Kirche setzt der Papst einem knienden Kaiser die Krone auf. Viele Geistliche und Ritter schauen zu."
+          en: "A medieval book illumination: in a church the pope puts the crown on a kneeling emperor. Many clergy and knights look on."
         caption:
-          de: "Nachzeichnung (eigene Zeichnung): Der Papst krönt Karl den Großen im Jahr 800."
-          en: "Redrawing (own drawing): the pope crowns Charlemagne in the year 800."
+          de: "Darstellung (Buchmalerei, Original): Die Krönung Karls des Großen im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, also lange danach. Kleidung und Kirche stammen aus der Zeit des Malers."
+          en: "Account (book illumination, original): the coronation of Charlemagne in the year 800, painted about 1455 to 1460 in France, that is, long afterwards. Clothes and church come from the painter's time."
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        author: Oliver Jägle
-        licence: CC-BY-4.0
+          de: Wikimedia Commons (Bibliothèque nationale de France), verkleinert
+          en: Wikimedia Commons (Bibliothèque nationale de France), reduced
+        author: Jean Fouquet (Umkreis)
+        licence: gemeinfrei
       - type: figure
         image: images/david-sacre-napoleon.jpg
         alt:

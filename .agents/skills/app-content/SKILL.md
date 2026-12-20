@@ -45,7 +45,7 @@ Du-Form, einfache Sprache. Terms: Stände (Erster, Zweiter, Dritter Stand), Revo
 - `SchaubildAnzeige` (G-03, from #514 version with form `sonne`): Gewaltenteilung, Absolutismus (sonne), Verfassung 1791, Jakobiner, Napoleon. Use dative verbs with `satzDat`.
 - `KarteAnzeige` (G-02) with `src/data/europa-grundkarte.yaml` (Natural Earth, public domain), `europa-gebiete.yaml`, `europa-orte.yaml`: own rough drawing by longitude and latitude, labelled not to scale.
 - `ZeitstrahlAnzeige` (G-01): keep the section name short (long names overflow at 360 px near the right edge).
-- Images in `src/images/` are own drawings, author Oliver Jägle, CC-BY-4.0: three-estates pyramid (template of geschichte-aegypten), cartoon redrawing, two coronation redrawings. Always called „Nachzeichnung“ or „Darstellung“.
+- Historical images are originals, never redrawn (rule of the epic): cartoon 1789 (LoC), engraving of the Tennis Court Oath 1804 (LoC), Houël Bastille 1789, Le Barbier declaration, David coronation 1804, Fouquet coronation 800 (BnF). Each as `figure` with `author`, `source`, licence `gemeinfrei`/CC0, caption „Original“ and, for later pictures, „Darstellung“ with the year. Own SVG only for the three-estates pyramid (author Oliver Jägle, CC-BY-4.0), diagrams, curve and maps; no drawn historical persons.
 
 ## Sources
 
