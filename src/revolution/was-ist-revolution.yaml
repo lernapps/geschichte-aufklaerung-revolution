@@ -122,8 +122,8 @@ blocks:
       - id: revolution-immer-gewalt
         type: true-false
         text:
-          de: "Wahr oder falsch: Eine Revolution ist immer ein blutiger Krieg."
-          en: "True or false: a revolution is always a bloody war."
+          de: "Stimmt oder stimmt nicht: Eine Revolution ist immer ein blutiger Krieg."
+          en: "True or not true: a revolution is always a bloody war."
         answer: false
         explanation:
           de: Falsch. Revolutionen sind oft gewaltsam, aber nicht immer. Der Kern ist der tiefe Umbruch der Ordnung.

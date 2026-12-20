@@ -134,7 +134,7 @@ blocks:
             - **Der Sturz des Königs:** Im August 1792 stürmten Pariser die Tuilerien, den Palast des Königs. Er wurde abgesetzt. Im September wurde Frankreich eine **Republik**, ein Staat ohne König. Im Januar 1793 wurde Ludwig XVI. hingerichtet.
             - **Not und Angst:** Das Brot blieb teuer. Im Westen erhoben sich Bauern gegen Paris. Man fürchtete Verräter überall.
 
-            Die **Jakobiner** waren ein politischer Club. Ihr Führer war Maximilien Robespierre. Sie wollten die Republik retten und regierten mit Härte. Ein kleiner Ausschuss, der **Wohlfahrtsausschuss**, hatte fast alle Macht. Das **Revolutionstribunal** verurteilte Menschen, die als Feinde galten. Die Hinrichtung geschah mit der **Guillotine**. Robespierre sagte:
+            Die **Jakobiner** waren ein politischer Club. Ihr Führer war Maximilien Robespierre. Der Wohlfahrtsausschuss war eine kleine Gruppe, die in der Not die Regierung führte. Sie wollten die Republik retten und regierten mit Härte. Ein kleiner Ausschuss, der **Wohlfahrtsausschuss**, hatte fast alle Macht. Das **Revolutionstribunal** verurteilte Menschen, die als Feinde galten. Die Hinrichtung geschah mit der **Guillotine**. Robespierre sagte:
           en: |
             Several things made the situation worse:
 
@@ -142,7 +142,7 @@ blocks:
             - **The fall of the king:** In August 1792 Parisians stormed the Tuileries, the king's palace. He was deposed. In September France became a **republic**, a state without a king. In January 1793 Louis XVI was executed.
             - **Need and fear:** Bread stayed dear. In the west farmers rose against Paris. People feared traitors everywhere.
 
-            The **Jacobins** were a political club. Their leader was Maximilien Robespierre. They wanted to save the republic and ruled with harshness. A small committee, the **Committee of Public Safety**, held almost all power. The **Revolutionary Tribunal** condemned people who counted as enemies. Executions were done with the **guillotine**. Robespierre said:
+            The **Jacobins** were a political club. Their leader was Maximilien Robespierre. The Committee of Public Safety was a small group that led the government in the emergency. They wanted to save the republic and ruled with harshness. A small committee, the **Committee of Public Safety**, held almost all power. The **Revolutionary Tribunal** condemned people who counted as enemies. Executions were done with the **guillotine**. Robespierre said:
       - type: quote
         text:
           de: Der Terror ist nichts anderes als schnelle, strenge, unbeugsame Gerechtigkeit.
@@ -327,8 +327,8 @@ blocks:
           en: Diagram of Jacobin rule. The Convention appoints the Committee of Public Safety. The Committee controls the Convention and appoints the Revolutionary Tribunal. The Tribunal condemns the suspects.
       - type: text
         text:
-          de: "Vergleiche mit dem Schaubild von 1791: Die Macht ist nicht mehr geteilt. Ein kleiner Ausschuss kontrolliert den Konvent und das Gericht. Von September 1793 bis Juli 1794 sprach man von der **Schreckensherrschaft**. Mehr als 16 000 Menschen wurden zum Tode verurteilt und hingerichtet, viele weitere starben in Gefängnissen. Im Juli 1794 stürzten Abgeordnete Robespierre und ließen ihn hinrichten."
-          en: "Compare with the diagram of 1791: power is no longer divided. A small committee controls the Convention and the court. From September 1793 to July 1794 people spoke of the **Reign of Terror**. More than 16,000 people were sentenced to death and executed, many more died in prisons. In July 1794 deputies overthrew Robespierre and had him executed."
+          de: "Vergleiche mit dem Schaubild von 1791: Die Macht ist nicht mehr geteilt. Ein kleiner Ausschuss kontrolliert den Konvent und das Gericht. Von September 1793 bis Juli 1794 sprach man von der **Schreckensherrschaft**. Offiziell wurden rund 16 600 Menschen zum Tode verurteilt. Dazu kamen Tote im Bürgerkrieg im Westen und Menschen, die ohne Urteil getötet wurden. Im Juli 1794 stürzten Abgeordnete Robespierre und ließen ihn hinrichten."
+          en: "Compare with the diagram of 1791: power is no longer divided. A small committee controls the Convention and the court. From September 1793 to July 1794 people spoke of the **Reign of Terror**. Officially about 16,600 people were sentenced to death. In addition there were deaths in the civil war in the west and people killed without a sentence. In July 1794 deputies overthrew Robespierre and had him executed."
       - type: text
         text:
           de: "Was sagen vier erfundene Menschen dazu? Sie stützen sich auf Quellen der Zeit:"
@@ -372,6 +372,27 @@ blocks:
         explanation:
           de: Die Zeit von 1793 bis 1794, in der die Jakobiner Tausende Menschen als Feinde der Revolution hinrichten ließen.
           en: The time from 1793 to 1794 in which the Jacobins had thousands of people executed as enemies of the revolution.
+      - type: definition
+        term:
+          de: Guillotine
+          en: Guillotine
+        explanation:
+          de: Ein Fallbeil, mit dem man in Frankreich Menschen hinrichtete.
+          en: A falling blade used in France to execute people.
+      - type: definition
+        term:
+          de: Wohlfahrtsausschuss
+          en: Committee of Public Safety
+        explanation:
+          de: Eine kleine Gruppe, die 1793/94 in der Not fast die ganze Macht in Frankreich hatte.
+          en: A small group that in 1793/94, in the emergency, held almost all power in France.
+      - type: definition
+        term:
+          de: Revolutionstribunal
+          en: Revolutionary Tribunal
+        explanation:
+          de: Ein Gericht, das Menschen als Feinde der Revolution schnell verurteilte.
+          en: A court that quickly condemned people as enemies of the revolution.
   - type: section
     id: uebung
     title:
@@ -430,8 +451,8 @@ blocks:
       - id: hoehe-terror
         type: multiple-choice
         text:
-          de: Wie hoch steht die Schreckensherrschaft 1793 auf der Kurve? Wähle alle Stufen, die du begründen kannst.
-          en: How high does the Reign of Terror of 1793 stand on the curve? Choose all levels you can justify.
+          de: Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Wie hoch steht die Schreckensherrschaft 1793 auf der Kurve? Wähle alle Stufen, die du begründen kannst.
+          en: The scale goes from 1 (very calm) to 5 (very radical). How high does the Reign of Terror of 1793 stand on the curve? Choose all levels you can justify.
         options:
           - text:
               de: "Stufe 3: entschlossen"

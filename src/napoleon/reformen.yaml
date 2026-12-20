@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele sagten: Der alte Staat ist zu schwach. Wir müssen ihn erneuern. Hier ein Satz aus dem Gesetz, mit dem 1807 die Bauern frei wurden:"
-          en: "In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many said: the old state is too weak. We must renew it. Here is a sentence from the law that freed the peasants in 1807:"
+          de: "1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele sagten: Der alte Staat ist zu schwach. Wir müssen ihn erneuern. Hier ein Satz aus dem Gesetz, mit dem 1807 die Bauernbefreiung begann. Frei waren alle erst ab 1810:"
+          en: "In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many said: the old state is too weak. We must renew it. Here is a sentence from the law with which the freeing of the peasants began in 1807. Everyone was free only from 1810:"
       - type: quote
         text:
           de: Nach dem Martinitage 1810 gibt es nur freie Leute.
@@ -80,7 +80,7 @@ blocks:
           de: |
             Die Minister **Stein** und **Hardenberg** erneuerten Preußen:
 
-            - **Bauernbefreiung** (1807): Die Bauern waren nicht mehr Eigentum des Gutsherrn. Land konnte gekauft und verkauft werden.
+            - **Bauernbefreiung** (1807): Die Bauern waren nicht mehr persönlich an den Gutsherrn gebunden. Land konnte gekauft und verkauft werden. Für das Land mussten sie sich aber freikaufen.
             - **Städteordnung** (1808): Städte verwalteten sich selbst. Bürger wählten Stadträte.
             - **Heer** (Scharnhorst und Gneisenau): Nicht mehr Söldner, sondern bald eine **allgemeine Wehrpflicht**.
             - **Schulen und Universität** (Humboldt): Die Universität Berlin wurde 1810 gegründet.
@@ -91,7 +91,7 @@ blocks:
           en: |
             The ministers **Stein** and **Hardenberg** renewed Prussia:
 
-            - **Freeing the peasants** (1807): peasants were no longer the property of the landlord. Land could be bought and sold.
+            - **Freeing the peasants** (1807): peasants were no longer personally bound to the landlord. Land could be bought and sold. But they had to buy their land free.
             - **Towns ordinance** (1808): towns governed themselves. Citizens elected town councils.
             - **Army** (Scharnhorst and Gneisenau): no longer mercenaries, but soon **general conscription**.
             - **Schools and university** (Humboldt): the University of Berlin was founded in 1810.
@@ -106,6 +106,13 @@ blocks:
         explanation:
           de: Die Pflicht, in der Armee zu dienen. Sie gilt für alle Männer eines Staates.
           en: The duty to serve in the army. It applies to all men of a state.
+      - type: definition
+        term:
+          de: Leibeigenschaft
+          en: Serfdom
+        explanation:
+          de: Wenn Bauern an das Land und den Gutsherrn gebunden sind und für ihn arbeiten müssen.
+          en: When peasants are bound to the land and to the landlord and must work for him.
   - type: section
     id: uebung
     title:
@@ -122,8 +129,8 @@ blocks:
               de: Bauernbefreiung
               en: Freeing the peasants
             right:
-              de: Bauern sind nicht mehr Eigentum des Gutsherrn.
-              en: Peasants are no longer the property of the landlord.
+              de: Bauern sind nicht mehr persönlich an den Gutsherrn gebunden.
+              en: Peasants are no longer personally bound to the landlord.
           - left:
               de: Städteordnung
               en: Towns ordinance

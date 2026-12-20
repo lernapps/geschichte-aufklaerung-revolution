@@ -19,11 +19,11 @@ blocks:
           de: |
             **Leitfrage:** Warum wurde aus der Unzufriedenheit in Frankreich eine Revolution, und wem nützte sie?
 
-            Am Ende dieses Kapitels antwortest du darauf mit Gründen. Zuerst die Zeit: Die Revolution beginnt 1789, hundert Jahre nach dem Sonnenkönig Ludwig XIV.
+            Am Ende dieses Kapitels antwortest du darauf mit Gründen. Zuerst die Zeit: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod des Sonnenkönigs Ludwig XIV.
           en: |
             **Key question:** Why did unhappiness in France turn into a revolution, and who gained from it?
 
-            At the end of this chapter you answer it with reasons. First the time: the revolution begins in 1789, after the age of the Sun King Louis XIV.
+            At the end of this chapter you answer it with reasons. First the time: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -148,15 +148,15 @@ blocks:
       - type: text
         text:
           de: "Im Jahr 1789 verbreiteten sich Karikaturen. Eine zeigt einen Bauern, der einen Geistlichen und einen Adligen auf dem Rücken trägt. Hier siehst du eine **Nachzeichnung**: Sie ist eine Darstellung von heute nach dem Motiv der Karikatur."
-          en: "In 1789 cartoons spread. One shows a farmer who carries a clergyman and a nobleman on his back. Here you see a **redrawing**: it is an account made today after the motif of the cartoon."
+          en: "In 1789 cartoons spread. One shows a farmer who carries a clergyman and a nobleman on his back. Here you see a **redrawing**: it is a picture made today after the motif of the cartoon."
       - type: figure
         image: images/karikatur-drei-staende.svg
         alt:
           de: "Eine Zeichnung: Ein gebeugter Bauer trägt einen Geistlichen mit spitzer Mütze auf dem Rücken, auf dem Geistlichen sitzt ein Adliger mit Hut."
           en: "A drawing: a bent farmer carries a clergyman with a pointed hat on his back, and on the clergyman sits a nobleman with a hat."
         caption:
-          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv einer anonymen Karikatur von 1789: Der Bauer trägt die ersten beiden Stände."
-          en: "Redrawing (own drawing) after the motif of an anonymous cartoon of 1789: the farmer carries the first two estates."
+          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv der anonymen Karikatur „Il faut espérer que ce jeu-là finira bientôt“ von 1789: Der Bauer trägt die ersten beiden Stände."
+          en: 'Redrawing (own drawing) after the motif of the anonymous cartoon "Il faut espérer que ce jeu-là finira bientôt" of 1789: the farmer carries the first two estates.'
         source:
           de: eigene Zeichnung
           en: own drawing
@@ -205,7 +205,7 @@ blocks:
             - **Ursachen:** Der Staat hatte hohe Schulden, auch durch Kriege und die Hofhaltung. Die Steuern waren ungerecht verteilt. Die Ideen der Aufklärung sagten: Alle Menschen sind frei und gleich.
             - **Anlass:** Nach einer schlechten Ernte 1788 stieg der Brotpreis stark. Der König rief im Mai 1789 die **Generalstände** zusammen, die Vertreter der drei Stände, um das Geld zu regeln.
           en: |
-            But the estate was not the only reason. We tell **causes** (they last a long time) from the **trigger** (it sets things off).
+            But the estate was not the only reason. Historians tell **causes** (they last a long time) apart from the **trigger** (it sets things off).
 
             - **Causes:** The state had large debts, also from wars and the royal court. Taxes were spread unfairly. The ideas of the Enlightenment said: all people are free and equal.
             - **Trigger:** After a bad harvest in 1788, the price of bread rose sharply. In May 1789 the king called the **Estates-General**, the representatives of the three estates, to settle the money.
@@ -223,6 +223,13 @@ blocks:
         explanation:
           de: Die Versammlung der Vertreter der drei Stände in Frankreich. Sie tagte 1789 zum ersten Mal seit 1614.
           en: The assembly of representatives of the three estates in France. In 1789 it met for the first time since 1614.
+      - type: definition
+        term:
+          de: Karikatur
+          en: Cartoon
+        explanation:
+          de: Eine Zeichnung, die etwas absichtlich übertreibt, um zu kritisieren oder zu überzeugen.
+          en: A drawing that exaggerates on purpose to criticise or to convince.
   - type: section
     id: uebung
     title:
@@ -230,10 +237,10 @@ blocks:
       en: Practise
     blocks:
       - id: ursache-anlass
-        type: multiple-choice
+        type: single-choice
         text:
-          de: Du liest eine Aufzählung zur Revolution von 1789. Was davon war ein Anlass und keine Ursache? Wähle den Anlass.
-          en: You read a list about the revolution of 1789. Which of these was a trigger and not a cause? Choose the trigger.
+          de: Was war bei der Revolution von 1789 der Anlass, also das, was sie plötzlich auslöste? Wähle eine Antwort.
+          en: What was the trigger of the revolution of 1789, the thing that set it off suddenly? Choose one answer.
         options:
           - text:
               de: Der Brotpreis stieg nach der schlechten Ernte stark an.
@@ -292,8 +299,8 @@ blocks:
       - id: ursachen-tf
         type: true-false
         text:
-          de: "Wahr oder falsch: Der Dritte Stand war nur eine kleine Gruppe von Menschen."
-          en: "True or false: the Third Estate was only a small group of people."
+          de: "Stimmt oder stimmt nicht: Der Dritte Stand war nur eine kleine Gruppe von Menschen."
+          en: "True or not true: the Third Estate was only a small group of people."
         answer: false
         explanation:
           de: Falsch. Zum Dritten Stand gehörten fast alle Menschen in Frankreich.

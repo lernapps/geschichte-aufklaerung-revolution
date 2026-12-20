@@ -100,6 +100,20 @@ blocks:
         explanation:
           de: Der Text von 1776, in dem sich die 13 Kolonien von England lossagten und Rechte aller Menschen nannten.
           en: The text of 1776 in which the 13 colonies broke from England and named the rights of all people.
+      - type: definition
+        term:
+          de: Kolonie
+          en: Colony
+        explanation:
+          de: Ein Gebiet in Übersee, das zu einem fremden Staat gehört und von ihm regiert wird.
+          en: A territory overseas that belongs to a foreign state and is governed by it.
+      - type: definition
+        term:
+          de: Parlament
+          en: Parliament
+        explanation:
+          de: Eine Versammlung gewählter Vertreter, die Gesetze beschließt.
+          en: An assembly of elected representatives that passes laws.
   - type: section
     id: uebung
     title:

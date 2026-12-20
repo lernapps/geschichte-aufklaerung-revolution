@@ -179,6 +179,20 @@ blocks:
         explanation:
           de: Rechte, die jeder Mensch von Geburt an hat, zum Beispiel auf Leben und Freiheit.
           en: Rights that every person has from birth, for example to life and freedom.
+      - type: definition
+        term:
+          de: Toleranz
+          en: Tolerance
+        explanation:
+          de: Andere Meinungen und Glauben gelten lassen, auch wenn man sie nicht teilt.
+          en: Letting other opinions and beliefs stand, even if you do not share them.
+      - type: definition
+        term:
+          de: "Quellenkärtchen: Tradition"
+          en: "Source card: intentional"
+        explanation:
+          de: "„Tradition“ heißt hier: Der Text wurde absichtlich gemacht, damit man sich erinnert oder überzeugt wird. Ein „Überrest“ entstand ohne diese Absicht, zum Beispiel ein Einkaufszettel."
+          en: '"Intentional" means here: the text was made on purpose so that it is remembered or convinces. An "unintentional" source arose without this aim, for example a shopping list.'
   - type: section
     id: uebung
     title:
@@ -251,8 +265,8 @@ blocks:
       - id: aufklaerung-tf
         type: true-false
         text:
-          de: "Wahr oder falsch: Nach der Aufklärung sollte man vor allem das glauben, was der König sagt."
-          en: "True or false: according to the Enlightenment one should above all believe what the king says."
+          de: "Stimmt oder stimmt nicht: Nach der Aufklärung sollte man vor allem das glauben, was der König sagt."
+          en: "True or not true: according to the Enlightenment one should above all believe what the king says."
         answer: false
         explanation:
           de: "Falsch. Die Aufklärung sagt: Prüfe selbst mit deiner Vernunft."

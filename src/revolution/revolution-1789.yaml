@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Eine Revolution ist selten ein einziger Tag. Du trägst die Revolution Schritt für Schritt in eine **Revolutionskurve** ein. Sie zeigt, wie **radikal** die Revolution gerade ist: ob sie nur etwas ändern will (unten) oder alles umwerfen will (oben). Erst schätzt du, dann sagst du, warum."
-          en: "A revolution is rarely a single day. You enter the revolution step by step into a **revolution curve**. It shows how **radical** the revolution is at the moment: whether it only wants to change something (bottom) or to overturn everything (top). First you estimate, then you say why."
+          de: "Eine Revolution ist selten ein einziger Tag. Du trägst die Revolution Schritt für Schritt in eine **Revolutionskurve** ein. Sie hat fünf Stufen: 1 gemäßigt (ruhig), 2 reformfreudig (will Dinge verbessern), 3 entschlossen (setzt sich durch), 4 hart (greift scharf durch), 5 radikal (will alles umwerfen). Sie zeigt, wie **radikal** die Revolution gerade ist: ob sie nur etwas ändern will (unten) oder alles umwerfen will (oben). Erst schätzt du, dann sagst du, warum."
+          en: "A revolution is rarely a single day. You enter the revolution step by step into a **revolution curve**. It has five levels: 1 moderate (calm), 2 reform-minded (wants to improve things), 3 determined (pushes things through), 4 harsh (acts sharply), 5 radical (wants to overturn everything). It shows how **radical** the revolution is at the moment: whether it only wants to change something (bottom) or to overturn everything (top). First you estimate, then you say why."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -67,8 +67,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Mai 1789 tagten die **Generalstände** in Versailles. Die Vertreter des Dritten Standes wollten nicht nach Ständen, sondern nach Köpfen abstimmen. So hätten sie mehr Gewicht gehabt. Der König lehnte das ab. Am 17. Juni erklärte sich der Dritte Stand zur **Nationalversammlung**: Er sprach nun für das ganze Volk. Der König ließ ihren Saal sperren. Am 20. Juni trafen sich die Abgeordneten in einem Ballhaus und leisteten den **Ballhausschwur**."
-          en: "In May 1789 the **Estates-General** met in Versailles. The representatives of the Third Estate wanted to vote by heads, not by estates. That would have given them more weight. The king refused. On 17 June the Third Estate declared itself the **National Assembly**: it now spoke for the whole people. The king had their hall closed. On 20 June the deputies met in a tennis court and swore the **Tennis Court Oath**."
+          de: "Im Mai 1789 tagten die **Generalstände** in Versailles. Das ist die Versammlung der Vertreter der drei Stände. Die Vertreter des Dritten Standes wollten nicht nach Ständen, sondern nach Köpfen abstimmen. So hätten sie mehr Gewicht gehabt. Der König lehnte das ab. Am 17. Juni erklärte sich der Dritte Stand zur **Nationalversammlung**: Er sprach nun für das ganze Volk. Der König ließ ihren Saal sperren. Am 20. Juni trafen sich die Abgeordneten in einem Ballhaus und leisteten den **Ballhausschwur**."
+          en: "In May 1789 the **Estates-General** met in Versailles. This is the assembly of the representatives of the three estates. The representatives of the Third Estate wanted to vote by heads, not by estates. That would have given them more weight. The king refused. On 17 June the Third Estate declared itself the **National Assembly**: it now spoke for the whole people. The king had their hall closed. On 20 June the deputies met in a tennis court and swore the **Tennis Court Oath**."
       - type: quote
         text:
           de: Die Nationalversammlung beschließt, dass alle Mitglieder schwören, sich niemals zu trennen und sich überall zu versammeln, bis die Verfassung des Königreichs auf festen Grundlagen steht.
@@ -171,8 +171,8 @@ blocks:
       - id: hoehe-bastille
         type: multiple-choice
         text:
-          de: Auf der Kurve steht der Ballhausschwur bei „reformfreudig“. Die Menschen in Paris stürmten dann die Bastille, mit Gewalt, aber ohne den König zu stürzen. Welche Stufen passen für den Sturm auf die Bastille? Wähle alle, die du gut begründen kannst.
-          en: On the curve the Tennis Court Oath is at "reform-minded". Then the people of Paris stormed the Bastille, with violence but without overthrowing the king. Which levels fit the storming of the Bastille? Choose all you can justify well.
+          de: Auf der Kurve steht der Ballhausschwur bei „reformfreudig“. Die Menschen in Paris stürmten dann die Bastille, mit Gewalt, aber ohne den König zu stürzen. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für den Sturm auf die Bastille? Wähle alle, die du gut begründen kannst.
+          en: On the curve the Tennis Court Oath is at "reform-minded". Then the people of Paris stormed the Bastille, with violence but without overthrowing the king. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the storming of the Bastille? Choose all you can justify well.
         options:
           - text:
               de: "Stufe 1: gemäßigt"

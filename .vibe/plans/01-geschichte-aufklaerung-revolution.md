@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+prePushFailures: 1
+failedChecks: { checks-pass: 4, usable-at-360px: 2 }
 ---
 
 # Plan: geschichte-aufklaerung-revolution, first version
@@ -161,7 +161,7 @@ Wiederholungen: Kap. 1 (absolutismus, renaissance), Kap. 2 (staendegesellschaft)
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.

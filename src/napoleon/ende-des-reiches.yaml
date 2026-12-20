@@ -194,8 +194,8 @@ blocks:
       - id: karte-1806
         type: multiple-choice
         text:
-          de: Vergleiche die beiden Stände der Karte von Deutschland. Was hat sich 1806 verändert? Wähle alle.
-          en: Compare the two stages of the map of Germany. What changed in 1806? Choose all.
+          de: Vergleiche die beiden Ansichten der Karte von Deutschland. Was hat sich 1806 verändert? Wähle alle.
+          en: Compare the two views of the map of Germany. What changed in 1806? Choose all.
         options:
           - text:
               de: Das Reich als ein Gebiet gibt es nicht mehr.
@@ -224,8 +224,8 @@ blocks:
       - id: reich-1806-tf
         type: true-false
         text:
-          de: "Wahr oder falsch: Mit dem Ende des Reiches 1806 wurde Deutschland ein einziger Staat."
-          en: "True or false: with the end of the Empire in 1806 Germany became a single state."
+          de: "Stimmt oder stimmt nicht: Mit dem Ende des Reiches 1806 wurde Deutschland ein einziger Staat."
+          en: "True or not true: with the end of the Empire in 1806 Germany became a single state."
         answer: false
         explanation:
           de: Falsch. Es gab danach mehrere Staaten, zum Beispiel Österreich, Preußen und die Staaten des Rheinbunds. Ein deutscher Staat entstand erst 1871.

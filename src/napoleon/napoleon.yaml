@@ -19,11 +19,11 @@ blocks:
           de: |
             **Leitfrage:** Hat Napoleon die Revolution vollendet oder beendet?
 
-            Nach dem Terror regierte in Frankreich ein schwaches **Direktorium**. Ein junger General nutzte das aus: Napoleon Bonaparte.
+            Nach dem Terror regierte in Frankreich ein schwaches **Direktorium**. Ein junger General nutzte das aus: Napoleon Bonaparte. Das **Direktorium** war eine Regierung aus fünf Männern.
           en: |
             **Key question:** Did Napoleon complete the revolution or end it?
 
-            After the terror a weak **Directory** governed France. A young general took advantage of this: Napoleon Bonaparte.
+            After the terror a weak **Directory** governed France. A young general took advantage of this: Napoleon Bonaparte. The **Directory** was a government of five men.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -228,7 +228,7 @@ blocks:
       - type: text
         text:
           de: "Napoleon wurde 1769 auf Korsika geboren. Er war Offizier und gewann als General viele Schlachten. Am 9. November 1799 stürzte er mit einem **Staatsstreich** das Direktorium und wurde **Erster Konsul**. Die Menschen waren der Unruhe müde. Bald hatte er alle Macht. 1802 ließ er sich zum Konsul auf Lebenszeit wählen. Das Schaubild zeigt seine Ordnung:"
-          en: "Napoleon was born on Corsica in 1769. He was an officer and as a general won many battles. On 9 November 1799 he overthrew the Directory in a **coup** and became **First Consul**. People were tired of unrest. Soon he had all power. In 1802 he had himself elected consul for life. The diagram shows his order:"
+          en: "Napoleon was born on Corsica in 1769. He was an officer and as a general won many battles. On 9 November 1799 he overthrew the Directory in a **coup** and became **First Consul**. People were tired of unrest. Soon he had all power. In 1802 he had himself elected consul for life. The diagram shows his system of government:"
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -367,8 +367,8 @@ blocks:
           en: Diagram of Napoleon's Empire. Napoleon appoints the Senate and the prefects. The citizens confirm Napoleon in votes. The prefects obey Napoleon.
       - type: text
         text:
-          de: "Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember 1804 krönte sich Napoleon in Paris zum **Kaiser der Franzosen**. Er behielt Teile der Revolution: gleiche Rechte vor dem Gesetz und ein Gesetzbuch, den **Code civil**. Frauen stellte dieses Gesetzbuch aber schlechter."
-          en: "Compare with 1791 and 1793: again power lies with one man. In December 1804 Napoleon crowned himself in Paris **Emperor of the French**. He kept parts of the revolution: equal rights before the law and a law book, the **Code civil**. But this law book put women at a disadvantage."
+          de: "Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember 1804 krönte sich Napoleon in Paris zum **Kaiser der Franzosen**. Er behielt Teile der Revolution: gleiche Rechte vor dem Gesetz und ein Gesetzbuch, den **Code civil**. Frauen stellte dieses Gesetzbuch aber schlechter. Außerdem führte Napoleon 1802 die Sklaverei in den französischen Kolonien wieder ein."
+          en: "Compare with 1791 and 1793: again power lies with one man. In December 1804 Napoleon crowned himself in Paris **Emperor of the French**. He kept parts of the revolution: equal rights before the law and a law book, the **Code civil**. But this law book put women at a disadvantage. In 1802 Napoleon also reintroduced slavery in the French colonies."
       - type: text
         text:
           de: Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Beide Bilder sind **Nachzeichnungen** (eigene Zeichnungen, heute gemacht) nach Motiven aus Gemälden und Darstellungen.
@@ -392,8 +392,8 @@ blocks:
           de: "Eine Zeichnung: Ein Mann steht in der Mitte und hält eine Krone über eine kniende Frau. Der Papst sitzt links und schaut zu."
           en: "A drawing: a man stands in the middle and holds a crown over a kneeling woman. The pope sits on the left and watches."
         caption:
-          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv eines Gemäldes von 1806/07: Napoleon krönt Josephine im Beisein des Papstes. Die Kaiserkrone hatte er sich zuvor selbst aufgesetzt."
-          en: "Redrawing (own drawing) after the motif of a painting of 1806/07: Napoleon crowns Josephine in the presence of the pope. He had first put the imperial crown on himself."
+          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv des Gemäldes „Die Krönung Napoleons“ von Jacques-Louis David (1806/07): Napoleon krönt Josephine im Beisein des Papstes. Die Kaiserkrone hatte er sich zuvor selbst aufgesetzt."
+          en: 'Redrawing (own drawing) after the motif of the painting "The Coronation of Napoleon" by Jacques-Louis David (1806/07): Napoleon crowns Josephine in the presence of the pope. He had first put the imperial crown on himself.'
         source:
           de: eigene Zeichnung
           en: own drawing
@@ -408,11 +408,11 @@ blocks:
           de: |
             Was heißt das? 800 bekam Karl seine Macht vom Papst. 1804 zeigte Napoleon: Meine Macht kommt von mir und vom Volk, nicht von der Kirche.
 
-            Als Kaiser führte Napoleon viele Kriege. Er besiegte Österreich und Russland 1805 bei Austerlitz, danach Preußen. Bis 1810 stand fast ganz Europa unter seiner Herrschaft, entweder als Teil Frankreichs oder als abhängiger Staat. Auf der Karte kannst du die Stände umschalten.
+            Als Kaiser führte Napoleon viele Kriege. Er besiegte Österreich und Russland 1805 bei Austerlitz, danach Preußen. Bis 1810 stand fast ganz Europa unter seiner Herrschaft, entweder als Teil Frankreichs oder als abhängiger Staat. Auf der Karte kannst du zwischen den Jahren umschalten.
           en: |
             What does that mean? In 800 Charlemagne got his power from the pope. In 1804 Napoleon showed: my power comes from me and from the people, not from the church.
 
-            As emperor Napoleon fought many wars. He defeated Austria and Russia in 1805 at Austerlitz, then Prussia. By 1810 almost all of Europe was under his rule, either as part of France or as a dependent state. On the map you can switch the stages.
+            As emperor Napoleon fought many wars. He defeated Austria and Russia in 1805 at Austerlitz, then Prussia. By 1810 almost all of Europe was under his rule, either as part of France or as a dependent state. On the map you can switch between the years.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -503,7 +503,7 @@ blocks:
           de: Staatsstreich
           en: Coup
         explanation:
-          de: Ein gewaltsamer oder heimlicher Sturz der Regierung durch eine Gruppe aus dem Staat selbst.
+          de: Wenn Mächtige im Staat die Regierung heimlich oder mit Gewalt absetzen.
           en: A violent or secret overthrow of the government by a group from within the state itself.
       - type: definition
         term:
@@ -512,6 +512,20 @@ blocks:
         explanation:
           de: "Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz, Schutz des Eigentums. Es wurde ein Vorbild in Europa."
           en: "Napoleon's law book of 1804: equal rights before the law, protection of property. It became a model in Europe."
+      - type: definition
+        term:
+          de: Direktorium
+          en: Directory
+        explanation:
+          de: Die schwache Regierung aus fünf Männern in Frankreich von 1795 bis 1799.
+          en: The weak government of five men in France from 1795 to 1799.
+      - type: definition
+        term:
+          de: Erster Konsul
+          en: First Consul
+        explanation:
+          de: "Der Titel Napoleons nach 1799: der Chef der Regierung Frankreichs."
+          en: "Napoleon's title after 1799: the head of the government of France."
   - type: section
     id: uebung
     title:
@@ -551,8 +565,8 @@ blocks:
       - id: karte-dazu
         type: multiple-choice
         text:
-          de: Auf der Karte siehst du die Stände 1799 und 1810. Was kam zwischen 1799 und 1810 neu hinzu? Wähle alle.
-          en: On the map you see the stages 1799 and 1810. What was new between 1799 and 1810? Choose all.
+          de: Auf der Karte siehst du die Ansichten 1799 und 1810. Was kam zwischen 1799 und 1810 neu hinzu? Wähle alle.
+          en: On the map you see the views 1799 and 1810. What was new between 1799 and 1810? Choose all.
         options:
           - text:
               de: Der Rheinbund
@@ -566,7 +580,7 @@ blocks:
               en: A kingdom of Spain under Napoleon's brother
             correct: true
             info:
-              de: Napoleon setzte seinen Bruder Joseph als König ein.
+              de: Napoleon setzte seinen Bruder Joseph als König von Spanien ein.
               en: Napoleon installed his brother Joseph as king.
           - text:
               de: Die Republik Frankreich ohne König
@@ -581,8 +595,8 @@ blocks:
       - id: hoehe-napoleon
         type: multiple-choice
         text:
-          de: Auf der Kurve steht 1799 der Staatsstreich bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
-          en: On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. Which levels fit the Empire? Choose all you can justify.
+          de: Auf der Kurve steht 1799 der Staatsstreich bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
+          en: On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the Empire? Choose all you can justify.
         options:
           - text:
               de: "Stufe 1: gemäßigt"
@@ -614,7 +628,7 @@ blocks:
               en: "No: the revolution is ended, not driven further."
         explanation:
           de: "Die Kurve endet unten: Nach dem Terror kehrt die Herrschaft eines Einzelnen zurück."
-          en: "The curve ends low: after the terror the rule of one person returns."
+          en: "The curve ends low: after the terror one-man rule returns."
       - id: urteil-napoleon
         type: single-choice
         text:

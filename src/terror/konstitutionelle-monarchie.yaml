@@ -195,12 +195,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Am 3. September 1791 trat die Verfassung in Kraft. Frankreich blieb ein Königreich, aber der König war an die Verfassung gebunden. Man nennt das **konstitutionelle Monarchie**. Das Schaubild zeigt, wer was bestimmte.
-          en: On 3 September 1791 the constitution came into force. France stayed a kingdom, but the king was bound by the constitution. This is called a **constitutional monarchy**. The diagram shows who decided what.
+          de: Am 3. September 1791 beschloss die Nationalversammlung die Verfassung. Mitte September nahm der König sie an. Frankreich blieb ein Königreich, aber der König war an die Verfassung gebunden. Man nennt das **konstitutionelle Monarchie**. Das Schaubild zeigt, wer was bestimmte.
+          en: On 3 September 1791 the National Assembly passed the constitution. In mid-September the king accepted it. France stayed a kingdom, but the king was bound by the constitution. This is called a **constitutional monarchy**. The diagram shows who decided what.
       - type: quote
         text:
-          de: Alle Gewalt geht von der Nation aus. Die Nation kann sie nur durch Vertreter ausüben.
-          en: All power comes from the nation. The nation can only exercise it through representatives.
+          de: Alle Gewalt geht von der Nation aus. Die Nation kann sie nur durch Übertragung ausüben, also durch Vertreter.
+          en: All power comes from the nation. The nation can only exercise it by delegation, that is, through representatives.
         origin:
           author: Nationalversammlung
           work:
@@ -230,8 +230,8 @@ blocks:
               en: An article of the constitution
           - - de: Wer?
               en: Who?
-            - de: Die Nationalversammlung, Männer aus dem Dritten Stand und dem Adel
-              en: The National Assembly, men from the Third Estate and the nobility
+            - de: Die Nationalversammlung, Männer aus dem Dritten Stand, dem Adel und dem Klerus
+              en: The National Assembly, men from the Third Estate, the nobility and the clergy
           - - de: Wann?
               en: When?
             - de: "1791"
@@ -425,6 +425,13 @@ blocks:
         explanation:
           de: Das Recht, einen Beschluss aufzuhalten. Der König konnte 1791 Gesetze eine Zeit lang aufhalten.
           en: The right to hold up a decision. In 1791 the king could hold up laws for a time.
+      - type: definition
+        term:
+          de: Verfassung
+          en: Constitution
+        explanation:
+          de: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
+          en: The most important law of a state. It lays down who may decide what.
   - type: section
     id: uebung
     title:
@@ -488,8 +495,8 @@ blocks:
       - id: hoehe-verfassung
         type: multiple-choice
         text:
-          de: Auf der Kurve steht der Sturm auf die Bastille bei „entschlossen“, die Menschenrechte bei „reformfreudig“. Die Verfassung von 1791 behält den König und ordnet die Macht. Welche Stufen passen für die Verfassung? Wähle alle, die du begründen kannst.
-          en: On the curve the storming of the Bastille stands at "determined", the human rights at "reform-minded". The constitution of 1791 keeps the king and orders power. Which levels fit the constitution? Choose all you can justify.
+          de: Auf der Kurve steht der Sturm auf die Bastille bei „entschlossen“, die Menschenrechte bei „reformfreudig“. Die Verfassung von 1791 behält den König und ordnet die Macht. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für die Verfassung? Wähle alle, die du begründen kannst.
+          en: On the curve the storming of the Bastille stands at "determined", the human rights at "reform-minded". The constitution of 1791 keeps the king and orders power. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the constitution? Choose all you can justify.
         options:
           - text:
               de: "Stufe 1: gemäßigt"
@@ -543,12 +550,12 @@ blocks:
               de: Das ist der Grund für die niedrige Stufe.
               en: That is the reason for the low level.
           - text:
-              de: Sie schaffte alle Vorrechte nicht ab.
-              en: It did not abolish any privileges.
+              de: Sie führte neue Vorrechte für den Adel ein.
+              en: It introduced new privileges for the nobility.
             correct: false
             info:
-              de: "Doch: Die Vorrechte der Stände fielen schon 1789."
-              en: "Yes it did: the privileges of the estates fell already in 1789."
+              de: "Nein: Die Vorrechte der Stände fielen schon 1789."
+              en: "No: the privileges of the estates had already fallen in 1789."
           - text:
               de: Sie gab allen Menschen das Wahlrecht.
               en: It gave all people the right to vote.

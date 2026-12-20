@@ -51,8 +51,8 @@ blocks:
               en: An article of a declaration
           - - de: Wer?
               en: Who?
-            - de: Die Nationalversammlung, fast nur Männer aus dem Dritten Stand und dem Adel
-              en: The National Assembly, almost only men from the Third Estate and the nobility
+            - de: Die Nationalversammlung, fast nur Männer aus Drittem Stand, Adel und Klerus
+              en: The National Assembly, almost only men from the Third Estate, nobility and clergy
           - - de: Wann?
               en: When?
             - de: 26. August 1789
@@ -196,8 +196,8 @@ blocks:
             **Jacques Moreau** (farmer, invented): "If the dues to the lord fall away, every word counts for me. But first the land must be mine."
       - type: text
         text:
-          de: "Die Kurve zeigt, bis zu welcher Stufe die vier die Revolution jetzt wünschen. Das ist ihre Meinung, kein Beweis. **Heute** steht das Wichtigste aus der Erklärung im **Grundgesetz** der Bundesrepublik Deutschland von 1949:"
-          en: "The curve shows up to which level the four want the revolution to go now. That is their opinion, not proof. **Today** the most important part of the declaration stands in the **Basic Law** of the Federal Republic of Germany of 1949:"
+          de: "Auf der Kurve zeigen die Buchstaben A, P, M und B, welche Stufe sich jede Figur wünscht (A = Armand, P = Étienne, M = Marie, B = Jacques). Das ist ihre Meinung, kein Beweis. **Heute** steht das Wichtigste aus der Erklärung im **Grundgesetz** der Bundesrepublik Deutschland von 1949:"
+          en: "On the curve the letters A, P, M and F show which level each character wishes for (A = Armand, P = Étienne, M = Marie, F = Jacques). That is their opinion, not proof. **Today** the most important part of the declaration stands in the **Basic Law** of the Federal Republic of Germany of 1949:"
       - type: quote
         text:
           de: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
@@ -228,6 +228,20 @@ blocks:
         explanation:
           de: Die Verfassung der Bundesrepublik Deutschland von 1949. Sie beginnt mit den Grundrechten.
           en: The constitution of the Federal Republic of Germany of 1949. It begins with the basic rights.
+      - type: definition
+        term:
+          de: Nation
+          en: Nation
+        explanation:
+          de: Alle Menschen eines Landes zusammen, als Volk gesehen.
+          en: All the people of a country together, seen as one people.
+      - type: definition
+        term:
+          de: Vorrechte
+          en: Privileges
+        explanation:
+          de: Rechte, die nur eine Gruppe hat, zum Beispiel der Adel, und andere nicht.
+          en: Rights that only one group has, for example the nobility, and others do not.
   - type: section
     id: uebung
     title:
@@ -237,8 +251,8 @@ blocks:
       - id: hoehe-menschenrechte
         type: multiple-choice
         text:
-          de: Die Erklärung der Menschenrechte ist ein Text, kein Kampf. Sie will aber die alte Ordnung der Vorrechte beenden. Welche Stufen passen für die Erklärung auf der Revolutionskurve? Wähle alle, die du gut begründen kannst.
-          en: The declaration of human rights is a text, not a fight. But it wants to end the old order of privileges. Which levels fit the declaration on the revolution curve? Choose all you can justify well.
+          de: Die Erklärung der Menschenrechte ist ein Text, kein Kampf. Sie will aber die alte Ordnung der Vorrechte beenden. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für die Erklärung auf der Revolutionskurve? Wähle alle, die du gut begründen kannst.
+          en: The declaration of human rights is a text, not a fight. But it wants to end the old order of privileges. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the declaration on the revolution curve? Choose all you can justify well.
         options:
           - text:
               de: "Stufe 1: gemäßigt"

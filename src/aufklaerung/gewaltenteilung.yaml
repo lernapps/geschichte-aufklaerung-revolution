@@ -404,7 +404,7 @@ blocks:
         options:
           - text:
               de: Damit keiner die Macht missbrauchen kann, weil die anderen ihn kontrollieren.
-              en: So that no one can abuse power, because the others check him.
+              en: So that no one can abuse power, because the others check them.
             correct: true
             info:
               de: "Das ist Montesquieus Gedanke: Macht begrenzt Macht."
