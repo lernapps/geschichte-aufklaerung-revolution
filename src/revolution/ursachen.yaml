@@ -1,0 +1,289 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ursachen der Französischen Revolution
+  en: Causes of the French Revolution
+description:
+  de: "Warum es 1789 in Frankreich zur Revolution kam: Ursachen und Anlass."
+  en: "Why the revolution came in France in 1789: causes and trigger."
+competencies:
+  - ursachen-der-franzoesischen-revolution
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage
+      en: Key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage:** Warum wurde aus der Unzufriedenheit in Frankreich eine Revolution, und wem nützte sie?
+
+            Am Ende dieses Kapitels antwortest du darauf mit Gründen. Zuerst die Zeit: Die Revolution beginnt 1789, hundert Jahre nach dem Sonnenkönig Ludwig XIV.
+          en: |
+            **Key question:** Why did unhappiness in France turn into a revolution, and who gained from it?
+
+            At the end of this chapter you answer it with reasons. First the time: the revolution begins in 1789, after the age of the Sun King Louis XIV.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1789
+            bis: 1795
+            name:
+              de: Die Revolution
+              en: The revolution
+          frueher:
+            - name:
+                de: Absolutismus
+                en: Absolutism
+              jahr: 1661
+            - name:
+                de: Aufklärung
+                en: Enlightenment
+              jahr: 1748
+          ereignisse:
+            - name:
+                de: Revolution beginnt
+                en: Revolution begins
+              jahr: 1789
+          texte:
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: large timeline"
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            kaestchen:
+              de: ""
+              en: ""
+            satz:
+              de: Zeitstrahl der Neuzeit. Markiert ist der Beginn der Französischen Revolution im Jahr 1789, davor die Zeit des Absolutismus und der Aufklärung.
+              en: Timeline of modern times. Marked is the start of the French Revolution in 1789, before it the time of absolutism and the Enlightenment.
+        nojs:
+          de: "Zeitstrahl: Die Revolution beginnt 1789. Davor liegen Absolutismus (um 1661) und Aufklärung (um 1748)."
+          en: "Timeline: the revolution begins in 1789. Before it come absolutism (about 1661) and the Enlightenment (about 1748)."
+  - type: section
+    id: erklaerung
+    title:
+      de: Drei Stände und eine Karikatur
+      en: Three estates and a cartoon
+    blocks:
+      - type: text
+        text:
+          de: "Frankreich war 1789 in drei **Stände** geteilt. Der **Erste Stand** waren die Geistlichen, der **Zweite Stand** der Adel. Zum **Dritten Stand** gehörten alle anderen: Bürger, Handwerker, Bauern, fast alle Menschen im Land. Die ersten zwei Stände zahlten kaum Steuern und hatten Vorrechte. Der Dritte Stand zahlte fast alles und durfte kaum mitbestimmen."
+          en: "In 1789 France was divided into three **estates**. The **First Estate** was the clergy, the **Second Estate** the nobility. The **Third Estate** was everyone else: townspeople, craftspeople, farmers, almost all people in the country. The first two estates paid hardly any taxes and had privileges. The Third Estate paid almost everything and had hardly any say."
+      - type: labelled-figure
+        image: images/gesellschaftspyramide-3.svg
+        alt:
+          de: "Eine Pyramide aus drei Stufen. Oben steht 1 der Erste Stand, die Geistlichen. In der Mitte steht 2 der Zweite Stand, der Adel. Unten steht 3 der Dritte Stand, alle anderen: Bürger, Handwerker und Bauern. Oben sind wenige Menschen, unten fast alle."
+          en: "A pyramid of three layers. At the top is 1 the First Estate, the clergy. In the middle is 2 the Second Estate, the nobility. At the bottom is 3 the Third Estate, everyone else: townspeople, craftspeople and farmers. At the top are few people, at the bottom almost everyone."
+        caption:
+          de: Frankreich vor 1789 als Pyramide. Je höher die Stufe, desto weniger Menschen und desto mehr Vorrechte. Darstellung (eigene Zeichnung).
+          en: France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Representation (own drawing).
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC-BY-4.0
+        labels:
+          - marker: ▲
+            x: 50
+            y: 4
+            text:
+              de: Wenige Menschen
+              en: A few people
+          - marker: "1"
+            x: 50
+            y: 25
+            text:
+              de: "Erster Stand: Geistliche"
+              en: "First Estate: clergy"
+          - marker: "2"
+            x: 50
+            y: 52
+            text:
+              de: "Zweiter Stand: Adel"
+              en: "Second Estate: nobility"
+          - marker: "3"
+            x: 50
+            y: 79
+            text:
+              de: "Dritter Stand: alle anderen"
+              en: "Third Estate: everyone else"
+          - marker: ▼
+            x: 50
+            y: 97
+            text:
+              de: Fast alle Menschen
+              en: Almost everyone
+      - type: text
+        text:
+          de: "Im Jahr 1789 verbreiteten sich Karikaturen. Eine zeigt einen Bauern, der einen Geistlichen und einen Adligen auf dem Rücken trägt. Hier siehst du eine **Nachzeichnung**: Sie ist eine Darstellung von heute nach dem Motiv der Karikatur."
+          en: "In 1789 cartoons spread. One shows a farmer who carries a clergyman and a nobleman on his back. Here you see a **redrawing**: it is an account made today after the motif of the cartoon."
+      - type: figure
+        image: images/karikatur-drei-staende.svg
+        alt:
+          de: "Eine Zeichnung: Ein gebeugter Bauer trägt einen Geistlichen mit spitzer Mütze auf dem Rücken, auf dem Geistlichen sitzt ein Adliger mit Hut."
+          en: "A drawing: a bent farmer carries a clergyman with a pointed hat on his back, and on the clergyman sits a nobleman with a hat."
+        caption:
+          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv einer anonymen Karikatur von 1789: Der Bauer trägt die ersten beiden Stände."
+          en: "Redrawing (own drawing) after the motif of an anonymous cartoon of 1789: the farmer carries the first two estates."
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC-BY-4.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Karikatur
+          en: Source card for the cartoon
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Eine Karikatur: Ein Bauer trägt einen Geistlichen und einen Adligen."
+              en: "A cartoon: a farmer carries a clergyman and a nobleman."
+          - - de: Wer?
+              en: Who?
+            - de: Unbekannte Zeichner (die Nachzeichnung ist von heute)
+              en: Unknown artists (the redrawing is from today)
+          - - de: Wann?
+              en: When?
+            - de: 1789 und in den Jahren davor
+              en: 1789 and the years before
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Menschen auf der Straße, die die Bilder kauften
+              en: For people in the street who bought the pictures
+          - - de: Warum?
+              en: Why?
+            - de: "Sie wollte zeigen: Der Dritte Stand trägt die Last der anderen."
+              en: "It wanted to show: the Third Estate carries the burden of the others."
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich gezeichnet, um zu überzeugen"
+              en: "Intentional: drawn on purpose to convince"
+      - type: text
+        text:
+          de: |
+            Aber der Stand war nicht der einzige Grund. Man unterscheidet **Ursachen** (sie bestehen lange) und den **Anlass** (er löst es aus).
+
+            - **Ursachen:** Der Staat hatte hohe Schulden, auch durch Kriege und die Hofhaltung. Die Steuern waren ungerecht verteilt. Die Ideen der Aufklärung sagten: Alle Menschen sind frei und gleich.
+            - **Anlass:** Nach einer schlechten Ernte 1788 stieg der Brotpreis stark. Der König rief im Mai 1789 die **Generalstände** zusammen, die Vertreter der drei Stände, um das Geld zu regeln.
+          en: |
+            But the estate was not the only reason. We tell **causes** (they last a long time) from the **trigger** (it sets things off).
+
+            - **Causes:** The state had large debts, also from wars and the royal court. Taxes were spread unfairly. The ideas of the Enlightenment said: all people are free and equal.
+            - **Trigger:** After a bad harvest in 1788, the price of bread rose sharply. In May 1789 the king called the **Estates-General**, the representatives of the three estates, to settle the money.
+      - type: definition
+        term:
+          de: Stände
+          en: Estates
+        explanation:
+          de: "Gruppen, in die man die Menschen nach ihrer Geburt einteilte: Geistliche, Adel und alle anderen."
+          en: "Groups into which people were divided by birth: clergy, nobility and everyone else."
+      - type: definition
+        term:
+          de: Generalstände
+          en: Estates-General
+        explanation:
+          de: Die Versammlung der Vertreter der drei Stände in Frankreich. Sie tagte 1789 zum ersten Mal seit 1614.
+          en: The assembly of representatives of the three estates in France. In 1789 it met for the first time since 1614.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practise
+    blocks:
+      - id: ursache-anlass
+        type: multiple-choice
+        text:
+          de: Du liest eine Aufzählung zur Revolution von 1789. Was davon war ein Anlass und keine Ursache? Wähle den Anlass.
+          en: You read a list about the revolution of 1789. Which of these was a trigger and not a cause? Choose the trigger.
+        options:
+          - text:
+              de: Der Brotpreis stieg nach der schlechten Ernte stark an.
+              en: The price of bread rose sharply after the bad harvest.
+            correct: true
+            info:
+              de: "Das war der Anlass: Er traf viele Menschen plötzlich und machte sie wütend."
+              en: "This was the trigger: it hit many people suddenly and made them angry."
+          - text:
+              de: Die Steuern waren ungerecht verteilt.
+              en: Taxes were spread unfairly.
+            correct: false
+            info:
+              de: Das bestand schon lange. Es ist eine Ursache.
+              en: That had lasted a long time. It is a cause.
+          - text:
+              de: Der Staat hatte hohe Schulden.
+              en: The state had large debts.
+            correct: false
+            info:
+              de: Die Schulden wuchsen über Jahre. Es ist eine Ursache.
+              en: The debts grew over years. It is a cause.
+        explanation:
+          de: Eine Ursache wirkt lange, ein Anlass kommt plötzlich und löst das Ereignis aus.
+          en: A cause works for a long time, a trigger comes suddenly and sets the event off.
+      - id: karikatur-sinn
+        type: single-choice
+        text:
+          de: Die Karikatur zeigt einen Bauern, der einen Geistlichen und einen Adligen trägt. Was wollte sie sagen?
+          en: The cartoon shows a farmer carrying a clergyman and a nobleman. What did it want to say?
+        options:
+          - text:
+              de: Der Dritte Stand trägt die Last der beiden anderen Stände.
+              en: The Third Estate carries the burden of the two other estates.
+            correct: true
+            info:
+              de: "So ist es gemeint: Die Bauern zahlten die Steuern, die anderen nicht."
+              en: "That is the meaning: the farmers paid the taxes, the others did not."
+          - text:
+              de: Geistliche und Adlige sind gute Freunde der Bauern.
+              en: Clergy and nobles are good friends of the farmers.
+            correct: false
+            info:
+              de: Das Bild will Ärger zeigen, keine Freundschaft.
+              en: The picture wants to show anger, not friendship.
+          - text:
+              de: Bauern sind stärker als Adlige.
+              en: Farmers are stronger than nobles.
+            correct: false
+            info:
+              de: Es geht um Lasten und Steuern, nicht um Muskeln.
+              en: It is about burdens and taxes, not about muscles.
+        explanation:
+          de: Eine Karikatur übertreibt mit Absicht. Sie will überzeugen und ist darum eine Tradition, kein neutraler Bericht.
+          en: A cartoon exaggerates on purpose. It wants to convince and is therefore intentional, not a neutral report.

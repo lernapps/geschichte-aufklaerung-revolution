@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/revolutionen
+title:
+  de: Aufklärung und Französische Revolution
+  en: The Enlightenment and the French Revolution
+intro:
+  de: |
+    Die Aufklärung stellte die Macht der Könige in Frage. In Amerika und Frankreich wurden Menschenrechte und Verfassungen erkämpft. Danach veränderte Napoleon ganz Europa. Du liest Quellen, Karten und Schaubilder, trägst jede Phase der Revolution in eine Kurve ein und urteilst mit vier erfundenen Menschen aus Frankreich.
+  en: |
+    The Enlightenment questioned the power of kings. In America and France human rights and constitutions were fought for. Afterwards Napoleon changed the whole of Europe. You read sources, maps and diagrams, enter each phase of the revolution into a curve and judge together with four invented people from France.
+languages: [de, en]
+chapters: [revolution]
