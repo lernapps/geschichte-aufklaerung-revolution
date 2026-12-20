@@ -371,8 +371,8 @@ blocks:
           en: "Compare with 1791 and 1793: again power lies with one man. In December 1804 Napoleon crowned himself in Paris **Emperor of the French**. He kept parts of the revolution: equal rights before the law and a law book, the **Code civil**. But this law book put women at a disadvantage. In 1802 Napoleon also reintroduced slavery in the French colonies."
       - type: text
         text:
-          de: Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Beide Bilder sind **Nachzeichnungen** (eigene Zeichnungen, heute gemacht) nach Motiven aus Gemälden und Darstellungen.
-          en: You can compare the coronation of 1804 with that of Charlemagne in the year 800. Both pictures are **redrawings** (own drawings, made today) after motifs of paintings and accounts.
+          de: Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
+          en: You can compare the coronation of 1804 with that of Charlemagne in the year 800. You see the painting of 1804 in the original. Napoleon had it painted to show himself this way. So it is a picture with a purpose.
       - type: figure
         image: images/kroenung-800.svg
         alt:
@@ -387,18 +387,18 @@ blocks:
         author: Oliver Jägle
         licence: CC-BY-4.0
       - type: figure
-        image: images/kroenung-1804.svg
+        image: images/david-sacre-napoleon.jpg
         alt:
-          de: "Eine Zeichnung: Ein Mann steht in der Mitte und hält eine Krone über eine kniende Frau. Der Papst sitzt links und schaut zu."
-          en: "A drawing: a man stands in the middle and holds a crown over a kneeling woman. The pope sits on the left and watches."
+          de: "Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte steht Napoleon und hält eine Krone über Josephine, die vor ihm kniet. Hinter ihm sitzt der Papst. Viele Gäste schauen zu."
+          en: "A large painting of a coronation in Notre-Dame: in the middle Napoleon stands and holds a crown above Josephine, who kneels before him. Behind him sits the pope. Many guests look on."
         caption:
-          de: "Nachzeichnung (eigene Zeichnung) nach dem Motiv des Gemäldes „Die Krönung Napoleons“ von Jacques-Louis David (1806/07): Napoleon krönt Josephine im Beisein des Papstes. Die Kaiserkrone hatte er sich zuvor selbst aufgesetzt."
-          en: 'Redrawing (own drawing) after the motif of the painting "The Coronation of Napoleon" by Jacques-Louis David (1806/07): Napoleon crowns Josephine in the presence of the pope. He had first put the imperial crown on himself.'
+          de: "Darstellung (Gemälde, Original): „Die Krönung Napoleons“ von Jacques-Louis David, 1805 bis 1807, Louvre. Napoleon krönt Josephine, die Kaiserkrone hatte er sich vorher selbst aufgesetzt."
+          en: 'Account (painting, original): "The Coronation of Napoleon" by Jacques-Louis David, 1805 to 1807, Louvre. Napoleon crowns Josephine; he had first put the imperial crown on himself.'
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        author: Oliver Jägle
-        licence: CC-BY-4.0
+          de: Wikimedia Commons, Reproduktion, verkleinert
+          en: Wikimedia Commons, reproduction, reduced
+        author: Jacques-Louis David
+        licence: gemeinfrei
       - type: text
         text:
           de: "Der Unterschied: **800** setzte der Papst Karl die Krone auf. **1804** krönte sich Napoleon selbst, und der Papst sah zu."

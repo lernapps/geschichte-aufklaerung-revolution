@@ -214,6 +214,19 @@ blocks:
           de: Amtlicher Text, englisch in eigener Übersetzung
           en: Official text, English in own translation
         licence: CC0-1.0
+      - type: figure
+        image: images/le-barbier-menschenrechte.jpg
+        alt:
+          de: "Ein Gemälde: Zwei Tafeln wie Gesetzestafeln mit den Artikeln der Erklärung, darüber ein Auge in einem Dreieck und allegorische Figuren."
+          en: "A painting: two tablets like law tablets with the articles of the declaration, above them an eye in a triangle and allegorical figures."
+        caption:
+          de: "Original: Die Erklärung der Menschen- und Bürgerrechte von 1789, Gemälde (zugeschrieben Jean-Jacques-François Le Barbier), Musée Carnavalet."
+          en: "Original: The Declaration of the Rights of Man and of the Citizen of 1789, painting (attributed to Jean-Jacques-François Le Barbier), Musée Carnavalet."
+        source:
+          de: Wikimedia Commons, Reproduktion des Musée Carnavalet
+          en: Wikimedia Commons, reproduction of the Musée Carnavalet
+        author: Le Barbier (zugeschrieben)
+        licence: CC0-1.0
       - type: definition
         term:
           de: Menschen- und Bürgerrechte
