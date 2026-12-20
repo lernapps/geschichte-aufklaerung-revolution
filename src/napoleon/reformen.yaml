@@ -149,33 +149,40 @@ blocks:
       - id: reformen-grund
         type: single-choice
         text:
-          de: Warum reformierten Stein und Hardenberg Preußen?
-          en: Why did Stein and Hardenberg reform Prussia?
+          de: Wie lässt sich erklären, dass Preußen nach 1806 seine Bauern befreite, obwohl der König ein Herrscher blieb?
+          en: How can one explain that Prussia freed its peasants after 1806 although the king remained a ruler?
         options:
           - text:
-              de: Nach der Niederlage gegen Napoleon wollten sie den Staat stärken und modernisieren.
-              en: After the defeat by Napoleon they wanted to strengthen and modernise the state.
+              de: Nach der Niederlage wollte der Staat sich stärken, und freie Bauern machten ihn wirtschaftlich leistungsfähiger.
+              en: After the defeat the state wanted to strengthen itself, and free peasants made it economically more capable.
             correct: true
             info:
-              de: Die Niederlage war der Anlass, die Reformen kamen von oben.
-              en: The defeat was the trigger; the reforms came from above.
+              de: Reformen von oben sollten Revolution verhindern und den Staat stärken.
+              en: Reforms from above were meant to prevent revolution and strengthen the state.
           - text:
-              de: Das Volk hatte den König gestürzt.
-              en: The people had overthrown the king.
+              de: Die Bauern hatten den König durch einen Aufstand dazu gezwungen.
+              en: The peasants had forced the king by an uprising.
             correct: false
             info:
-              de: Das war in Frankreich so, nicht in Preußen.
-              en: That was so in France, not in Prussia.
+              de: Es gab keinen Aufstand. Die Reformen kamen von oben.
+              en: There was no uprising. The reforms came from above.
           - text:
-              de: Napoleon befahl jede einzelne Reform.
-              en: Napoleon ordered every single reform.
+              de: Napoleon hatte befohlen, die Bauern in ganz Europa zu befreien.
+              en: Napoleon had ordered that peasants be freed all over Europe.
             correct: false
             info:
               de: Die Reformer handelten selbst. Frankreich war nur ein Vorbild.
               en: The reformers acted themselves. France was only a model.
+          - text:
+              de: Der König war überzeugt, dass alle Menschen gleich sind, und wollte das sofort überall umsetzen.
+              en: The king was convinced that all people are equal and wanted to apply this at once everywhere.
+            correct: false
+            info:
+              de: "Die Reformen blieben begrenzt: Bauern mussten sich das Land freikaufen."
+              en: "The reforms stayed limited: peasants had to buy their land free."
         explanation:
-          de: Reformen von oben sollten Revolution verhindern und den Staat stärken.
-          en: Reforms from above were meant to prevent revolution and strengthen the state.
+          de: Reformer handelten nach der Niederlage, um den Staat zu stärken.
+          en: Reformers acted after the defeat to strengthen the state.
   - type: section
     id: urteil
     title:
@@ -207,14 +214,21 @@ blocks:
               de: Auch das zeigt Wirkung über Frankreich hinaus.
               en: That too shows an effect beyond France.
           - text:
-              de: Napoleon ließ sich zum Kaiser krönen.
-              en: Napoleon had himself crowned emperor.
+              de: Napoleon führte 1802 die Sklaverei in den Kolonien wieder ein.
+              en: In 1802 Napoleon reintroduced slavery in the colonies.
             correct: false
             info:
-              de: Das spricht eher dafür, dass er die Revolution beendete.
-              en: That rather suggests he ended the revolution.
+              de: Das widerspricht der Gleichheit, es ist also kein Beleg dafür.
+              en: That contradicts equality, so it is no evidence for it.
+          - text:
+              de: Napoleon ließ sich vom Volk in Abstimmungen bestätigen.
+              en: Napoleon had himself confirmed by the people in votes.
+            correct: false
+            info:
+              de: Die Abstimmungen waren gelenkt. Sie belegen eher, dass er die Freiheit einschränkte.
+              en: The votes were steered. They rather show that he restricted freedom.
         explanation:
-          de: "Beides stimmt zugleich: Napoleon trug Ideen weiter und beendete die Freiheit."
+          de: "Beides stimmt zugleich: Napoleon trug Ideen weiter und beendete Freiheit."
           en: "Both are true at once: Napoleon carried ideas on and ended freedom."
   - type: section
     id: gegenwart

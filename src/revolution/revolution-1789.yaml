@@ -215,33 +215,40 @@ blocks:
       - id: grund-bastille
         type: single-choice
         text:
-          de: Warum steht der Sturm auf die Bastille höher als der Ballhausschwur?
-          en: Why does the storming of the Bastille stand higher than the Tennis Court Oath?
+          de: Warum steht der Sturm auf die Bastille höher auf der Kurve als der Ballhausschwur?
+          en: Why does the storming of the Bastille stand higher on the curve than the Tennis Court Oath?
         options:
           - text:
-              de: Zum ersten Mal griff das Volk mit Gewalt ein, nicht nur mit Worten.
-              en: For the first time the people intervened with violence, not only with words.
+              de: Zum ersten Mal griff das Volk mit Waffen ein, nicht nur mit Beschlüssen.
+              en: For the first time the people intervened with weapons, not only with decisions.
             correct: true
             info:
-              de: "Das ist der Unterschied: Der Schwur war eine Entscheidung in einem Saal, der Sturm war eine Tat auf der Straße."
-              en: "That is the difference: the oath was a decision in a hall, the storming was a deed in the street."
+              de: Der Schwur war eine Entscheidung im Saal, der Sturm eine Tat auf der Straße.
+              en: The oath was a decision in a hall, the storming a deed in the street.
           - text:
-              de: Weil in der Bastille viele Gefangene saßen, die befreit wurden.
-              en: Because many prisoners sat in the Bastille and were freed.
-            correct: false
-            info:
-              de: Es waren nur sieben Gefangene. Die Bastille war ein Zeichen.
-              en: There were only seven prisoners. The Bastille was a symbol.
-          - text:
-              de: Weil der König schon abgesetzt war.
-              en: Because the king had already been deposed.
+              de: Der König wurde dabei abgesetzt und eine Republik ausgerufen.
+              en: The king was deposed and a republic proclaimed.
             correct: false
             info:
               de: Das geschah erst 1792.
               en: That only happened in 1792.
+          - text:
+              de: Die Bastille war voll von Gefangenen, die befreit wurden.
+              en: The Bastille was full of prisoners who were freed.
+            correct: false
+            info:
+              de: Es waren nur sieben Gefangene. Wichtig war das Zeichen.
+              en: There were only seven prisoners. The sign was what mattered.
+          - text:
+              de: Der Adel schaffte danach alle seine Vorrechte selbst ab.
+              en: The nobility then abolished all its privileges itself.
+            correct: false
+            info:
+              de: Die Vorrechte fielen im August 1789, nach der Bastille, durch die Versammlung.
+              en: The privileges fell in August 1789, after the Bastille, through the Assembly.
         explanation:
-          de: Gewalt von unten machte die Revolution härter. Doch der König blieb im Amt.
-          en: Violence from below made the revolution harder. Yet the king stayed in office.
+          de: Gewalt von unten machte die Revolution härter, doch der König blieb im Amt.
+          en: Violence from below made the revolution harder, yet the king stayed in office.
   - type: section
     id: ausblick
     title:

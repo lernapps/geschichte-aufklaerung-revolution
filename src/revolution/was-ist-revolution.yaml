@@ -65,30 +65,37 @@ blocks:
       - id: reform-oder-revolution
         type: single-choice
         text:
-          de: "Ein König ändert ein Gesetz: Bauern müssen weniger Abgaben zahlen. Alles andere bleibt, wie es war. Was ist das?"
-          en: "A king changes a law: farmers have to pay fewer dues. Everything else stays as it was. What is it?"
+          de: Ein König senkt per Gesetz die Abgaben der Bauern. Ein Jahr später stürzt das Volk den König und gründet eine Republik. Welche Aussage ordnet beides richtig ein?
+          en: A king lowers the farmers' dues by law. A year later the people overthrow the king and found a republic. Which statement classifies both correctly?
         options:
           - text:
-              de: Eine Reform, denn die Ordnung bleibt und wird in einem Punkt verbessert.
-              en: A reform, because the order stays and is improved in one point.
+              de: Das Erste ist eine Reform von oben, das Zweite eine Revolution, die die Ordnung ablöst.
+              en: The first is a reform from above, the second a revolution that replaces the order.
             correct: true
             info:
-              de: Eine Reform kommt von oben und ändert in Schritten.
-              en: A reform comes from above and changes in steps.
+              de: Reform bessert die Ordnung, Revolution löst sie ab.
+              en: Reform improves the order, revolution replaces it.
           - text:
-              de: Eine Revolution, denn der König handelt.
-              en: A revolution, because the king acts.
+              de: Das Erste ist eine Revolution von oben, das Zweite eine Reform von unten.
+              en: The first is a revolution from above, the second a reform from below.
             correct: false
             info:
-              de: Eine Revolution löst die Ordnung ab. Hier bleibt der König und seine Ordnung.
-              en: A revolution replaces the order. Here the king and his order stay.
+              de: Eine Reform ändert in Schritten, hier bleibt die Ordnung im ersten Fall.
+              en: A reform changes in steps; in the first case the order stays.
           - text:
-              de: Beides gleichzeitig.
-              en: Both at the same time.
+              de: Beides sind Revolutionen, weil sich etwas ändert.
+              en: Both are revolutions because something changes.
             correct: false
             info:
-              de: "Die Unterscheidung ist klar: Hier bleibt die Ordnung."
-              en: "The distinction is clear: here the order stays."
+              de: Änderung allein macht noch keine Revolution.
+              en: Change alone does not make a revolution.
+          - text:
+              de: Beides sind Reformen, weil niemand gestorben ist.
+              en: Both are reforms because no one died.
+            correct: false
+            info:
+              de: Ob Menschen starben, entscheidet das nicht. Entscheidend ist, ob die Ordnung abgelöst wird.
+              en: Whether people died does not decide it. What decides is whether the order is replaced.
         explanation:
           de: Eine Revolution ersetzt die Ordnung. Eine Reform bessert sie.
           en: A revolution replaces the order. A reform improves it.
@@ -120,14 +127,42 @@ blocks:
           de: Ursachen wirken lange, der Anlass löst aus, Folgen kommen danach.
           en: Causes work for a long time, the trigger sets off, consequences follow.
       - id: revolution-immer-gewalt
-        type: true-false
+        type: single-choice
         text:
-          de: "Stimmt oder stimmt nicht: Eine Revolution ist immer ein blutiger Krieg."
-          en: "True or not true: a revolution is always a bloody war."
-        answer: false
+          de: "Ein Land wechselt ohne einen einzigen Toten seine Ordnung: Die Bürger setzen die Regierung ab und beschließen eine neue Verfassung. Ist das eine Revolution?"
+          en: "A country changes its order without a single death: citizens depose the government and pass a new constitution. Is that a revolution?"
+        options:
+          - text:
+              de: Ja, denn der Kern ist der tiefe Umbruch der Ordnung, auch ohne Gewalt.
+              en: Yes, because the core is the deep upheaval of the order, even without violence.
+            correct: true
+            info:
+              de: Gewalt gehört oft dazu, ist aber nicht das Merkmal.
+              en: Violence often belongs, but is not the feature.
+          - text:
+              de: Nein, denn ohne Tote ist es nur eine Reform.
+              en: No, because without deaths it is only a reform.
+            correct: false
+            info:
+              de: Hier wird die ganze Ordnung abgelöst. Das ist mehr als eine Reform.
+              en: Here the whole order is replaced. That is more than a reform.
+          - text:
+              de: Nein, denn eine Revolution braucht einen König, der gestürzt wird.
+              en: No, because a revolution needs a king who is overthrown.
+            correct: false
+            info:
+              de: Es kann auch eine andere Regierung sein.
+              en: It can also be another government.
+          - text:
+              de: Ja, aber nur, wenn es länger als ein Jahr dauert.
+              en: Yes, but only if it lasts longer than a year.
+            correct: false
+            info:
+              de: Die Dauer ist kein Merkmal.
+              en: Duration is not a feature.
         explanation:
-          de: Falsch. Revolutionen sind oft gewaltsam, aber nicht immer. Der Kern ist der tiefe Umbruch der Ordnung.
-          en: False. Revolutions are often violent, but not always. The core is the deep upheaval of the order.
+          de: Entscheidend ist der Umbruch der Ordnung, nicht die Gewalt.
+          en: What is decisive is the upheaval of the order, not the violence.
   - type: section
     id: urteil
     title:
@@ -141,30 +176,37 @@ blocks:
       - id: urteil-kapitel-2
         type: single-choice
         text:
-          de: Welche Antwort ist am besten begründet?
-          en: Which answer is best justified?
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best justified?
         options:
           - text:
-              de: Schulden, ungerechte Steuern und neue Ideen waren die Ursachen, der Brotpreis der Anlass. Es nützte vor allem dem Dritten Stand, auch wenn viele (Frauen, Sklaven) zunächst nicht dazugehörten.
-              en: Debts, unfair taxes and new ideas were the causes, the price of bread the trigger. It helped mainly the Third Estate, even if many (women, enslaved people) were at first left out.
+              de: Lange Ursachen und ein plötzlicher Anlass führten zur Revolution. Sie nützte vor allem dem Dritten Stand, doch Frauen blieben außen vor.
+              en: Long causes and a sudden trigger led to the revolution. It helped mainly the Third Estate, yet women were left out.
             correct: true
             info:
-              de: Sie nennt Ursachen, Anlass und unterscheidet, wem es nützte.
-              en: It names causes and trigger and tells who gained.
+              de: Sie trennt Ursachen und Anlass und fragt, wem es nützte.
+              en: It separates causes and trigger and asks who gained.
           - text:
-              de: Die Revolution entstand nur, weil das Brot teuer war.
-              en: The revolution came about only because bread was dear.
+              de: Der Hunger allein führte zur Revolution, und sie nützte nur Bauern und Frauen gleich.
+              en: Hunger alone led to the revolution, and it helped only farmers and women equally.
             correct: false
             info:
-              de: Das war der Anlass. Ohne die lange bestehenden Ursachen hätte er keine Revolution ausgelöst.
-              en: That was the trigger. Without the causes that had lasted long, it would not have set off a revolution.
+              de: Hunger war der Anlass, und Frauen hatten kaum Rechte.
+              en: Hunger was the trigger, and women had hardly any rights.
           - text:
-              de: Die Revolution nützte allen Menschen gleich.
-              en: The revolution helped all people equally.
+              de: Die Ideen der Aufklärung führten dazu. Sie nützte dem ganzen Volk gleichermaßen.
+              en: The ideas of the Enlightenment led to it. It helped the whole people equally.
             correct: false
             info:
-              de: "Das stimmt nicht: Frauen und Sklaven blieben ausgeschlossen."
-              en: "That is not right: women and enslaved people stayed excluded."
+              de: Ideen waren eine Ursache, doch Frauen und Sklaven blieben ausgeschlossen.
+              en: Ideas were a cause, yet women and enslaved people stayed excluded.
+          - text:
+              de: Der König wollte sie, und sie nützte vor allem dem Adel und dem Klerus.
+              en: The king wanted it, and it helped mainly nobility and clergy.
+            correct: false
+            info:
+              de: Adel und Klerus verloren Vorrechte.
+              en: Nobility and clergy lost privileges.
         explanation:
           de: Eine begründete Antwort trennt Ursache und Anlass und fragt, wem es nützte.
           en: A justified answer separates cause and trigger and asks who gained.

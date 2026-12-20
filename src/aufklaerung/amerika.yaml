@@ -142,33 +142,40 @@ blocks:
       - id: amerika-gruende
         type: multiple-choice
         text:
-          de: Warum wollten sich die Kolonisten von England lösen? Wähle alle richtigen Gründe.
-          en: Why did the colonists want to break away from England? Choose all correct reasons.
+          de: "Ein Kolonist schreibt 1775: „Wir zahlen die Steuern, aber in London entscheiden andere über uns.“ Welche Gründe für den Streit lassen sich daraus ableiten? Wähle alle."
+          en: 'A colonist writes in 1775: "We pay the taxes, but others decide about us in London." Which reasons for the quarrel follow from this? Choose all.'
         options:
           - text:
-              de: Sie sollten Steuern zahlen, ohne im Parlament mitzubestimmen.
-              en: They were to pay taxes without having a say in parliament.
+              de: Die Kolonisten hatten im Parlament in London keine Vertreter.
+              en: The colonists had no representatives in parliament in London.
             correct: true
             info:
-              de: Das war der Hauptstreit.
-              en: That was the main quarrel.
+              de: Das meint der Ruf „Keine Steuern ohne Vertretung“.
+              en: That is what the cry "No taxation without representation" means.
           - text:
-              de: Sie beriefen sich auf Rechte, die allen Menschen zustehen.
-              en: They relied on rights that belong to all people.
+              de: Die Steuern wurden ohne ihre Zustimmung festgelegt.
+              en: The taxes were set without their consent.
             correct: true
             info:
-              de: Der Gedanke kam aus der Aufklärung.
-              en: The thought came from the Enlightenment.
+              de: Nach aufklärerischer Idee braucht Herrschaft die Zustimmung der Beherrschten.
+              en: According to the Enlightenment idea, rule needs the consent of the ruled.
           - text:
-              de: Sie wollten zu Frankreich gehören.
-              en: They wanted to belong to France.
+              de: Die Kolonisten wollten keine Steuern zahlen, weil sie arm waren.
+              en: The colonists did not want to pay taxes because they were poor.
             correct: false
             info:
-              de: Sie wollten selbst regieren. Frankreich war nur Helfer im Krieg.
-              en: They wanted to govern themselves. France was only a helper in the war.
+              de: Es ging um das Mitbestimmen, nicht um Armut.
+              en: It was about having a say, not about poverty.
+          - text:
+              de: Die Kolonisten wollten wieder unter die Herrschaft des Königs Frankreichs.
+              en: The colonists wanted to be under the rule of the French king again.
+            correct: false
+            info:
+              de: Sie wollten selbst regieren.
+              en: They wanted to govern themselves.
         explanation:
-          de: Der Streit begann mit Steuern. Gewonnen haben die Kolonisten auch mit den Ideen der Aufklärung.
-          en: The quarrel began with taxes. The colonists also won with the ideas of the Enlightenment.
+          de: Der Streit ging um Mitbestimmung und Zustimmung, nicht nur um Geld.
+          en: The quarrel was about a say and consent, not only about money.
   - type: section
     id: urteil
     title:
@@ -186,63 +193,70 @@ blocks:
           en: Which answer to the key question is best justified?
         options:
           - text:
-              de: Sie hielten alle Menschen für frei und gleich. Darum wollten sie die Macht begrenzen und auf mehrere Gruppen verteilen.
-              en: They saw all people as free and equal. So they wanted to limit power and divide it among several groups.
+              de: Weil sie alle Menschen für frei und gleich hielten, wollten sie Macht begrenzen und teilen.
+              en: Because they saw all people as free and equal, they wanted to limit and divide power.
             correct: true
             info:
-              de: Das verbindet die Idee der Menschenrechte mit der Gewaltenteilung.
-              en: This links the idea of human rights with the separation of powers.
+              de: Hier stehen Idee (Menschenrechte) und Folge (Gewaltenteilung) zusammen.
+              en: Here idea (human rights) and consequence (separation of powers) stand together.
           - text:
-              de: Sie mochten keine Könige und wollten Krieg.
-              en: They did not like kings and wanted war.
+              de: Weil Könige oft Kriege führten, wollten sie Frieden zwischen Staaten.
+              en: Because kings often waged wars, they wanted peace between states.
             correct: false
             info:
-              de: Das ist keine Begründung aus ihren Schriften.
-              en: That is not a reason from their writings.
+              de: Das kommt vor, ist aber nicht der Kern ihrer Begründung.
+              en: That occurs, but it is not the core of their reasoning.
           - text:
-              de: Sie wollten, dass der König mehr Macht bekommt.
-              en: They wanted the king to get more power.
+              de: Weil sie selbst regieren wollten, kritisierten sie die Könige.
+              en: Because they wanted to rule themselves, they criticised the kings.
             correct: false
             info:
-              de: Das Gegenteil ist richtig.
-              en: The opposite is right.
+              de: Die Denker begründeten mit Vernunft und Rechten, nicht mit Machtgier.
+              en: The thinkers argued with reason and rights, not with hunger for power.
+          - text:
+              de: Weil die Kirche es verlangte, begrenzten sie die Macht der Könige.
+              en: Because the church demanded it, they limited the power of kings.
+            correct: false
+            info:
+              de: Viele Aufklärer kritisierten auch die Kirche.
+              en: Many Enlightenment thinkers also criticised the church.
         explanation:
-          de: Die Aufklärung begründete Freiheit, Gleichheit und die Teilung der Macht mit der Vernunft.
-          en: The Enlightenment justified freedom, equality and the division of power with reason.
+          de: Die Aufklärung begründete Begrenzung der Macht mit Freiheit, Gleichheit und Vernunft.
+          en: The Enlightenment justified limiting power with freedom, equality and reason.
       - id: belege-kapitel-1
         type: multiple-choice
         text:
-          de: Welche Belege stützen die Antwort „Die Macht soll begrenzt werden“? Wähle alle.
-          en: Which pieces of evidence support the answer "Power should be limited"? Choose all.
+          de: Welche Belege stützen die Antwort „Die Aufklärer wollten die Macht begrenzen“? Wähle alle.
+          en: Which pieces of evidence support the answer "The Enlightenment thinkers wanted to limit power"? Choose all.
         options:
           - text:
-              de: "Montesquieu: Macht soll der Macht Grenzen setzen."
+              de: "Montesquieu: Die Macht soll der Macht Grenzen setzen."
               en: "Montesquieu: power should set limits to power."
             correct: true
             info:
               de: Das sagt es fast wörtlich.
               en: It says that almost word for word.
           - text:
+              de: Die amerikanische Verfassung teilt die Macht in drei Gewalten.
+              en: The American constitution divides power into three powers.
+            correct: true
+            info:
+              de: Hier wurde die Idee umgesetzt.
+              en: Here the idea was put into practice.
+          - text:
               de: "Kant: Habe Mut, dich deines eigenen Verstandes zu bedienen."
               en: "Kant: Have the courage to use your own reason."
-            correct: true
-            info:
-              de: Wer selbst denkt, folgt Herrschern nicht blind.
-              en: Whoever thinks for themselves does not follow rulers blindly.
-          - text:
-              de: Die Amerikaner gaben ihrem Staat eine Verfassung mit drei Gewalten.
-              en: The Americans gave their state a constitution with three powers.
-            correct: true
-            info:
-              de: Hier wurde die Idee zum ersten Mal in einem großen Staat umgesetzt.
-              en: Here the idea was put into practice for the first time in a large state.
-          - text:
-              de: Der König von England erhöhte die Steuern.
-              en: The king of England raised the taxes.
             correct: false
             info:
-              de: Das ist ein Anlass des Streits, aber kein Beleg für den Gedanken der Machtbegrenzung.
-              en: That is a trigger of the quarrel but no evidence for the thought of limiting power.
+              de: Das fordert Selbstdenken. Es sagt nicht unmittelbar, dass Macht begrenzt werden soll.
+              en: This demands thinking for oneself. It does not directly say that power should be limited.
+          - text:
+              de: Der englische König erhöhte 1765 die Steuern in den Kolonien.
+              en: The English king raised taxes in the colonies in 1765.
+            correct: false
+            info:
+              de: Das ist ein Anlass des Streits, kein Beleg für einen Gedanken der Aufklärer.
+              en: That is a trigger of the quarrel, not evidence of a thought of the Enlightenment thinkers.
         explanation:
-          de: Gute Belege zeigen den Gedanken in Quellen und Taten.
-          en: Good evidence shows the thought in sources and deeds.
+          de: "Belege müssen zur Aussage passen: Hier Aussagen über Macht und Verfassung."
+          en: "Evidence must fit the claim: here statements about power and constitutions."

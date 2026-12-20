@@ -202,33 +202,40 @@ blocks:
       - id: kant-eigene-worte
         type: single-choice
         text:
-          de: "Kant schreibt: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“ Welche Aussage erklärt den Satz in eigenen Worten am besten?"
-          en: 'Kant writes: "Have the courage to use your own reason!" Which statement explains the sentence best in other words?'
+          de: "Ein Lehrer sagt in der Klasse: „Schreibt auf, was im Buch steht, und denkt nicht darüber nach.“ Mit welchem Satz würde Kant (1784, „Habe Mut, dich deines eigenen Verstandes zu bedienen!“) ihm am ehesten antworten?"
+          en: 'A teacher says in class: "Write down what is in the book and do not think about it." Which sentence would Kant (1784, "Have the courage to use your own reason!") most likely answer with?'
         options:
           - text:
-              de: Trau dich, selbst nachzudenken, und glaube nicht alles, nur weil Mächtige es sagen.
-              en: Dare to think for yourself and do not believe everything just because the powerful say it.
+              de: Prüfe selbst, ob das stimmt, auch wenn ein Buch es sagt.
+              en: Test for yourself whether it is true, even if a book says so.
             correct: true
             info:
-              de: "Das ist die Kernidee: selbst denken statt blind folgen."
-              en: "That is the core idea: think for yourself instead of following blindly."
+              de: "Das ist Kants Kern: Autoritäten prüfen statt sie nachzuplappern."
+              en: "That is Kant's core: test authorities instead of parroting them."
           - text:
-              de: Lerne alles auswendig, was in Büchern steht.
-              en: Learn by heart everything that stands in books.
+              de: Du schreibst gut mit, so wirst du bald viel wissen.
+              en: You take good notes, so you will soon know a lot.
             correct: false
             info:
-              de: Kant will gerade nicht, dass man nur wiederholt, was andere sagen.
-              en: Kant does not want people to only repeat what others say.
+              de: Wissen sammeln allein ist nicht Aufklärung. Kant will das eigene Urteil.
+              en: Collecting knowledge alone is not Enlightenment. Kant wants one's own judgement.
           - text:
-              de: Sammle möglichst viel Wissen über die Natur.
-              en: Collect as much knowledge about nature as possible.
+              de: Bücher sind unwichtig, vertraue nur deinem Gefühl.
+              en: Books are unimportant, trust only your feeling.
             correct: false
             info:
-              de: Wissen ist gut. Kant meint aber den Mut, selbst zu urteilen.
-              en: Knowledge is good. But Kant means the courage to judge for yourself.
+              de: Kant spricht von Vernunft, nicht von Gefühl, und nicht gegen Bücher.
+              en: Kant speaks of reason, not feeling, and not against books.
+          - text:
+              de: Frage zuerst den Lehrer, denn er weiß es besser.
+              en: First ask the teacher, because he knows better.
+            correct: false
+            info:
+              de: "Das ist das Gegenteil: sich von einem anderen leiten lassen."
+              en: "That is the opposite: letting someone else guide you."
         explanation:
-          de: "Aufklärung heißt: den eigenen Verstand benutzen und Dinge prüfen."
-          en: "Enlightenment means: using your own reason and testing things."
+          de: "Aufklärung heißt: den eigenen Verstand benutzen und Behauptungen prüfen, auch die von Autoritäten."
+          en: "Enlightenment means: using your own reason and testing claims, also those of authorities."
       - id: denker-ideen
         type: matching
         text:
@@ -263,11 +270,39 @@ blocks:
           de: Die vier teilen den Gedanken, dass Menschen frei sind und selbst denken dürfen. Jeder setzte einen eigenen Schwerpunkt.
           en: The four share the thought that people are free and may think for themselves. Each set his own focus.
       - id: aufklaerung-tf
-        type: true-false
+        type: single-choice
         text:
-          de: "Stimmt oder stimmt nicht: Nach der Aufklärung sollte man vor allem das glauben, was der König sagt."
-          en: "True or not true: according to the Enlightenment one should above all believe what the king says."
-        answer: false
+          de: "Ein König erlässt: „Meine Untertanen dürfen keine Schriften lesen, die meine Entscheidungen kritisieren.“ Welcher Gedanke der Aufklärung wird damit am meisten verletzt?"
+          en: 'A king decrees: "My subjects may not read writings that criticise my decisions." Which idea of the Enlightenment is violated most by this?'
+        options:
+          - text:
+              de: "Freie Meinung: Jeder soll prüfen und seine Meinung sagen dürfen."
+              en: "Free opinion: everyone should be allowed to test and say their opinion."
+            correct: true
+            info:
+              de: "Voltaire und Kant forderten genau das: Kritik ist erlaubt."
+              en: "Voltaire and Kant demanded exactly this: criticism is allowed."
+          - text:
+              de: "Gewaltenteilung: Das Parlament muss die Gesetze machen."
+              en: "Separation of powers: parliament must make the laws."
+            correct: false
+            info:
+              de: Das ist auch aufklärerisch, aber hier geht es um Lesen und Kritik.
+              en: That is also Enlightenment, but here it is about reading and criticism.
+          - text:
+              de: "Eigentum: Jeder hat ein Recht auf seinen Besitz."
+              en: "Property: everyone has a right to their possessions."
+            correct: false
+            info:
+              de: Das ist ein Gedanke Lockes, aber hier geht es nicht um Besitz.
+              en: That is a thought of Locke, but here it is not about possessions.
+          - text:
+              de: "Volkssouveränität: Das Volk wählt die Regierung."
+              en: "Popular sovereignty: the people choose the government."
+            correct: false
+            info:
+              de: Das passt zu Rousseau, hier geht es um das Denken.
+              en: That fits Rousseau; here it is about thinking.
         explanation:
-          de: "Falsch. Die Aufklärung sagt: Prüfe selbst mit deiner Vernunft."
-          en: "False. The Enlightenment says: test for yourself with your reason."
+          de: Das Verbot trifft das Prüfen und Meinungäußern, den Kern der Aufklärung.
+          en: The ban hits testing and voicing opinions, the core of the Enlightenment.

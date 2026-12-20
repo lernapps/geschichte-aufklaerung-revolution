@@ -399,30 +399,37 @@ blocks:
       - id: warum-teilen
         type: single-choice
         text:
-          de: Warum soll die Macht im Staat geteilt sein?
-          en: Why should power in the state be divided?
+          de: Ein Land hat ein Parlament, aber die Regierung ernennt die Richter und kann sie entlassen. Warum sah Montesquieu darin ein Problem?
+          en: A country has a parliament, but the government appoints the judges and can dismiss them. Why did Montesquieu see a problem in this?
         options:
           - text:
-              de: Damit keiner die Macht missbrauchen kann, weil die anderen ihn kontrollieren.
-              en: So that no one can abuse power, because the others check them.
+              de: Die Gerichte könnten die Regierung nicht mehr kontrollieren, weil sie von ihr abhängen.
+              en: The courts could no longer check the government, because they depend on it.
             correct: true
             info:
-              de: "Das ist Montesquieus Gedanke: Macht begrenzt Macht."
-              en: "That is Montesquieu's thought: power limits power."
+              de: Macht soll Macht begrenzen. Das geht nur, wenn die Gewalten unabhängig sind.
+              en: Power should limit power. That only works if the powers are independent.
           - text:
-              de: Damit der Staat weniger Arbeit hat.
-              en: So that the state has less work.
+              de: Die Regierung hätte zu viel Arbeit, wenn sie auch Richter auswählt.
+              en: The government would have too much work if it also chose judges.
             correct: false
             info:
-              de: Es geht nicht um Arbeitsteilung, sondern um Kontrolle.
-              en: It is not about dividing work but about control.
+              de: Montesquieu geht es um Kontrolle, nicht um die Arbeitsmenge.
+              en: Montesquieu is concerned with control, not workload.
           - text:
-              de: Damit der König mehr Freunde hat.
-              en: So that the king has more friends.
+              de: Das Parlament dürfte dann keine Gesetze mehr machen.
+              en: Parliament would then no longer be allowed to make laws.
             correct: false
             info:
-              de: Es geht um den Schutz der Freiheit.
-              en: It is about protecting freedom.
+              de: Das folgt nicht daraus. Das Problem liegt bei den Gerichten.
+              en: That does not follow. The problem lies with the courts.
+          - text:
+              de: Die Richter würden zu streng urteilen, weil sie Angst haben.
+              en: The judges would judge too strictly because they are afraid.
+            correct: false
+            info:
+              de: "Eher das Gegenteil: Sie urteilen so, wie die Regierung es will."
+              en: "Rather the opposite: they judge as the government wants."
         explanation:
-          de: Geteilte Macht schützt vor Willkür.
-          en: Divided power protects against arbitrary rule.
+          de: Gewaltenteilung schützt nur, wenn jede Gewalt unabhängig von den anderen ist.
+          en: Separation of powers only protects if each power is independent of the others.

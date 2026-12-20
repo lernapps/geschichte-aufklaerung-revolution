@@ -441,30 +441,37 @@ blocks:
       - id: koenig-1791
         type: single-choice
         text:
-          de: Was konnte der König nach der Verfassung von 1791?
-          en: What could the king do under the constitution of 1791?
+          de: Der König legt 1791 sein Veto gegen ein Gesetz ein. Was darf er nach der Verfassung?
+          en: In 1791 the king vetoes a law. What may he do under the constitution?
         options:
           - text:
-              de: Er ernannte die Minister und konnte Gesetze eine Zeit aufhalten, aber nicht allein bestimmen.
-              en: He appointed the ministers and could hold up laws for a time but not decide alone.
+              de: Er darf es für eine Zeit aufhalten, aber nicht dauerhaft verhindern.
+              en: He may hold it up for a time but not prevent it for good.
             correct: true
             info:
-              de: "So ist die Macht geteilt: Der König ist nicht mehr absolut."
-              en: "That is how power is divided: the king is no longer absolute."
+              de: "Das ist das aufschiebende Veto: Die Versammlung kann sich am Ende durchsetzen."
+              en: "That is the suspensive veto: in the end the Assembly can win."
           - text:
-              de: Er bestimmte weiter alles allein.
-              en: He still decided everything alone.
+              de: Er darf es für immer verbieten, wie vorher im Absolutismus.
+              en: He may forbid it for good, as before in absolutism.
             correct: false
             info:
-              de: Das war im Absolutismus so, nicht mehr 1791.
-              en: That was so in absolutism, not any more in 1791.
+              de: Das wäre absolute Macht. Die Verfassung begrenzt sie.
+              en: That would be absolute power. The constitution limits it.
           - text:
-              de: Er hatte gar keine Rechte mehr.
-              en: He had no rights at all any more.
+              de: Er darf gar nichts, weil er nur eine Figur ist.
+              en: He may do nothing because he is only a figurehead.
             correct: false
             info:
-              de: Er blieb König mit begrenzten Rechten.
-              en: He stayed king with limited rights.
+              de: Er hatte noch echte Rechte, zum Beispiel Minister zu ernennen.
+              en: He still had real rights, for example appointing ministers.
+          - text:
+              de: Er darf das Gesetz ändern, bevor es gilt.
+              en: He may change the law before it takes effect.
+            correct: false
+            info:
+              de: Gesetze machte die Versammlung.
+              en: The Assembly made the laws.
         explanation:
           de: Eine konstitutionelle Monarchie lässt den König im Amt, aber an die Verfassung gebunden.
           en: A constitutional monarchy keeps the king in office, but bound by the constitution.
@@ -543,29 +550,36 @@ blocks:
           en: Why does the constitution of 1791 stand low on the curve?
         options:
           - text:
-              de: Sie wollte die Revolution mit einer festen Ordnung beenden und ließ den König im Amt.
-              en: It wanted to end the revolution with a firm order and left the king in office.
+              de: Sie wollte die Revolution mit einer festen Ordnung beenden und behielt den König.
+              en: It wanted to end the revolution with a firm order and kept the king.
             correct: true
             info:
-              de: Das ist der Grund für die niedrige Stufe.
-              en: That is the reason for the low level.
+              de: Ruhe und Ordnung statt Umsturz.
+              en: Calm and order instead of overthrow.
           - text:
-              de: Sie führte neue Vorrechte für den Adel ein.
-              en: It introduced new privileges for the nobility.
+              de: Sie gab allen Männern und Frauen das gleiche Wahlrecht.
+              en: It gave all men and women the same right to vote.
             correct: false
             info:
-              de: "Nein: Die Vorrechte der Stände fielen schon 1789."
-              en: "No: the privileges of the estates had already fallen in 1789."
+              de: Nur Aktivbürger durften wählen. Frauen waren ausgeschlossen.
+              en: Only active citizens could vote. Women were excluded.
           - text:
-              de: Sie gab allen Menschen das Wahlrecht.
-              en: It gave all people the right to vote.
+              de: Sie schaffte den König ab und gründete eine Republik.
+              en: It abolished the king and founded a republic.
             correct: false
             info:
-              de: Frauen und Passivbürger waren ausgeschlossen.
-              en: Women and passive citizens were excluded.
+              de: Die Republik kam erst 1792.
+              en: The republic only came in 1792.
+          - text:
+              de: Sie führte wieder die Vorrechte der Stände ein.
+              en: It brought back the privileges of the estates.
+            correct: false
+            info:
+              de: Die Vorrechte waren schon 1789 gefallen.
+              en: The privileges had already fallen in 1789.
         explanation:
-          de: "Eine ruhige Stufe heißt: Man wollte ordnen und halten, nicht umwerfen."
-          en: "A calm level means: people wanted to order and keep, not overthrow."
+          de: "Eine ruhige Stufe heißt: ordnen und halten, nicht umwerfen."
+          en: "A calm level means: order and keep, not overthrow."
   - type: section
     id: ausblick
     title:

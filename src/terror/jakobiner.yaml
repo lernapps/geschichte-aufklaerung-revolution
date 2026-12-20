@@ -425,26 +425,33 @@ blocks:
           en: Why did the revolution become more radical in 1792/93 than in 1791?
         options:
           - text:
-              de: Der Krieg, Not und die Angst vor Verrat führten dazu, dass eine kleine Gruppe hart durchgriff.
+              de: Krieg, Not und die Angst vor Verrat ließen eine kleine Gruppe hart durchgreifen.
               en: War, need and the fear of treason led a small group to take a hard line.
             correct: true
             info:
-              de: "Das passt: Bedrohung von außen und innen machte Härte für viele rechtfertigbar."
-              en: "That fits: threats from outside and inside made harshness justifiable to many."
+              de: Bedrohung von innen und außen machte Härte für viele rechtfertigbar.
+              en: Threats from inside and outside made harshness justifiable to many.
           - text:
-              de: Der König hatte alle Macht zurückbekommen.
-              en: The king had got all power back.
+              de: Der König hatte seine volle Macht zurückbekommen und ließ Gegner verfolgen.
+              en: The king had regained full power and had opponents persecuted.
             correct: false
             info:
-              de: Er wurde gestürzt und hingerichtet.
-              en: He was overthrown and executed.
+              de: Er wurde 1792 gestürzt und 1793 hingerichtet.
+              en: He was overthrown in 1792 and executed in 1793.
           - text:
-              de: Es gab keine Not mehr und alle waren zufrieden.
-              en: There was no more need and everyone was content.
+              de: Die Aufklärer hatten die Ideen von Freiheit und Gleichheit verworfen.
+              en: The Enlightenment thinkers had dropped the ideas of freedom and equality.
             correct: false
             info:
-              de: "Das Gegenteil stimmt: Not und Krieg verschärften alles."
-              en: "The opposite is true: need and war made everything worse."
+              de: Die Jakobiner beriefen sich gerade auf sie.
+              en: The Jacobins appealed precisely to them.
+          - text:
+              de: Die Kirche hatte die Regierung übernommen und ging gegen Gegner vor.
+              en: The church had taken over the government and moved against opponents.
+            correct: false
+            info:
+              de: Die Kirche wurde damals eher zurückgedrängt.
+              en: The church was rather pushed back at that time.
         explanation:
           de: "Radikalisierung hat Gründe: Krieg, Not, Angst und eine Gruppe, die alle Macht an sich zog."
           en: "Radicalisation has reasons: war, need, fear and a group that drew all power to itself."
@@ -524,23 +531,23 @@ blocks:
       - id: urteil-kapitel-3
         type: multiple-choice
         text:
-          de: Welche Aussagen sind gut begründet? Wähle alle.
-          en: Which statements are well justified? Choose all.
+          de: Welche Aussagen über die Schreckensherrschaft sind gut begründet? Wähle alle.
+          en: Which statements about the Reign of Terror are well justified? Choose all.
         options:
           - text:
-              de: Krieg und Not machten harte Maßnahmen für viele rechtfertigbar.
-              en: War and need made harsh measures justifiable to many.
+              de: Krieg und Not machten harte Maßnahmen für viele verständlich, rechtfertigen aber nicht jede Hinrichtung.
+              en: War and need made harsh measures understandable to many, but do not justify every execution.
             correct: true
             info:
-              de: Das erklärt die Radikalisierung, es entschuldigt die Hinrichtungen nicht.
-              en: That explains the radicalisation; it does not excuse the executions.
+              de: Erklären ist nicht entschuldigen.
+              en: Explaining is not excusing.
           - text:
               de: Die Marktfrau konnte vom Höchstpreis für Brot profitieren.
               en: The market woman could benefit from the maximum price for bread.
             correct: true
             info:
-              de: Für sie war die Not am größten, ein Höchstpreis half.
-              en: For her the need was greatest; a maximum price helped.
+              de: Für sie war die Not am größten.
+              en: For her the need was greatest.
           - text:
               de: Für Bürger wie Étienne wurde es gefährlicher, seine Meinung zu sagen.
               en: For townspeople like Étienne it became more dangerous to speak his mind.
@@ -549,12 +556,12 @@ blocks:
               de: Verdacht genügte für eine Anklage.
               en: Suspicion was enough for a charge.
           - text:
-              de: Alle Menschen hatten von der Schreckensherrschaft denselben Nutzen.
-              en: All people gained the same from the Reign of Terror.
+              de: Der Adlige Armand profitierte, weil er im Ausland in Sicherheit war.
+              en: The nobleman Armand profited because he was safe abroad.
             correct: false
             info:
-              de: "Das stimmt nicht: Viele wurden Opfer oder verloren Familie."
-              en: "That is not right: many became victims or lost family."
+              de: Er verlor Besitz und Heimat. Sicherheit allein ist kein Nutzen.
+              en: He lost property and home. Safety alone is no gain.
         explanation:
           de: Die Revolution nützte nie allen gleich. Beim Terror zeigt sich das besonders.
           en: The revolution never helped everyone equally. This is especially clear in the terror.

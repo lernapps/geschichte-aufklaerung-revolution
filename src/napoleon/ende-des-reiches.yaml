@@ -164,30 +164,37 @@ blocks:
       - id: reich-1806-wer
         type: single-choice
         text:
-          de: Was beendete das Heilige Römische Reich im Jahr 1806?
-          en: What ended the Holy Roman Empire in 1806?
+          de: Warum kann man das Ende des Reiches 1806 nicht allein auf Napoleons Gewalt zurückführen?
+          en: Why can the end of the Empire in 1806 not be traced back to Napoleon's force alone?
         options:
           - text:
-              de: Deutsche Fürsten verließen das Reich für den Rheinbund, und der Kaiser legte unter dem Druck Napoleons die Krone nieder.
-              en: German princes left the Empire for the Confederation of the Rhine, and the emperor laid down the crown under Napoleon's pressure.
+              de: Weil auch deutsche Fürsten das Reich verließen und im Rheinbund eigene Vorteile suchten.
+              en: Because German princes also left the Empire and sought their own advantages in the Confederation of the Rhine.
             correct: true
             info:
-              de: Beides gehört zusammen.
-              en: Both belong together.
+              de: Napoleon drängte, doch die Fürsten machten mit.
+              en: Napoleon pressed, but the princes went along.
           - text:
-              de: Das Volk stürzte den Kaiser in einer Revolution.
-              en: The people overthrew the emperor in a revolution.
+              de: Weil das Volk das Reich in einer Revolution stürzte.
+              en: Because the people overthrew the Empire in a revolution.
             correct: false
             info:
-              de: Es gab dort keine Revolution wie in Frankreich.
-              en: There was no revolution there as in France.
+              de: Es gab keine Revolution wie in Frankreich.
+              en: There was no revolution as in France.
           - text:
-              de: Der Papst setzte den Kaiser ab.
-              en: The pope deposed the emperor.
+              de: Weil der Papst das Reich für beendet erklärte.
+              en: Because the pope declared the Empire ended.
             correct: false
             info:
               de: Der Papst war nicht beteiligt.
               en: The pope was not involved.
+          - text:
+              de: Weil Preußen das Reich in einem Krieg besiegte.
+              en: Because Prussia defeated the Empire in a war.
+            correct: false
+            info:
+              de: Preußen wurde 1806 selbst von Napoleon besiegt.
+              en: Prussia itself was defeated by Napoleon in 1806.
         explanation:
           de: Das Reich endete durch Napoleons Druck und das Verhalten der Fürsten.
           en: The Empire ended through Napoleon's pressure and the behaviour of the princes.
@@ -222,11 +229,39 @@ blocks:
           de: 1806 wurde Deutschland nicht eins, sondern es zerfiel in neue Teile.
           en: In 1806 Germany did not become one; it fell into new parts.
       - id: reich-1806-tf
-        type: true-false
+        type: single-choice
         text:
-          de: "Stimmt oder stimmt nicht: Mit dem Ende des Reiches 1806 wurde Deutschland ein einziger Staat."
-          en: "True or not true: with the end of the Empire in 1806 Germany became a single state."
-        answer: false
+          de: "Ein Mitschüler sagt: „1806 wurde Deutschland ein einziger Staat.“ Welche Antwort mit Beleg stimmt?"
+          en: 'A classmate says: "In 1806 Germany became a single state." Which answer with evidence is right?'
+        options:
+          - text:
+              de: Nein, es entstanden Rheinbund, Österreich und Preußen nebeneinander. Ein deutscher Staat kam erst 1871.
+              en: No, the Confederation of the Rhine, Austria and Prussia arose side by side. A German state only came in 1871.
+            correct: true
+            info:
+              de: Die Karte zeigt mehrere Staaten statt eines Reiches.
+              en: The map shows several states instead of one empire.
+          - text:
+              de: Ja, denn der Rheinbund umfasste alle deutschen Länder.
+              en: Yes, because the Confederation of the Rhine included all German lands.
+            correct: false
+            info:
+              de: Österreich und Preußen waren nicht dabei.
+              en: Austria and Prussia were not part of it.
+          - text:
+              de: Ja, denn Napoleon wurde auch Kaiser von Deutschland.
+              en: Yes, because Napoleon also became emperor of Germany.
+            correct: false
+            info:
+              de: Er wurde nie Kaiser von Deutschland.
+              en: He never became emperor of Germany.
+          - text:
+              de: Nein, denn das Reich bestand weiter und wurde nur umbenannt.
+              en: No, because the Empire continued and was only renamed.
+            correct: false
+            info:
+              de: Es endete am 6. August 1806.
+              en: It ended on 6 August 1806.
         explanation:
-          de: Falsch. Es gab danach mehrere Staaten, zum Beispiel Österreich, Preußen und die Staaten des Rheinbunds. Ein deutscher Staat entstand erst 1871.
-          en: False. Afterwards there were several states, for example Austria, Prussia and the states of the Confederation of the Rhine. A German state only came into being in 1871.
+          de: 1806 zerfiel das Reich in neue Teile. Ein deutscher Staat folgte erst später.
+          en: In 1806 the Empire fell into new parts. A German state followed only later.

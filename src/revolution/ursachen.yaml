@@ -239,69 +239,111 @@ blocks:
       - id: ursache-anlass
         type: single-choice
         text:
-          de: Was war bei der Revolution von 1789 der Anlass, also das, was sie plötzlich auslöste? Wähle eine Antwort.
-          en: What was the trigger of the revolution of 1789, the thing that set it off suddenly? Choose one answer.
+          de: Was war bei der Revolution von 1789 der Anlass, also das, was sie plötzlich auslöste?
+          en: What was the trigger of the revolution of 1789, the thing that set it off suddenly?
         options:
           - text:
               de: Der Brotpreis stieg nach der schlechten Ernte stark an.
               en: The price of bread rose sharply after the bad harvest.
             correct: true
             info:
-              de: "Das war der Anlass: Er traf viele Menschen plötzlich und machte sie wütend."
-              en: "This was the trigger: it hit many people suddenly and made them angry."
+              de: Das traf viele plötzlich und machte sie wütend.
+              en: This hit many people suddenly and made them angry.
           - text:
-              de: Die Steuern waren ungerecht verteilt.
-              en: Taxes were spread unfairly.
+              de: Die Steuern waren zwischen den Ständen ungerecht verteilt.
+              en: Taxes were spread unfairly between the estates.
             correct: false
             info:
-              de: Das bestand schon lange. Es ist eine Ursache.
-              en: That had lasted a long time. It is a cause.
+              de: Das bestand schon lange und ist eine Ursache.
+              en: That had lasted a long time and is a cause.
           - text:
-              de: Der Staat hatte hohe Schulden.
-              en: The state had large debts.
+              de: Die Ideen der Aufklärung hatten sich im Land verbreitet.
+              en: The ideas of the Enlightenment had spread in the country.
             correct: false
             info:
-              de: Die Schulden wuchsen über Jahre. Es ist eine Ursache.
-              en: The debts grew over years. It is a cause.
+              de: Auch das wirkte über Jahre. Es ist eine Ursache.
+              en: That too worked over years. It is a cause.
+          - text:
+              de: Der Staat hatte sich durch Kriege hoch verschuldet.
+              en: The state had run up large debts through wars.
+            correct: false
+            info:
+              de: Die Schulden wuchsen über Jahre und sind eine Ursache.
+              en: The debts grew over years and are a cause.
         explanation:
           de: Eine Ursache wirkt lange, ein Anlass kommt plötzlich und löst das Ereignis aus.
           en: A cause works for a long time, a trigger comes suddenly and sets the event off.
       - id: karikatur-sinn
         type: single-choice
         text:
-          de: Die Karikatur zeigt einen Bauern, der einen Geistlichen und einen Adligen trägt. Was wollte sie sagen?
-          en: The cartoon shows a farmer carrying a clergyman and a nobleman. What did it want to say?
+          de: Die Karikatur zeigt einen Bauern, der einen Geistlichen und einen Adligen trägt. Was sagt sie über die Steuern vor 1789?
+          en: The cartoon shows a farmer carrying a clergyman and a nobleman. What does it say about taxes before 1789?
         options:
           - text:
-              de: Der Dritte Stand trägt die Last der beiden anderen Stände.
-              en: The Third Estate carries the burden of the two other estates.
+              de: Der Dritte Stand zahlte die Steuern, und die zwei anderen Stände lebten davon.
+              en: The Third Estate paid the taxes, and the two other estates lived off them.
             correct: true
             info:
-              de: "So ist es gemeint: Die Bauern zahlten die Steuern, die anderen nicht."
-              en: "That is the meaning: the farmers paid the taxes, the others did not."
+              de: "Das ist die Kritik des Bildes: ungleiche Lasten."
+              en: "That is the criticism of the picture: unequal burdens."
           - text:
-              de: Geistliche und Adlige sind gute Freunde der Bauern.
-              en: Clergy and nobles are good friends of the farmers.
+              de: Alle drei Stände trugen die Steuern zu gleichen Teilen.
+              en: All three estates bore the taxes in equal parts.
             correct: false
             info:
-              de: Das Bild will Ärger zeigen, keine Freundschaft.
-              en: The picture wants to show anger, not friendship.
+              de: "Genau das zeigt das Bild nicht: Der Bauer trägt alleine."
+              en: "Exactly this is what the picture does not show: the farmer carries alone."
           - text:
-              de: Bauern sind stärker als Adlige.
-              en: Farmers are stronger than nobles.
+              de: Die Geistlichen zahlten mehr als die Adligen.
+              en: The clergy paid more than the nobles.
             correct: false
             info:
-              de: Es geht um Lasten und Steuern, nicht um Muskeln.
-              en: It is about burdens and taxes, not about muscles.
+              de: Das Bild zeigt beide auf dem Rücken des Bauern.
+              en: The picture shows both on the farmer's back.
+          - text:
+              de: Die Bauern zahlten nichts, weil sie arm waren.
+              en: The farmers paid nothing because they were poor.
+            correct: false
+            info:
+              de: Sie zahlten viel, das ist ja der Ärger.
+              en: They paid a lot; that is the anger.
         explanation:
-          de: Eine Karikatur übertreibt mit Absicht. Sie will überzeugen und ist darum eine Tradition, kein neutraler Bericht.
-          en: A cartoon exaggerates on purpose. It wants to convince and is therefore intentional, not a neutral report.
+          de: Eine Karikatur übertreibt mit Absicht, um zu überzeugen. Sie ist eine Tradition, kein neutraler Bericht.
+          en: A cartoon exaggerates on purpose to convince. It is intentional, not a neutral report.
       - id: ursachen-tf
-        type: true-false
+        type: single-choice
         text:
-          de: "Stimmt oder stimmt nicht: Der Dritte Stand war nur eine kleine Gruppe von Menschen."
-          en: "True or not true: the Third Estate was only a small group of people."
-        answer: false
+          de: "Eine Mitschülerin sagt: „Die Revolution gab es nur, weil das Brot teuer war.“ Welche Antwort ist am besten?"
+          en: 'A classmate says: "The revolution happened only because bread was expensive." Which reply is best?'
+        options:
+          - text:
+              de: Das war der Anlass. Ohne Schulden, Ungleichheit und neue Ideen hätte er keine Revolution ausgelöst.
+              en: That was the trigger. Without debts, inequality and new ideas it would not have set off a revolution.
+            correct: true
+            info:
+              de: So trennst du Anlass und Ursachen.
+              en: This is how you separate trigger and causes.
+          - text:
+              de: Stimmt, denn Hunger macht jeden Menschen zum Revolutionär.
+              en: True, because hunger turns every person into a revolutionary.
+            correct: false
+            info:
+              de: Hunger gab es oft, ohne dass eine Revolution folgte.
+              en: Hunger was common without a revolution following.
+          - text:
+              de: Falsch, denn Brot spielte gar keine Rolle.
+              en: Wrong, because bread played no role at all.
+            correct: false
+            info:
+              de: Der Brotpreis war der Anlass.
+              en: The price of bread was the trigger.
+          - text:
+              de: Stimmt, denn der König hat nur das Brot verteuert.
+              en: True, because the king alone made bread dear.
+            correct: false
+            info:
+              de: Die schlechte Ernte war der Grund für den Preis.
+              en: The bad harvest was the reason for the price.
         explanation:
-          de: Falsch. Zum Dritten Stand gehörten fast alle Menschen in Frankreich.
-          en: False. Almost all people in France belonged to the Third Estate.
+          de: Ein Anlass löst aus, doch Ursachen bereiten über lange Zeit vor.
+          en: A trigger sets off, but causes prepare over a long time.

@@ -535,30 +535,37 @@ blocks:
       - id: kroenung-vergleich
         type: single-choice
         text:
-          de: Was zeigt der Unterschied zwischen der Krönung 800 und der von 1804?
-          en: What does the difference between the coronation of 800 and that of 1804 show?
+          de: 800 setzt der Papst Karl dem Großen die Krone auf. 1804 setzt Napoleon sich selbst die Krone auf. Was sagt der Unterschied über die Quelle der Macht?
+          en: In 800 the pope puts the crown on Charlemagne. In 1804 Napoleon puts the crown on himself. What does the difference say about the source of power?
         options:
           - text:
-              de: Napoleon wollte zeigen, dass seine Macht nicht vom Papst kommt.
-              en: Napoleon wanted to show that his power does not come from the pope.
+              de: Karl bekam seine Macht durch die Kirche, Napoleon wollte sie aus eigener Kraft und vom Volk haben.
+              en: Charlemagne received power through the church; Napoleon wanted it by his own strength and from the people.
             correct: true
             info:
               de: Er krönte sich selbst, der Papst sah zu.
               en: He crowned himself; the pope watched.
           - text:
-              de: Der Papst wurde 1804 wichtiger als 800.
-              en: The pope became more important in 1804 than in 800.
+              de: Napoleon hatte weniger Macht als Karl und brauchte darum keine Kirche.
+              en: Napoleon had less power than Charlemagne and therefore did not need a church.
             correct: false
             info:
-              de: "Das Gegenteil: Der Papst war nur Zuschauer."
-              en: "The opposite: the pope was only a spectator."
+              de: Es ging um das Zeichen, nicht um das Maß der Macht.
+              en: It was about the sign, not the measure of power.
           - text:
-              de: Beide wurden von Soldaten gekrönt.
-              en: Both were crowned by soldiers.
+              de: Der Papst war 1804 mächtiger als 800 und erlaubte es Napoleon.
+              en: The pope was more powerful in 1804 than in 800 and allowed it for Napoleon.
             correct: false
             info:
-              de: Es krönte der Papst (800) und Napoleon selbst (1804).
-              en: The pope crowned (800) and Napoleon himself (1804).
+              de: Der Papst sah nur zu.
+              en: The pope only watched.
+          - text:
+              de: Beide wurden vom Volk gekrönt, nur an verschiedenen Orten.
+              en: Both were crowned by the people, only in different places.
+            correct: false
+            info:
+              de: 800 krönte der Papst in Rom.
+              en: In 800 the pope crowned in Rome.
         explanation:
           de: Eine Krönung ist ein Zeichen. Wer krönt, zeigt, woher die Macht kommt.
           en: A coronation is a sign. Who crowns shows where power comes from.
