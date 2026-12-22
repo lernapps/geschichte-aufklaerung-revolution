@@ -7,6 +7,11 @@ description:
   en: How Prussia and Bavaria were modernised after 1800, and what remains of it today.
 competencies:
   - reformen-um-1800
+scope:
+  de: |
+    1806 besiegte Napoleon Preußen; 1807 verlor es etwa die Hälfte seines Gebiets. Die Reformer um Stein und Hardenberg wollten den Staat stärken: Bauernbefreiung (Oktoberedikt 1807, alle frei ab 1810, persönliche Freiheit kostenlos, für eigenes Land ohne Dienste Entschädigung an den Gutsherrn), Städteordnung 1808, Heeresreform mit allgemeiner Wehrpflicht (Scharnhorst, Gneisenau), Bildung (Humboldt, Universität Berlin 1810). In Bayern erneuerte Montgelas den Staat nach französischem Vorbild (Verfassung 1808, Ende der Leibeigenschaft, Ministerien). Das waren Reformen von oben, keine Revolution. Zur Leitfrage: Code civil und Reformen zeigen, dass Ideen der Revolution weiterwirkten; Sklaverei und gelenkte Abstimmungen zeigen, dass Freiheit endete. Heute schützt das Grundgesetz Menschenrechte und teilt die Macht zwischen Bundestag, Bundesregierung und Gerichten.
+  en: |
+    In 1806 Napoleon defeated Prussia; in 1807 it lost about half of its territory. The reformers around Stein and Hardenberg wanted to strengthen the state: freeing the peasants (October Edict 1807, all free from 1810, personal freedom free of charge, compensation to the landlord for land without services), towns ordinance 1808, army reform with general conscription (Scharnhorst, Gneisenau), education (Humboldt, University of Berlin 1810). In Bavaria Montgelas renewed the state on the French model (constitution 1808, end of serfdom, ministries). These were reforms from above, not a revolution. On the key question: Code civil and reforms show that ideas of the revolution carried on; slavery and steered votes show that freedom ended. Today the Basic Law protects human rights and divides power between Bundestag, federal government and courts.
 blocks:
   - type: section
     id: einstieg
@@ -16,8 +21,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele sagten: Der alte Staat ist zu schwach. Wir müssen ihn erneuern. Hier ein Satz aus dem Gesetz, mit dem 1807 die Bauernbefreiung begann. Frei waren alle erst ab 1810:"
-          en: "In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many said: the old state is too weak. We must renew it. Here is a sentence from the law with which the freeing of the peasants began in 1807. Everyone was free only from 1810:"
+          de: "1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele Verantwortliche sahen: Der alte Staat war zu schwach, und man musste ihn erneuern. Dazu gehörte, die Bauern zu befreien. Das Gesetz dafür hieß Oktoberedikt. Mit ihm begann 1807 die Befreiung, frei waren alle Bauern aber erst ab 1810. Ein Satz daraus lautet (der Martinitag ist der 11. November):"
+          en: "In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many people in charge saw: the old state was too weak and had to be renewed. Part of this was freeing the peasants. The law for it was called the October Edict. With it the freeing began in 1807, but all peasants were free only from 1810. One sentence from it reads (Martinmas is 11 November):"
       - type: quote
         text:
           de: Nach dem Martinitage 1810 gibt es nur freie Leute.
@@ -34,6 +39,12 @@ blocks:
           de: Originaltext (gemeinfrei), englisch in eigener Übersetzung
           en: Original text (public domain), English in own translation
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer erließ dieses Gesetz, und warum? Das Quellenkärtchen beantwortet das.
+          en: |
+            Who issued this law, and why? The source card answers this.
       - type: table
         caption:
           de: Quellenkärtchen zum Oktoberedikt
@@ -63,8 +74,8 @@ blocks:
               en: For all subjects in Prussia
           - - de: Warum?
               en: Why?
-            - de: Der Staat wollte freie Bauern und mehr Wirtschaftskraft nach der Niederlage.
-              en: The state wanted free farmers and more economic strength after the defeat.
+            - de: "Nach der Niederlage wollte der Staat freie Bauern, die mehr erwirtschaften."
+              en: "After the defeat the state wanted free peasants who would produce more."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich erlassen, um Recht zu setzen"
@@ -78,27 +89,29 @@ blocks:
       - type: text
         text:
           de: |
-            Die Minister **Stein** und **Hardenberg** erneuerten Preußen:
+            **Preußen erneuert sich.** Die Minister **Stein** und **Hardenberg** wollten Preußen wieder stark machen. Die Menschen sollten freier sein und sich für den Staat einsetzen.
 
-            - **Bauernbefreiung** (1807): Die Bauern waren nicht mehr persönlich an den Gutsherrn gebunden. Land konnte gekauft und verkauft werden. Für das Land mussten sie sich aber freikaufen.
-            - **Städteordnung** (1808): Städte verwalteten sich selbst. Bürger wählten Stadträte.
-            - **Heer** (Scharnhorst und Gneisenau): Nicht mehr Söldner, sondern bald eine **allgemeine Wehrpflicht**.
-            - **Schulen und Universität** (Humboldt): Die Universität Berlin wurde 1810 gegründet.
+            - **Persönliche Freiheit** (ab 1807): Die Bauern waren nicht mehr persönlich an den Gutsherrn gebunden, dem das große Landgut gehörte. Sie durften nun wegziehen und einen Beruf wählen. Diese Freiheit kostete nichts.
+            - **Eigenes Land:** Land durfte nun gekauft und verkauft werden. Viele Bauern leisteten für ihr Land Dienste, arbeiteten also auf den Feldern des Gutsherrn. Wer eigenes Land ohne Dienste wollte, musste den Gutsherrn entschädigen, oft mit einem Teil des Landes. Beides zusammen nennt man **Bauernbefreiung**.
+            - **Städteordnung** (1808): Die Städte verwalteten sich selbst. Die Bürger wählten Stadträte.
+            - **Heer** (Scharnhorst und Gneisenau): Früher dienten angeworbene Söldner, also Kämpfer gegen Geld, und nur ein Teil der Untertanen. Bald sollten alle Männer dienen. Das nennt man **allgemeine Wehrpflicht**.
+            - **Schulen und Universität** (Humboldt): Mehr Bildung sollte dem Staat fähige Menschen bringen. 1810 wurde die Universität Berlin gegründet.
 
-            Auch in **Bayern** erneuerte der Minister Montgelas den Staat nach französischem Vorbild. 1808 gab es eine Verfassung, die Leibeigenschaft wurde aufgehoben, und die Verwaltung wurde nach Ministerien geordnet.
+            **Bayern zieht mit.** Bayern war unter Napoleon größer geworden. Die neuen Gebiete sollten zu einem Staat zusammenwachsen. Deshalb erneuerte der Minister Montgelas Bayern nach französischem Vorbild. 1808 gab es eine Verfassung, also die obersten Regeln für den Staat. Die Leibeigenschaft wurde aufgehoben, und Ministerien, Ämter für einzelne Aufgaben, führten die Verwaltung.
 
-            Das waren **Reformen**, keine Revolution. Sie kamen von oben, von Ministern und Königen, und sollten den Staat stärken. Die Franzosen hatten gezeigt, wie stark ein Staat mit freien Bürgern sein kann.
+            **Reform statt Revolution.** Das waren **Reformen**, keine Revolution. Die Veränderungen kamen von oben, von Königen und Ministern. Sie wollten den Staat stärken. Frankreich hatte gezeigt, wie stark ein Staat mit freien Bürgern sein kann.
           en: |
-            The ministers **Stein** and **Hardenberg** renewed Prussia:
+            **Prussia renews itself.** The ministers **Stein** and **Hardenberg** wanted to make Prussia strong again. People were to be freer and to work for the state.
 
-            - **Freeing the peasants** (1807): peasants were no longer personally bound to the landlord. Land could be bought and sold. But they had to buy their land free.
+            - **Personal freedom** (from 1807): peasants were no longer personally bound to the landlord who owned the large estate. They could now move away and choose a trade. This freedom cost nothing.
+            - **Land of their own:** land could now be bought and sold. Many peasants did services for their land, that is, they worked in the landlord's fields. Anyone who wanted land of their own without services had to compensate the landlord, often with part of the land. Both together are called **freeing the peasants**.
             - **Towns ordinance** (1808): towns governed themselves. Citizens elected town councils.
-            - **Army** (Scharnhorst and Gneisenau): no longer mercenaries, but soon **general conscription**.
-            - **Schools and university** (Humboldt): the University of Berlin was founded in 1810.
+            - **Army** (Scharnhorst and Gneisenau): in the past hired mercenaries, that is, fighters for money, and only some of the subjects served. Soon all men were to serve. This is called **general conscription**.
+            - **Schools and university** (Humboldt): more education was to give the state able people. The University of Berlin was founded in 1810.
 
-            In **Bavaria**, too, the minister Montgelas renewed the state on the French model. In 1808 there was a constitution, serfdom was abolished and the administration was organised into ministries.
+            **Bavaria follows.** Bavaria had grown larger under Napoleon. The new areas were to grow together into one state. So the minister Montgelas renewed Bavaria on the French model. In 1808 there was a constitution, that is, the highest rules of the state. Serfdom was abolished, and ministries, offices for particular tasks, ran the administration.
 
-            These were **reforms**, not a revolution. They came from above, from ministers and kings, and were meant to strengthen the state. The French had shown how strong a state with free citizens can be.
+            **Reform instead of revolution.** These were **reforms**, not a revolution. The changes came from above, from kings and ministers. They wanted to strengthen the state. France had shown how strong a state with free citizens can be.
       - type: definition
         term:
           de: Wehrpflicht
@@ -111,8 +124,8 @@ blocks:
           de: Leibeigenschaft
           en: Serfdom
         explanation:
-          de: Wenn Bauern an das Land und den Gutsherrn gebunden sind und für ihn arbeiten müssen.
-          en: When peasants are bound to the land and to the landlord and must work for him.
+          de: "Wenn Bauern an das Land und den Gutsherrn gebunden sind und für ihn arbeiten müssen."
+          en: "When peasants are bound to the land and to the landlord and must work for him."
   - type: section
     id: uebung
     title:
@@ -122,67 +135,73 @@ blocks:
       - id: reformen-folge
         type: matching
         text:
-          de: Ordne die Reform ihrer Wirkung zu.
-          en: Match the reform to its effect.
+          de: "Preußen reformierte sich nach 1806. Welche Veränderung gehört zu welcher Reform?"
+          en: "Prussia reformed after 1806. Which change belongs to which reform?"
         pairs:
           - left:
-              de: Bauernbefreiung
-              en: Freeing the peasants
+              de: "Bauernbefreiung"
+              en: "Freeing the peasants"
             right:
-              de: Bauern sind nicht mehr persönlich an den Gutsherrn gebunden.
-              en: Peasants are no longer personally bound to the landlord.
+              de: "Wer auf einem Gut geboren ist, darf nun ohne Erlaubnis wegziehen."
+              en: "Someone born on an estate may now move away without permission."
           - left:
-              de: Städteordnung
-              en: Towns ordinance
+              de: "Städteordnung"
+              en: "Towns ordinance"
             right:
-              de: Städte verwalten sich selbst.
-              en: Towns govern themselves.
+              de: "Bürger wählen Männer, die im Rathaus entscheiden."
+              en: "Citizens elect men who decide in the town hall."
           - left:
-              de: Universität Berlin
-              en: University of Berlin
+              de: "Wehrpflicht"
+              en: "Conscription"
             right:
-              de: Bildung wird ausgebaut.
-              en: Education is expanded.
+              de: "Nicht nur angeworbene Männer kämpfen für den König."
+              en: "Not only hired men fight for the king."
+          - left:
+              de: "Universität Berlin"
+              en: "University of Berlin"
+            right:
+              de: "Mehr Menschen sollen forschen und studieren."
+              en: "More people are to do research and study."
         explanation:
-          de: Jede Reform veränderte einen Bereich des Staates.
-          en: Each reform changed one area of the state.
+          de: "Jede Reform sollte den Staat stärker machen."
+          en: "Each reform was meant to make the state stronger."
       - id: reformen-grund
         type: single-choice
         text:
-          de: Wie lässt sich erklären, dass Preußen nach 1806 seine Bauern befreite, obwohl der König ein Herrscher blieb?
-          en: How can one explain that Prussia freed its peasants after 1806 although the king remained a ruler?
+          de: "Warum befreite Preußen nach 1806 seine Bauern, obwohl der König weiter allein herrschte?"
+          en: "Why did Prussia free its peasants after 1806, although the king still ruled alone?"
         options:
           - text:
-              de: Nach der Niederlage wollte der Staat sich stärken, und freie Bauern machten ihn wirtschaftlich leistungsfähiger.
-              en: After the defeat the state wanted to strengthen itself, and free peasants made it economically more capable.
-            correct: true
-            info:
-              de: Reformen von oben sollten Revolution verhindern und den Staat stärken.
-              en: Reforms from above were meant to prevent revolution and strengthen the state.
-          - text:
-              de: Die Bauern hatten den König durch einen Aufstand dazu gezwungen.
-              en: The peasants had forced the king by an uprising.
+              de: "Die Bauern hatten den König durch einen großen Aufstand dazu gezwungen."
+              en: "The peasants had forced the king to do it through a large uprising."
             correct: false
             info:
               de: Es gab keinen Aufstand. Die Reformen kamen von oben.
               en: There was no uprising. The reforms came from above.
           - text:
-              de: Napoleon hatte befohlen, die Bauern in ganz Europa zu befreien.
-              en: Napoleon had ordered that peasants be freed all over Europe.
+              de: "Napoleon hatte befohlen, die Bauern überall in ganz Europa zu befreien."
+              en: "Napoleon had ordered that peasants be freed everywhere in all of Europe."
             correct: false
             info:
               de: Die Reformer handelten selbst. Frankreich war nur ein Vorbild.
               en: The reformers acted themselves. France was only a model.
           - text:
-              de: Der König war überzeugt, dass alle Menschen gleich sind, und wollte das sofort überall umsetzen.
-              en: The king was convinced that all people are equal and wanted to apply this at once everywhere.
+              de: "Nach der Niederlage sollte der Staat stärker werden, auch durch freie Bauern."
+              en: "After the defeat the state was to grow stronger, partly through free peasants."
+            correct: true
+            info:
+              de: "Reformen von oben sollten den Staat stärken. So kam man auch einer Revolution zuvor."
+              en: "Reforms from above were meant to strengthen the state. This also headed off a revolution."
+          - text:
+              de: "Der König hielt alle Menschen für gleich und wollte das sofort umsetzen."
+              en: "The king thought all people were equal and wanted to act on it at once."
             correct: false
             info:
-              de: "Die Reformen blieben begrenzt: Bauern mussten sich das Land freikaufen."
-              en: "The reforms stayed limited: peasants had to buy their land free."
+              de: "Die Reformen hatten Grenzen: Für eigenes Land mussten Bauern den Gutsherrn entschädigen."
+              en: "The reforms had limits: for land of their own peasants had to compensate the landlord."
         explanation:
-          de: Reformer handelten nach der Niederlage, um den Staat zu stärken.
-          en: Reformers acted after the defeat to strengthen the state.
+          de: "Die Reformer handelten, weil sie den Staat nach der Niederlage stärken wollten."
+          en: "The reformers acted because they wanted to strengthen the state after the defeat."
   - type: section
     id: urteil
     title:
@@ -196,23 +215,9 @@ blocks:
       - id: urteil-kapitel-4
         type: multiple-choice
         text:
-          de: Welche Aussagen belegen, dass Napoleon Ideen der Revolution weitertrug? Wähle alle.
-          en: Which statements show that Napoleon carried on ideas of the revolution? Choose all.
+          de: "Welche Aussagen belegen, dass Napoleon Ideen der Revolution weitertrug? Wähle alle."
+          en: "Which statements show that Napoleon carried on ideas of the revolution? Choose all."
         options:
-          - text:
-              de: Der Code civil führte gleiche Rechte vor dem Gesetz ein.
-              en: The Code civil introduced equal rights before the law.
-            correct: true
-            info:
-              de: Das ist eine Idee von 1789.
-              en: That is an idea of 1789.
-          - text:
-              de: Deutsche Staaten reformierten sich nach französischem Vorbild.
-              en: German states reformed themselves on the French model.
-            correct: true
-            info:
-              de: Auch das zeigt Wirkung über Frankreich hinaus.
-              en: That too shows an effect beyond France.
           - text:
               de: Napoleon führte 1802 die Sklaverei in den Kolonien wieder ein.
               en: In 1802 Napoleon reintroduced slavery in the colonies.
@@ -221,15 +226,52 @@ blocks:
               de: Das widerspricht der Gleichheit, es ist also kein Beleg dafür.
               en: That contradicts equality, so it is no evidence for it.
           - text:
+              de: "Der Code civil gab freien Männern gleiche Rechte vor dem Gesetz."
+              en: "The Code civil gave free men equal rights before the law."
+            correct: true
+            info:
+              de: Das ist eine Idee von 1789.
+              en: That is an idea of 1789.
+          - text:
               de: Napoleon ließ sich vom Volk in Abstimmungen bestätigen.
               en: Napoleon had himself confirmed by the people in votes.
             correct: false
             info:
               de: Die Abstimmungen waren gelenkt. Sie belegen eher, dass er die Freiheit einschränkte.
               en: The votes were steered. They rather show that he restricted freedom.
+          - text:
+              de: Deutsche Staaten reformierten sich nach französischem Vorbild.
+              en: German states reformed themselves on the French model.
+            correct: true
+            info:
+              de: "Seine Ideen wirkten also auch außerhalb Frankreichs."
+              en: "So his ideas also had an effect outside France."
         explanation:
-          de: "Beides stimmt zugleich: Napoleon trug Ideen weiter und beendete Freiheit."
-          en: "Both are true at once: Napoleon carried ideas on and ended freedom."
+          de: "Beides stimmt zugleich: Napoleon trug Ideen der Revolution weiter und nahm den Menschen Freiheiten."
+          en: "Both are true at once: Napoleon carried ideas of the revolution on and took freedoms away from people."
+      - id: offen-kapitel-4
+        type: open-task
+        task:
+          de: Erkläre, was die Fürsten, Kaiser Franz II. und die Reformer in Preußen jeweils wollten und warum.
+          en: Explain what the princes, Emperor Francis II and the reformers in Prussia each wanted and why.
+        points:
+          - text:
+              de: "Fürsten: Sie wollten mehr Land, Untertanen und Titel. Deshalb stellten sie sich unter Napoleons Schutz."
+              en: "Princes: they wanted more land, subjects and titles. So they placed themselves under Napoleon's protection."
+            source: /napoleon/ende-des-reiches/#erklaerung
+          - text:
+              de: "Kaiser Franz II.: Napoleon setzte ihn unter Druck, und Napoleon sollte die Krone nicht bekommen."
+              en: "Emperor Francis II: Napoleon put pressure on him, and Napoleon was not to get the crown."
+            source: /napoleon/ende-des-reiches/#erklaerung
+          - text:
+              de: "Reformer in Preußen: Nach der Niederlage wollten sie den Staat stärken, etwa durch freie Bauern."
+              en: "Reformers in Prussia: after the defeat they wanted to strengthen the state, for example through free peasants."
+            source: /napoleon/reformen/#erklaerung
+        solution:
+          de: |
+            Die deutschen Fürsten wollten größer und mächtiger werden: mehr Land, mehr Untertanen, höhere Titel. Napoleon half ihnen dazu. Deshalb gründeten 16 von ihnen unter seinem Schutz den Rheinbund und verließen das Alte Reich. Kaiser Franz II. stand unter Druck, weil Napoleon verlangte, dass er die Krone niederlegt. Franz wollte auch verhindern, dass Napoleon sie für sich beansprucht. Darum beendete er sein Amt. Die Reformer in Preußen wollten den Staat wieder stark machen, weil Preußen gegen Napoleon verloren hatte. Deshalb befreiten sie die Bauern und erneuerten Städte, Heer und Schulen.
+          en: |
+            The German princes wanted to become bigger and more powerful: more land, more subjects, higher titles. Napoleon helped them to this. So 16 of them founded the Confederation of the Rhine under his protection and left the Old Empire. Emperor Francis II was under pressure, because Napoleon demanded that he lay down the crown. Francis also wanted to stop Napoleon from claiming it. So he gave up his office. The reformers in Prussia wanted to make the state strong again, because Prussia had lost against Napoleon. So they freed the peasants and renewed towns, army and schools.
   - type: section
     id: gegenwart
     title:
@@ -238,32 +280,42 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Viele Ideen dieser Zeit findest du heute noch. Das **Grundgesetz** der Bundesrepublik Deutschland enthält Menschenrechte wie die Würde und die Gleichheit. Es teilt die Macht nach Montesquieu: Der **Bundestag** macht die Gesetze, die **Bundesregierung** führt sie aus, und **unabhängige Gerichte** sprechen Recht. Die Ideen von 1789 waren das Vorbild. Aber du hast auch gesehen: Rechte müssen verteidigt werden. Auch heute fragen Menschen, wer dazugehört."
-          en: "You still find many ideas of this time today. The **Basic Law** of the Federal Republic of Germany contains human rights such as dignity and equality. It divides power after Montesquieu: the **Bundestag** makes the laws, the **federal government** carries them out, and **independent courts** give judgement. The ideas of 1789 were the model. But you also saw: rights have to be defended. Even today people ask who belongs."
+          de: |
+            Was aus dieser Zeit gilt heute noch? Das **Grundgesetz** der Bundesrepublik Deutschland schützt Menschenrechte wie die Würde und die Gleichheit. Die Ideen von 1789 waren dafür ein Vorbild.
+
+            Das Grundgesetz teilt auch die Macht, so wie es Montesquieu vorschlug. Der **Bundestag** macht die Gesetze, die **Bundesregierung** führt sie aus, und **unabhängige Gerichte** sprechen Recht.
+
+            Du hast aber auch gesehen: Rechte gelten nicht von selbst. Napoleon schränkte Freiheiten wieder ein, und Frauen und versklavte Menschen blieben benachteiligt. Auch heute müssen Menschen Rechte verteidigen und fragen, für wen sie gelten.
+          en: |
+            What from that time still counts today? The **Basic Law** of the Federal Republic of Germany protects human rights such as dignity and equality. The ideas of 1789 were a model for this.
+
+            The Basic Law also divides power, as Montesquieu proposed. The **Bundestag** makes the laws, the **federal government** carries them out, and **independent courts** give judgement.
+
+            But you also saw: rights do not apply by themselves. Napoleon restricted freedoms again, and women and enslaved people remained at a disadvantage. Today, too, people have to defend rights and ask who they apply to.
       - id: gegenwart-gewalten
         type: matching
         text:
-          de: Wer macht heute in Deutschland was? Ordne zu.
-          en: Who does what in Germany today? Match.
+          de: "Das Grundgesetz teilt die Macht in Deutschland. Wer ist in diesen Beispielen zuständig?"
+          en: "The Basic Law divides power in Germany. Who is responsible in these examples?"
         pairs:
           - left:
-              de: Der Bundestag
-              en: The Bundestag
+              de: "Der Bundestag"
+              en: "The Bundestag"
             right:
-              de: beschließt die Gesetze
-              en: passes the laws
+              de: "Die gewählten Abgeordneten stimmen über eine neue Regel zum Klimaschutz ab."
+              en: "The elected members vote on a new rule to protect the climate."
           - left:
-              de: Die Bundesregierung
-              en: The federal government
+              de: "Die Bundesregierung"
+              en: "The federal government"
             right:
-              de: führt die Gesetze aus
-              en: carries out the laws
+              de: "Ein Ministerium sorgt dafür, dass Familien ihr neues Geld bekommen."
+              en: "A ministry makes sure that families receive their new money."
           - left:
-              de: Die Gerichte
-              en: The courts
+              de: "Die Gerichte"
+              en: "The courts"
             right:
-              de: sprechen Recht nach den Gesetzen
-              en: give judgement according to the laws
+              de: "Eine Frau streitet mit einem Amt, und jemand Unabhängiges entscheidet."
+              en: "A woman argues with an office, and someone independent decides."
         explanation:
-          de: Das ist die Gewaltenteilung von Montesquieu in der Gegenwart.
-          en: That is Montesquieu's separation of powers in the present.
+          de: "Das ist die Gewaltenteilung von Montesquieu in der Gegenwart."
+          en: "That is Montesquieu's separation of powers in the present."

@@ -8,35 +8,40 @@ description:
 recap:
   - geschichte/absolutismus
   - geschichte/renaissance-und-humanismus
+scope:
+  de: |
+    Diese Seite wiederholt Vorwissen. Im Absolutismus, etwa unter Ludwig XIV. in Frankreich, herrschte der König allein und ohne Kontrolle. In Renaissance und Humanismus rückte der Mensch in den Mittelpunkt, und Gelehrte fragten wieder selbst nach den Ursachen der Dinge.
+  en: |
+    This page recaps earlier knowledge. In absolutism, for example under Louis XIV in France, the king ruled alone and without control. In the Renaissance and humanism human beings moved to the centre, and scholars again asked for the causes of things themselves.
 blocks:
   - type: text
     text:
       de: |
         Kannst du das schon?
 
-        - **Absolutismus:** Ich kann am Beispiel Ludwigs XIV. erklären, was Absolutismus ist. Ein König regiert allein und ohne Kontrolle. Ludwig XIV. von Frankreich sagte angeblich: „Der Staat bin ich.“ Das Wort ist nicht sicher belegt, aber es passt zu seiner Herrschaft.
-        - **Renaissance und Humanismus:** Ich kann erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom Menschen veränderte. Der Mensch rückte in den Mittelpunkt, und man fragte wieder nach den Gründen der Dinge.
+        - **Absolutismus:** Ich kann am Beispiel von König Ludwig XIV. von Frankreich erklären, was Absolutismus ist: Ein König regiert allein, und niemand kontrolliert ihn. Ludwig soll gesagt haben: „Der Staat bin ich.“ Ob er das wirklich gesagt hat, ist nicht sicher. Der Satz passt aber zu seiner Herrschaft.
+        - **Renaissance und Humanismus:** Ich kann erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom Menschen veränderte. Schon vor Ludwig XIV., in der Renaissance, stellten Gelehrte den Menschen in den Mittelpunkt. Sie wollten wieder selbst herausfinden, warum die Dinge so sind, wie sie sind.
       en: |
         Can you do this already?
 
-        - **Absolutism:** I can explain what absolutism is, using Louis XIV as an example. One king rules alone and without control. Louis XIV of France is said to have claimed: "I am the state." The words are not certain, but they fit his rule.
-        - **Renaissance and humanism:** I can explain what the Renaissance and humanism were and how the picture of the human being changed. People moved to the centre, and people asked again for the reasons of things.
+        - **Absolutism:** I can explain what absolutism is, using King Louis XIV of France as an example: one king rules alone, and nobody checks him. Louis is said to have claimed: "I am the state." It is not certain that he really said this. But the sentence fits his rule.
+        - **Renaissance and humanism:** I can explain what the Renaissance and humanism were and how the picture of the human being changed. Even before Louis XIV, in the Renaissance, scholars put human beings at the centre. They wanted to find out for themselves again why things are the way they are.
   - type: self-test
     question:
       de: Wer hatte im Absolutismus die ganze Macht im Staat?
       en: Who held all the power in the state in absolutism?
     options:
       - text:
-          de: Der König, ohne Kontrolle
-          en: The king, without control
-        correct: true
-        info:
-          de: Er machte die Gesetze, führte sie aus und sprach Recht.
-          en: He made the laws, carried them out and gave judgement.
-      - text:
           de: Ein gewähltes Parlament
           en: An elected parliament
         correct: false
         info:
-          de: Das gab es im Absolutismus nicht als Gegengewicht.
-          en: Absolutism had no such counterweight.
+          de: Im Absolutismus gab es kein gewähltes Parlament, das den König bremsen konnte.
+          en: Absolutism had no elected parliament that could hold the king back.
+      - text:
+          de: Der König, ohne Kontrolle
+          en: The king, without control
+        correct: true
+        info:
+          de: Der König machte die Gesetze, ließ sie ausführen und war der oberste Richter.
+          en: The king made the laws, had them carried out and was the highest judge.

@@ -6,8 +6,23 @@ title:
   en: The Enlightenment and the French Revolution
 intro:
   de: |
-    Die Aufklärung stellte die Macht der Könige in Frage. In Amerika und Frankreich wurden Menschenrechte und Verfassungen erkämpft. Danach veränderte Napoleon ganz Europa. Du liest Quellen, Karten und Schaubilder, trägst jede Phase der Revolution in eine Kurve ein und urteilst mit vier erfundenen Menschen aus Frankreich.
+    Damals herrschten in vielen Ländern Könige fast allein. Die Aufklärung, eine Bewegung von Denkern, stellte diese Macht in Frage: Alle Menschen sollten frei und gleich sein. In Amerika und Frankreich kämpften Menschen deshalb für ihre Rechte und für Verfassungen, also für feste Regeln, an die sich auch die Regierung halten muss. In Frankreich wurde daraus eine Revolution. Danach kam Napoleon an die Macht und veränderte große Teile Europas.
+
+    Du liest Quellen, Karten und Schaubilder. Vier erfundene Menschen aus Frankreich begleiten dich. Du trägst die Abschnitte der Revolution in eine Kurve ein und bildest dir dein eigenes Urteil.
   en: |
-    The Enlightenment questioned the power of kings. In America and France human rights and constitutions were fought for. Afterwards Napoleon changed the whole of Europe. You read sources, maps and diagrams, enter each phase of the revolution into a curve and judge together with four invented people from France.
+    At that time kings ruled almost alone in many countries. The Enlightenment, a movement of thinkers, questioned this power: all people should be free and equal. So in America and France people fought for their rights and for constitutions, that is, fixed rules that the government must follow too. In France this became a revolution. Afterwards Napoleon came to power and changed large parts of Europe.
+
+    You read sources, maps and diagrams. Four invented people from France go with you. You enter the stages of the revolution into a curve and form your own judgement.
 languages: [de, en]
 chapters: [aufklaerung, revolution, terror, napoleon]
+scope:
+  text:
+    de: |
+      Die App handelt von der Aufklärung und der Französischen Revolution. Sie erklärt die Ideen der Aufklärer, die Gewaltenteilung und die Unabhängigkeit der amerikanischen Kolonien, dann Ursachen und Verlauf der Revolution von 1789, die Erklärung der Menschen- und Bürgerrechte, die Verfassung mit König, die Schreckensherrschaft der Jakobiner, Napoleons Herrschaft, das Ende des Heiligen Römischen Reiches und die Reformen um 1800.
+    en: |
+      The app is about the Enlightenment and the French Revolution. It explains the ideas of the Enlightenment, separation of powers and the independence of the American colonies, then causes and course of the revolution of 1789, the Declaration of the Rights of Man and of the Citizen, the constitution with a king, the Jacobins' Reign of Terror, Napoleon's rule, the end of the Holy Roman Empire and the reforms around 1800.
+  out:
+    - de: Wiener Kongress und Nationalbewegung
+      en: Congress of Vienna and the national movement
+    - de: Industrialisierung
+      en: Industrialisation

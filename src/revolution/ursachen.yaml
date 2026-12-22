@@ -7,6 +7,9 @@ description:
   en: "Why the revolution came in France in 1789: causes and trigger."
 competencies:
   - ursachen-der-franzoesischen-revolution
+scope:
+  de: "Frankreich war 1789 in drei Stände geteilt: Klerus, Adel und Dritter Stand (Bürgertum, Bauern und alle anderen). Klerus und Adel hatten Vorrechte und zahlten kaum Steuern und wollten das behalten. Der Dritte Stand zahlte fast alles und durfte kaum mitbestimmen. Eine Karikatur von 1789 zeigt diese Last. Ursachen der Revolution waren hohe Staatsschulden, ungerechte Steuern und die Ideen der Aufklärung. Anlass war der hohe Brotpreis nach der schlechten Ernte 1788. Der König brauchte Geld und rief im Mai 1789 die Generalstände zusammen."
+  en: "In 1789 France was divided into three estates: clergy, nobility and Third Estate (middle class, farmers and everyone else). Clergy and nobility had privileges, paid hardly any taxes and wanted to keep it so. The Third Estate paid almost everything and had hardly any say. A cartoon of 1789 shows this burden. Causes of the revolution were large state debts, unfair taxes and the ideas of the Enlightenment. The trigger was the high price of bread after the bad harvest of 1788. The king needed money and called the Estates-General in May 1789."
 blocks:
   - type: section
     id: einstieg
@@ -19,11 +22,15 @@ blocks:
           de: |
             **Leitfrage:** Warum wurde aus der Unzufriedenheit in Frankreich eine Revolution, und wem nützte sie?
 
-            Am Ende dieses Kapitels antwortest du darauf mit Gründen. Zuerst die Zeit: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod des Sonnenkönigs Ludwig XIV.
+            Am Ende dieses Kapitels antwortest du darauf mit Gründen.
+
+            Wann spielt das? Der Zeitstrahl zeigt es: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod des Sonnenkönigs Ludwig XIV. Damals regiert in Frankreich König Ludwig XVI.
           en: |
             **Key question:** Why did unhappiness in France turn into a revolution, and who gained from it?
 
-            At the end of this chapter you answer it with reasons. First the time: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV.
+            At the end of this chapter you answer it with reasons.
+
+            When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV. At that time King Louis XVI rules France.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -49,6 +56,9 @@ blocks:
                 en: Revolution begins
               jahr: 1789
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
               de: "Maßstab: große Zeitleiste"
               en: "Scale: large timeline"
@@ -99,16 +109,30 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Frankreich war 1789 in drei **Stände** geteilt. Der **Erste Stand** waren die Geistlichen, der **Zweite Stand** der Adel. Zum **Dritten Stand** gehörten alle anderen: Bürger, Handwerker, Bauern, fast alle Menschen im Land. Die ersten zwei Stände zahlten kaum Steuern und hatten Vorrechte. Der Dritte Stand zahlte fast alles und durfte kaum mitbestimmen."
-          en: "In 1789 France was divided into three **estates**. The **First Estate** was the clergy, the **Second Estate** the nobility. The **Third Estate** was everyone else: townspeople, craftspeople, farmers, almost all people in the country. The first two estates paid hardly any taxes and had privileges. The Third Estate paid almost everything and had hardly any say."
+          de: |
+            1789 war Frankreich noch in drei **Stände** geteilt. Zu welchem Stand man gehörte, entschied, welche Rechte man hatte.
+
+            Der **Erste Stand** war der **Klerus**, also die Geistlichen. Der **Zweite Stand** war der **Adel**. Beide hatten **Vorrechte**: Rechte, die andere nicht hatten. Zum Beispiel zahlten sie kaum Steuern. Diese Vorrechte wollten sie behalten.
+
+            Zum **Dritten Stand** gehörten alle anderen, fast alle Menschen im Land. Dazu zählte das **Bürgertum**, zum Beispiel Händler und Handwerker in den Städten, und die **Bauern**. Sie zahlten fast alle Steuern und durften trotzdem kaum mitbestimmen. Deshalb waren viele unzufrieden.
+
+            Wie viele Menschen gehörten zu jedem Stand? Das zeigt die Pyramide.
+          en: |
+            In 1789 France was still divided into three **estates**. Your estate decided which rights you had.
+
+            The **First Estate** was the **clergy**, the people who worked for the church. The **Second Estate** was the **nobility**. Both had **privileges**: rights that others did not have. For example, they paid hardly any taxes. They wanted to keep these privileges.
+
+            The **Third Estate** was everyone else, almost all people in the country. It included the **middle class**, for example merchants and craftspeople in the towns, and the **farmers**. They paid almost all the taxes and still had hardly any say. That is why many were unhappy.
+
+            How many people belonged to each estate? The pyramid shows it.
       - type: labelled-figure
         image: images/gesellschaftspyramide-3.svg
         alt:
           de: "Eine Pyramide aus drei Stufen. Oben steht 1 der Erste Stand, die Geistlichen. In der Mitte steht 2 der Zweite Stand, der Adel. Unten steht 3 der Dritte Stand, alle anderen: Bürger, Handwerker und Bauern. Oben sind wenige Menschen, unten fast alle."
           en: "A pyramid of three layers. At the top is 1 the First Estate, the clergy. In the middle is 2 the Second Estate, the nobility. At the bottom is 3 the Third Estate, everyone else: townspeople, craftspeople and farmers. At the top are few people, at the bottom almost everyone."
         caption:
-          de: Frankreich vor 1789 als Pyramide. Je höher die Stufe, desto weniger Menschen und desto mehr Vorrechte. Darstellung (eigene Zeichnung).
-          en: France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Representation (own drawing).
+          de: "Frankreich vor 1789 als Pyramide. Je höher die Stufe, desto weniger Menschen und desto mehr Vorrechte. Eigene Zeichnung."
+          en: "France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Own drawing."
         source:
           de: eigene Zeichnung
           en: own drawing
@@ -147,8 +171,14 @@ blocks:
               en: Almost everyone
       - type: text
         text:
-          de: Im Jahr 1789 verbreiteten sich Karikaturen. Diese hier zeigt eine Frau aus dem Dritten Stand mit Kind und Spindel. Sie trägt einen Adligen und eine Geistliche auf dem Rücken. Der Spruch darunter lautet „Vive le Roi, Vive la Nation“ („Es lebe der König, es lebe die Nation“). Das Bild ist ein Original aus dem Jahr 1789.
-          en: In 1789 cartoons spread. This one shows a woman of the Third Estate with a child and a spindle. She carries a nobleman and a nun on her back. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). The picture is an original of the year 1789.
+          de: |
+            Wie sah man die Stände damals? Im Jahr 1789 verbreiteten sich **Karikaturen**, also Zeichnungen, die absichtlich übertreiben.
+
+            Diese hier zeigt eine Frau aus dem Dritten Stand mit Kind und Spindel (einem Gerät zum Spinnen von Fäden). Sie trägt einen Adligen und eine Ordensfrau auf dem Rücken. Die Ordensfrau steht für den Klerus. Der Spruch darunter lautet „Vive le Roi, Vive la Nation“ („Es lebe der König, es lebe die Nation“). Denn viele hofften 1789 noch auf den König: Er sollte die ungerechten Lasten ändern. Die **Nation**, das sind alle Menschen eines Landes zusammen. Das Bild ist ein Original aus dem Jahr 1789.
+          en: |
+            How did people see the estates then? In 1789 **cartoons** spread, that is, drawings that exaggerate on purpose.
+
+            This one shows a woman of the Third Estate with a child and a spindle (a tool for spinning thread). She carries a nobleman and a nun on her back. The nun stands for the clergy. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). In 1789 many still hoped that the king would change the unfair burdens. The **nation** means all the people of a country together. The picture is an original of the year 1789.
       - type: figure
         image: images/karikatur-1789-dritter-stand-traegt-adel-klerus.jpg
         alt:
@@ -162,6 +192,12 @@ blocks:
           en: Library of Congress (no known restrictions), reduced
         author: unbekannt
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Wer zeichnete das Bild, wann und wozu? Das beantwortet das Quellenkärtchen.
+          en: |
+            Who drew the picture, when and why? The source card answers this.
       - type: table
         caption:
           de: Quellenkärtchen zur Karikatur
@@ -175,7 +211,7 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: "Eine Karikatur: Eine Frau trägt einen Adligen und eine Geistliche."
+            - de: "Eine Karikatur: Eine Frau trägt einen Adligen und eine Ordensfrau."
               en: "A cartoon: a woman carries a nobleman and a nun."
           - - de: Wer?
               en: Who?
@@ -200,15 +236,15 @@ blocks:
       - type: text
         text:
           de: |
-            Aber der Stand war nicht der einzige Grund. Man unterscheidet **Ursachen** (sie bestehen lange) und den **Anlass** (er löst es aus).
+            Die Stände allein erklären die Revolution noch nicht. Man unterscheidet **Ursachen** (sie bestehen lange) und den **Anlass** (er löst das Ereignis aus).
 
-            - **Ursachen:** Der Staat hatte hohe Schulden, auch durch Kriege und die Hofhaltung. Die Steuern waren ungerecht verteilt. Die Ideen der Aufklärung sagten: Alle Menschen sind frei und gleich.
-            - **Anlass:** Nach einer schlechten Ernte 1788 stieg der Brotpreis stark. Der König rief im Mai 1789 die **Generalstände** zusammen, die Vertreter der drei Stände, um das Geld zu regeln.
+            - **Ursachen:** Der Staat hatte hohe Schulden, weil Kriege und der Hof des Königs viel kosteten. Die Steuern waren ungerecht verteilt. Dazu kamen die Ideen der Aufklärung: Alle Menschen sind frei und gleich. Deshalb erschien vielen die Ordnung der Stände ungerecht.
+            - **Anlass:** Nach der schlechten Ernte von 1788 stieg der Brotpreis stark. Viele Menschen hungerten. Gleichzeitig brauchte König Ludwig XVI. dringend Geld. Für neue Steuern wollte er die Zustimmung der Stände. Deshalb rief er im Mai 1789 die **Generalstände** zusammen, die Vertreter der drei Stände.
           en: |
-            But the estate was not the only reason. Historians tell **causes** (they last a long time) apart from the **trigger** (it sets things off).
+            The estates alone do not yet explain the revolution. Historians tell **causes** (they last a long time) apart from the **trigger** (it sets the event off).
 
-            - **Causes:** The state had large debts, also from wars and the royal court. Taxes were spread unfairly. The ideas of the Enlightenment said: all people are free and equal.
-            - **Trigger:** After a bad harvest in 1788, the price of bread rose sharply. In May 1789 the king called the **Estates-General**, the representatives of the three estates, to settle the money.
+            - **Causes:** The state had large debts because wars and the king's court cost a lot. Taxes were spread unfairly. Then came the ideas of the Enlightenment: all people are free and equal. So the order of estates seemed unfair to many.
+            - **Trigger:** After the bad harvest of 1788 the price of bread rose sharply. Many people went hungry. At the same time King Louis XVI urgently needed money. For new taxes he wanted the estates to agree. So in May 1789 he called the **Estates-General**, the representatives of the three estates.
       - type: definition
         term:
           de: Stände
@@ -216,6 +252,13 @@ blocks:
         explanation:
           de: "Gruppen, in die man die Menschen nach ihrer Geburt einteilte: Geistliche, Adel und alle anderen."
           en: "Groups into which people were divided by birth: clergy, nobility and everyone else."
+      - type: definition
+        term:
+          de: Vorrechte
+          en: Privileges
+        explanation:
+          de: "Rechte, die nur eine Gruppe hat, zum Beispiel der Adel, und andere nicht."
+          en: "Rights that only one group has, for example the nobility, and others do not."
       - type: definition
         term:
           de: Generalstände
@@ -243,19 +286,19 @@ blocks:
           en: What was the trigger of the revolution of 1789, the thing that set it off suddenly?
         options:
           - text:
-              de: Der Brotpreis stieg nach der schlechten Ernte stark an.
-              en: The price of bread rose sharply after the bad harvest.
-            correct: true
-            info:
-              de: Das traf viele plötzlich und machte sie wütend.
-              en: This hit many people suddenly and made them angry.
-          - text:
               de: Die Steuern waren zwischen den Ständen ungerecht verteilt.
               en: Taxes were spread unfairly between the estates.
             correct: false
             info:
               de: Das bestand schon lange und ist eine Ursache.
               en: That had lasted a long time and is a cause.
+          - text:
+              de: Der Brotpreis stieg nach der schlechten Ernte stark an.
+              en: The price of bread rose sharply after the bad harvest.
+            correct: true
+            info:
+              de: Das traf viele plötzlich und machte sie wütend.
+              en: This hit many people suddenly and made them angry.
           - text:
               de: Die Ideen der Aufklärung hatten sich im Land verbreitet.
               en: The ideas of the Enlightenment had spread in the country.
@@ -276,40 +319,54 @@ blocks:
       - id: karikatur-sinn
         type: single-choice
         text:
-          de: Die Karikatur zeigt einen Bauern, der einen Geistlichen und einen Adligen trägt. Was sagt sie über die Steuern vor 1789?
-          en: The cartoon shows a farmer carrying a clergyman and a nobleman. What does it say about taxes before 1789?
+          de: "In dieser Karikatur von 1789 steht die Frau für den Dritten Stand. Die beiden anderen Personen stehen für Adel und Klerus. Was will das Bild sagen?"
+          en: "In this cartoon of 1789 the woman stands for the Third Estate. The two other people stand for nobility and clergy. What does the picture want to say?"
+        material:
+          - type: figure
+            image: images/karikatur-1789-dritter-stand-traegt-adel-klerus.jpg
+            alt:
+              de: "Ein kolorierter Stich: Eine Frau mit Strohhut, Kind auf dem Arm und Spindel trägt einen Mann in blauem Rock auf dem Rücken. Daneben steht eine Ordensfrau in schwarzem Habit."
+              en: "A coloured engraving: a woman with a straw hat, a child in her arm and a spindle carries a man in a blue coat on her back. Next to her stands a nun in a black habit."
+            caption:
+              de: "Original: französische Karikatur, 1789, Urheber unbekannt."
+              en: "Original: French cartoon, 1789, artist unknown."
+            source:
+              de: Library of Congress (keine bekannten Beschränkungen), verkleinert
+              en: Library of Congress (no known restrictions), reduced
+            author: unbekannt
+            licence: gemeinfrei
         options:
           - text:
-              de: Der Dritte Stand zahlte die Steuern, und die zwei anderen Stände lebten davon.
-              en: The Third Estate paid the taxes, and the two other estates lived off them.
+              de: "Die drei Stände teilen sich die Last zu gleichen Teilen."
+              en: "The three estates share the burden in equal parts."
+            correct: false
+            info:
+              de: "Sieh hin: Nur eine Person trägt."
+              en: "Look closely: only one person carries."
+          - text:
+              de: "Adel und Klerus sorgen gut für den armen Dritten Stand."
+              en: "Nobility and clergy take good care of the poor Third Estate."
+            correct: false
+            info:
+              de: "Im Bild hilft niemand der Frau."
+              en: "In the picture nobody helps the woman."
+          - text:
+              de: "Der Dritte Stand will den anderen gern freiwillig helfen."
+              en: "The Third Estate is glad to help the others of its own accord."
+            correct: false
+            info:
+              de: "Das Bild kritisiert die Last. Sie ist nicht freiwillig."
+              en: "The picture criticises the burden. It is not voluntary."
+          - text:
+              de: "Der Dritte Stand trägt die Last für die beiden anderen."
+              en: "The Third Estate carries the burden for the other two."
             correct: true
             info:
               de: "Das ist die Kritik des Bildes: ungleiche Lasten."
               en: "That is the criticism of the picture: unequal burdens."
-          - text:
-              de: Alle drei Stände trugen die Steuern zu gleichen Teilen.
-              en: All three estates bore the taxes in equal parts.
-            correct: false
-            info:
-              de: "Genau das zeigt das Bild nicht: Der Bauer trägt alleine."
-              en: "Exactly this is what the picture does not show: the farmer carries alone."
-          - text:
-              de: Die Geistlichen zahlten mehr als die Adligen.
-              en: The clergy paid more than the nobles.
-            correct: false
-            info:
-              de: Das Bild zeigt beide auf dem Rücken des Bauern.
-              en: The picture shows both on the farmer's back.
-          - text:
-              de: Die Bauern zahlten nichts, weil sie arm waren.
-              en: The farmers paid nothing because they were poor.
-            correct: false
-            info:
-              de: Sie zahlten viel, das ist ja der Ärger.
-              en: They paid a lot; that is the anger.
         explanation:
-          de: Eine Karikatur übertreibt mit Absicht, um zu überzeugen. Sie ist eine Tradition, kein neutraler Bericht.
-          en: A cartoon exaggerates on purpose to convince. It is intentional, not a neutral report.
+          de: "Eine Karikatur übertreibt mit Absicht, um zu überzeugen. Sie ist eine Tradition, kein neutraler Bericht."
+          en: "A cartoon exaggerates on purpose to convince. It is intentional, not a neutral report."
       - id: ursachen-tf
         type: single-choice
         text:
@@ -317,33 +374,33 @@ blocks:
           en: 'A classmate says: "The revolution happened only because bread was expensive." Which reply is best?'
         options:
           - text:
-              de: Das war der Anlass. Ohne die älteren Ursachen hätte er nichts ausgelöst.
-              en: That was the trigger. Without the older causes it would have set off nothing.
+              de: "Ja, teures Brot war der einzige Grund, denn alle hungerten."
+              en: "Yes, dear bread was the only reason, because everyone was hungry."
+            correct: false
+            info:
+              de: "Es gab auch Gründe, die schon lange bestanden."
+              en: "There were also reasons that had existed for a long time."
+          - text:
+              de: "Nein, die Schulden gaben den Anstoß, das Brot nicht."
+              en: "No, the debts set it off, the bread did not."
+            correct: false
+            info:
+              de: "Die Schulden wuchsen über Jahre. Den Anstoß gab der Brotpreis."
+              en: "The debts grew over years. The price of bread set it off."
+          - text:
+              de: "Teures Brot gab den Anstoß, doch die Gründe waren älter."
+              en: "Dear bread set it off, but the reasons were much older."
             correct: true
             info:
-              de: So trennst du Anlass und Ursachen.
-              en: This is how you separate trigger and causes.
+              de: "So trennst du Anlass und Ursachen."
+              en: "This is how you separate trigger and causes."
           - text:
-              de: Stimmt, denn Hunger allein macht aus Menschen schnell Revolutionäre.
-              en: True, because hunger alone quickly turns people into revolutionaries.
+              de: "Nein, nur die Aufklärung zählt, das Brot spielte keine Rolle."
+              en: "No, only the Enlightenment counts; bread played no part."
             correct: false
             info:
-              de: Hunger gab es oft, ohne dass eine Revolution folgte.
-              en: Hunger was common without a revolution following.
-          - text:
-              de: Falsch, denn der Brotpreis spielte bei der Revolution gar keine Rolle.
-              en: Wrong, because the price of bread played no role at all in the revolution.
-            correct: false
-            info:
-              de: Der Brotpreis war der Anlass.
-              en: The price of bread was the trigger.
-          - text:
-              de: Stimmt, denn der König allein hatte das Brot absichtlich verteuert.
-              en: True, because the king alone had made bread dear on purpose.
-            correct: false
-            info:
-              de: Die schlechte Ernte war der Grund für den Preis.
-              en: The bad harvest was the reason for the price.
+              de: "Der hohe Brotpreis war der Anlass."
+              en: "The high price of bread was the trigger."
         explanation:
-          de: Ein Anlass löst aus, doch Ursachen bereiten über lange Zeit vor.
-          en: A trigger sets off, but causes prepare over a long time.
+          de: "Ein Anlass löst aus, doch Ursachen bereiten über lange Zeit vor."
+          en: "A trigger sets off, but causes prepare over a long time."

@@ -7,6 +7,11 @@ description:
   en: How the Holy Roman Empire ended in 1806 and the map of Germany was redrawn.
 competencies:
   - ende-des-reiches-1806
+scope:
+  de: |
+    Das Heilige Römische Reich (kurz: das Alte Reich), ein Verbund vieler Fürstentümer und Städte unter einem Kaiser, bestand über 800 Jahre. Weil Frankreich das Land westlich des Rheins erobert hatte, bekamen Fürsten 1803 als Ersatz Kirchengebiete und kleine Städte; das war der Anfang, bis 1815 wurden aus mehreren hundert Gebieten wenige Dutzend Staaten. Napoleon wollte starke Verbündete, die Fürsten wollten größer und mächtiger werden. Am 12. Juli 1806 gründeten 16 Fürsten unter Napoleons Schutz den Rheinbund und traten aus dem Reich aus. Napoleon verlangte, dass Franz II. die Krone niederlegt; Franz wollte verhindern, dass Napoleon sie beansprucht, und legte am 6. August 1806 sein Amt nieder. Den Titel Kaiser von Österreich, den er seit 1804 hatte, behielt er. Danach standen Rheinbund, Österreich und Preußen nebeneinander; ein deutscher Staat entstand erst 1871.
+  en: |
+    The Holy Roman Empire (in short: the Old Empire), an association of many principalities and towns under one emperor, existed for over 800 years. Because France had conquered the land west of the Rhine, princes received church lands and small towns as compensation in 1803; this was the beginning, and by 1815 several hundred areas had become a few dozen states. Napoleon wanted strong allies, the princes wanted to become bigger and more powerful. On 12 July 1806, 16 princes under Napoleon's protection founded the Confederation of the Rhine and left the Empire. Napoleon demanded that Francis II lay down the crown; Francis wanted to stop Napoleon from claiming it and resigned on 6 August 1806. He kept the title Emperor of Austria, which he had held since 1804. Afterwards the Confederation of the Rhine, Austria and Prussia stood side by side; a German state came only in 1871.
 blocks:
   - type: section
     id: einstieg
@@ -16,8 +21,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Über 800 Jahre lang gab es das **Heilige Römische Reich**. Am 6. August 1806 hörte es auf zu bestehen. Wie kam das? Die Karte zeigt, wie Napoleon Deutschland neu ordnete.
-          en: For over 800 years the **Holy Roman Empire** existed. On 6 August 1806 it ceased to exist. How did that happen? The map shows how Napoleon reorganised Germany.
+          de: "Über 800 Jahre lang gab es das **Heilige Römische Reich**, kurz das Alte Reich. Es war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser. Am 6. August 1806 endete es. Wie kam das? Die Karte zeigt, wie sich Deutschland dabei veränderte: Welche Gebiete gab es vorher, welche nachher?"
+          en: "For over 800 years the **Holy Roman Empire** existed, in short the Old Empire. It was an association of many principalities and towns under one emperor. On 6 August 1806 it came to an end. How did that happen? The map shows how Germany changed: which areas were there before, which afterwards?"
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -95,17 +100,21 @@ blocks:
       - type: text
         text:
           de: |
-            Schon 1803 hatten Napoleon und die Fürsten die Karte verändert. Viele Gebiete der Kirche und viele kleine Städte gingen an größere Fürsten. So blieben von mehreren hundert Gebieten nur wenige Dutzend Staaten übrig.
+            **Die Karte wird neu geordnet.** Frankreich hatte das deutsche Land westlich des Rheins erobert. Die Fürsten, die dort Gebiete verloren hatten, sollten Ersatz bekommen. Dafür gab man ihnen 1803 Gebiete der Kirche und viele kleine Städte, denn diese konnten sich kaum wehren. Die Fürsten erhofften sich mehr Land, mehr Untertanen und mehr Steuern. Napoleon redete mit, weil er starke Verbündete wollte. Das war der Anfang: Bis 1815 wurden aus mehreren hundert Gebieten nur noch wenige Dutzend Staaten.
 
-            Am 12. Juli 1806 gründeten 16 deutsche Fürsten den **Rheinbund**. Sie traten aus dem Reich aus und stellten sich unter Napoleons Schutz. Napoleon verlangte vom Kaiser Franz II., die Krone niederzulegen. Am 6. August 1806 erklärte Franz II., dass er das Band zum Reich als gelöst ansehe und sein Amt als Oberhaupt niederlege. Das **Alte Reich** war zu Ende. Franz blieb Kaiser von Österreich.
+            **Fürsten verlassen das Reich.** Am 12. Juli 1806 gründeten 16 deutsche Fürsten den **Rheinbund**. Sie traten aus dem Reich aus und stellten sich unter Napoleons Schutz. Die mächtigsten von ihnen hatten durch Napoleon Land und höhere Titel bekommen. Unter seinem Schutz wollten sie beides behalten.
+
+            **Der Kaiser gibt auf.** Kaiser Franz II. stand nun unter Druck. Napoleon verlangte, dass er die Krone niederlegt. Franz fürchtete auch, Napoleon könne die Krone für sich beanspruchen. Deshalb erklärte er am 6. August 1806, dass er das Band zum Reich als gelöst ansehe und sein Amt als Oberhaupt niederlege. Damit war das **Alte Reich** zu Ende. Kaiser blieb Franz trotzdem: Schon 1804 hatte er auch den Titel Kaiser von Österreich angenommen.
+
+            Was der Kaiser erklärte, ist hier in eigenen Worten nacherzählt, nicht wörtlich zitiert. Das Kärtchen beantwortet: Wer erklärte das, wann und warum?
           en: |
-            Already in 1803 Napoleon and the princes had changed the map. Many church lands and many small towns went to larger princes. So from several hundred areas only a few dozen states remained.
+            **The map is redrawn.** France had conquered the German land west of the Rhine. The princes who had lost territory there were to be compensated. So in 1803 they were given church lands and many small towns, which could hardly defend themselves. The princes hoped for more land, more subjects and more taxes. Napoleon had a say because he wanted strong allies. This was the beginning: by 1815 several hundred areas had become only a few dozen states.
 
-            On 12 July 1806, 16 German princes founded the **Confederation of the Rhine**. They left the Empire and placed themselves under Napoleon's protection. Napoleon demanded that Emperor Francis II lay down the crown. On 6 August 1806 Francis II declared that he regarded the bond with the Empire as dissolved and resigned his office as its head. The **Old Empire** was over. Francis stayed Emperor of Austria.
-      - type: text
-        text:
-          de: Das ist eine Nacherzählung der Erklärung in eigenen Worten, kein Zitat.
-          en: This is a retelling of the declaration in my own words, not a quotation.
+            **Princes leave the Empire.** On 12 July 1806, 16 German princes founded the **Confederation of the Rhine**. They left the Empire and placed themselves under Napoleon's protection. The most powerful of them had gained land and higher titles through Napoleon. Under his protection they wanted to keep both.
+
+            **The emperor gives up.** Emperor Francis II was now under pressure. Napoleon demanded that he lay down the crown. Francis also feared that Napoleon might claim the crown for himself. So on 6 August 1806 he declared that he regarded the bond with the Empire as dissolved and resigned his office as its head. With that the **Old Empire** was over. Francis was still an emperor: already in 1804 he had also taken the title Emperor of Austria.
+
+            What the emperor declared is retold here in our own words, not quoted word for word. The card answers: who declared this, when and why?
       - type: table
         caption:
           de: Kärtchen zur Erklärung des Kaisers 1806
@@ -135,8 +144,8 @@ blocks:
               en: For the princes and subjects of the Empire
           - - de: Warum?
               en: Why?
-            - de: Er wollte verhindern, dass Napoleon die Krone für sich beansprucht.
-              en: He wanted to prevent Napoleon from claiming the crown for himself.
+            - de: "Er wollte verhindern, dass Napoleon die Krone für sich beansprucht."
+              en: "He wanted to prevent Napoleon from claiming the crown for himself."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich verfasst, um das Amt zu beenden"
@@ -146,8 +155,8 @@ blocks:
           de: Rheinbund
           en: Confederation of the Rhine
         explanation:
-          de: Der Zusammenschluss deutscher Fürsten von 1806 unter Napoleons Schutz. Er trat an die Stelle des Reiches.
-          en: The union of German princes of 1806 under Napoleon's protection. It took the place of the Empire.
+          de: "Der Zusammenschluss deutscher Fürsten von 1806 unter Napoleons Schutz. Er trat an die Stelle des Reiches."
+          en: "The union of German princes of 1806 under Napoleon's protection. It took the place of the Empire."
       - type: definition
         term:
           de: Altes Reich
@@ -167,13 +176,6 @@ blocks:
           de: Warum kann man das Ende des Reiches 1806 nicht allein auf Napoleons Gewalt zurückführen?
           en: Why can the end of the Empire in 1806 not be traced back to Napoleon's force alone?
         options:
-          - text:
-              de: Weil auch deutsche Fürsten austraten und im Rheinbund Vorteile suchten.
-              en: Because German princes also left and sought advantages in the Confederation of the Rhine.
-            correct: true
-            info:
-              de: Napoleon drängte, doch die Fürsten machten mit.
-              en: Napoleon pressed, but the princes went along.
           - text:
               de: Weil das Volk im Reich in einer großen Revolution den Kaiser stürzte.
               en: Because the people in the Empire overthrew the emperor in a great revolution.
@@ -195,39 +197,53 @@ blocks:
             info:
               de: Preußen wurde 1806 selbst von Napoleon besiegt.
               en: Prussia itself was defeated by Napoleon in 1806.
+          - text:
+              de: "Weil auch deutsche Fürsten austraten und sich vom Rheinbund Vorteile erhofften."
+              en: "Because German princes also left and hoped to gain from the Confederation of the Rhine."
+            correct: true
+            info:
+              de: "Napoleon drängte, aber die Fürsten machten mit, weil sie davon Vorteile hatten."
+              en: "Napoleon pressed, but the princes went along because they gained from it."
         explanation:
-          de: Das Reich endete durch Napoleons Druck und das Verhalten der Fürsten.
-          en: The Empire ended through Napoleon's pressure and the behaviour of the princes.
+          de: "Das Reich endete, weil Napoleon Druck machte und viele Fürsten mitmachten."
+          en: "The Empire ended because Napoleon applied pressure and many princes went along."
       - id: karte-1806
         type: multiple-choice
         text:
-          de: Vergleiche die beiden Ansichten der Karte von Deutschland. Was hat sich 1806 verändert? Wähle alle.
-          en: Compare the two views of the map of Germany. What changed in 1806? Choose all.
+          de: "Was war in Deutschland am Ende des Jahres 1806 anders als vorher? Wähle alle."
+          en: "What was different in Germany at the end of 1806 compared with before? Choose all."
         options:
           - text:
-              de: Das Reich als ein Gebiet gibt es nicht mehr.
-              en: The Empire as one area no longer exists.
-            correct: true
-            info:
-              de: Nach 1806 stehen mehrere Staaten nebeneinander.
-              en: After 1806 several states stand side by side.
-          - text:
-              de: Der Rheinbund steht an der Stelle vieler kleiner Gebiete.
-              en: The Confederation of the Rhine stands in place of many small areas.
-            correct: true
-            info:
-              de: Er fasst Staaten unter Napoleons Schutz zusammen.
-              en: It unites states under Napoleon's protection.
-          - text:
-              de: Österreich ist nicht mehr Kaiserreich.
-              en: Austria is no longer an empire.
+              de: "Alle deutschen Gebiete gehörten nun zu einem einzigen Staat."
+              en: "All German areas now belonged to one single state."
             correct: false
             info:
-              de: Franz II. blieb Kaiser von Österreich.
-              en: Francis II stayed Emperor of Austria.
+              de: "Rheinbund, Österreich und Preußen standen nebeneinander."
+              en: "The Confederation of the Rhine, Austria and Prussia stood side by side."
+          - text:
+              de: "Es gab keinen Kaiser mehr, der über allen deutschen Fürsten stand."
+              en: "There was no longer an emperor above all German princes."
+            correct: true
+            info:
+              de: "Franz II. hatte sein Amt niedergelegt."
+              en: "Francis II had resigned his office."
+          - text:
+              de: "Österreich hatte seinen Kaiser verloren und war eine Republik."
+              en: "Austria had lost its emperor and was now a republic."
+            correct: false
+            info:
+              de: "Franz blieb Kaiser von Österreich."
+              en: "Francis remained Emperor of Austria."
+          - text:
+              de: "Viele Fürsten standen im Rheinbund unter Napoleons Schutz."
+              en: "Many princes were in the Confederation of the Rhine under Napoleon's protection."
+            correct: true
+            info:
+              de: "16 Fürsten hatten ihn im Juli 1806 gegründet."
+              en: "16 princes had founded it in July 1806."
         explanation:
-          de: 1806 wurde Deutschland nicht eins, sondern es zerfiel in neue Teile.
-          en: In 1806 Germany did not become one; it fell into new parts.
+          de: "1806 wurde Deutschland nicht eins, sondern es zerfiel in neue Teile."
+          en: "In 1806 Germany did not become one; it fell into new parts."
       - id: reich-1806-tf
         type: single-choice
         text:
@@ -235,19 +251,19 @@ blocks:
           en: 'A classmate says: "In 1806 Germany became a single state." Which answer with evidence is right?'
         options:
           - text:
-              de: Nein, Rheinbund, Österreich und Preußen standen nebeneinander. Ein deutscher Staat kam 1871.
-              en: No, the Confederation of the Rhine, Austria and Prussia stood side by side. A German state came in 1871.
-            correct: true
-            info:
-              de: Die Karte zeigt mehrere Staaten statt eines Reiches.
-              en: The map shows several states instead of one empire.
-          - text:
               de: Ja, denn der Rheinbund umfasste damals alle deutschen Länder zusammen.
               en: Yes, because the Confederation of the Rhine then included all German lands together.
             correct: false
             info:
               de: Österreich und Preußen waren nicht dabei.
               en: Austria and Prussia were not part of it.
+          - text:
+              de: "Nein, Rheinbund, Österreich und Preußen standen nebeneinander."
+              en: "No, the Confederation of the Rhine, Austria and Prussia stood side by side."
+            correct: true
+            info:
+              de: "Die Karte zeigt mehrere Staaten statt eines Reiches. Ein deutscher Staat entstand erst 1871."
+              en: "The map shows several states instead of one empire. A German state came only in 1871."
           - text:
               de: Ja, denn Napoleon wurde 1806 auch zum Kaiser von Deutschland gekrönt.
               en: Yes, because Napoleon was also crowned emperor of Germany in 1806.
@@ -263,5 +279,5 @@ blocks:
               de: Es endete am 6. August 1806.
               en: It ended on 6 August 1806.
         explanation:
-          de: 1806 zerfiel das Reich in neue Teile. Ein deutscher Staat folgte erst später.
-          en: In 1806 the Empire fell into new parts. A German state followed only later.
+          de: "1806 zerfiel das Reich in neue Teile. Ein deutscher Staat entstand erst 1871."
+          en: "In 1806 the Empire fell into new parts. A German state came only in 1871."

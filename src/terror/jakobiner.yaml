@@ -1,23 +1,30 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: Jakobinerherrschaft
-  en: The Reign of Terror
+  en: Rule of the Jacobins
 description:
   de: Warum die Revolution radikaler wurde und die Jakobiner in eine Schreckensherrschaft führten.
   en: Why the revolution became more radical and the Jacobins led it into a Reign of Terror.
 competencies:
   - jakobinerherrschaft
+scope:
+  de: "Diese Seite erklärt die Schreckensherrschaft von September 1793 bis Juli 1794. Offiziell wurden rund 16 600 Menschen zum Tode verurteilt, dazu kamen Tote ohne Urteil und im Bürgerkrieg im Westen; oft genügte ein Verdacht. Ursachen: Krieg ab 1792 (erst gegen Österreich, auch um die Ideen der Revolution zu verbreiten, dann viele Staaten), Misstrauen gegen den König, Sturm auf die Tuilerien im August 1792, Republik im September 1792, Hinrichtung Ludwigs XVI. im Januar 1793, teures Brot, Forderungen der Sansculotten nach Höchstpreisen, Bauernaufstand im Westen (gegen Kriegsdienst und für ihre Priester, die den Eid auf die neue Ordnung verweigerten). Die Jakobiner um Robespierre wollten die Republik retten und hielten Härte für nötig. Der Nationalkonvent schuf im März 1793 das Revolutionstribunal und danach den Wohlfahrtsausschuss, der den Konvent lenkte; das Gericht urteilte in seinem Sinn; Hinrichtungen mit der Guillotine. Im Juli 1794 stürzten Abgeordnete aus Angst Robespierre und ließen ihn hinrichten. 1793 führte der Konvent Höchstpreise ein. Mit „Terror“ ist die Schreckensherrschaft gemeint. Kurvenstufen: 1792 Stufe 4: hart, 1793 Stufe 5: radikal, 1794 Stufe 3: entschlossen. Erklären ist nicht entschuldigen."
+  en: "This page explains the Reign of Terror from September 1793 to July 1794. Officially about 16,600 people were sentenced to death, and others died without a sentence or in the civil war in the west; suspicion was often enough. Causes: war from 1792 (first against Austria, partly to spread the ideas of the revolution, then many states), distrust of the king, the storming of the Tuileries in August 1792, the republic in September 1792, the execution of Louis XVI in January 1793, expensive bread, the sans-culottes' demand for maximum prices, the farmers' rising in the west (against military service and for their priests, who refused the oath to the new order). The Jacobins around Robespierre wanted to save the republic and thought harshness necessary. In March 1793 the National Convention set up the Revolutionary Tribunal and then the Committee of Public Safety, which steered the Convention; the court judged as it wanted; executions by guillotine. In July 1794 deputies, out of fear, overthrew Robespierre and had him executed. In 1793 the Convention introduced maximum prices. 'The Terror' means the Reign of Terror. Curve levels: 1792 Level 4: harsh, 1793 Level 5: radical, 1794 Level 3: determined. Explaining is not excusing."
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Der Umschlag
-      en: The turn
+      de: Die Wende zur Gewalt
+      en: The turn to violence
     blocks:
       - type: text
         text:
-          de: Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Zwei Jahre später lag sie auf der Kurve ganz oben. Was war geschehen? Schau zuerst, wie weit du die Kurve schon kennst.
-          en: After the constitution of 1791 the revolution seemed to be coming to rest. Two years later it stood at the very top of the curve. What had happened? First look how far you already know the curve.
+          de: "Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Trotzdem schickte zwei Jahre später ein Gericht Tausende Menschen in den Tod. Wie konnte das geschehen? Die Kurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird. Sie zeigt, wie weit du die Revolution schon kennst."
+          en: "After the constitution of 1791 the revolution seemed to be calming down. Yet two years later a court was sending thousands of people to their deaths. How could this happen? The curve measures how strongly and how violently the old order is overthrown. It shows how far you already know the revolution."
+      - type: text
+        text:
+          de: "Auf der Kurve siehst du auch vier erfundene Menschen mit ihren Zeichen: Armand de Valcourt, ein Adliger (A), Étienne Lenoir, ein Bürger aus Paris (P), Marie Thibault, eine Marktfrau (M), und Jacques Moreau, ein Bauer (B). Die Zeichen zeigen, welche Stufe sich jede Figur wünscht."
+          en: "On the curve you also see four invented people with their marks: Armand de Valcourt, a nobleman (A), Étienne Lenoir, a townsman from Paris (P), Marie Thibault, a market woman (M), and Jacques Moreau, a farmer (F). The marks show which level each of them wishes for."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -127,22 +134,24 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Mehrere Dinge verschärften die Lage:
-
-            - **Krieg:** 1792 erklärte Frankreich Österreich den Krieg. Bald kämpften viele Staaten gegen die Revolution. Frankreich fühlte sich bedroht.
-            - **Der Sturz des Königs:** Im August 1792 stürmten Pariser die Tuilerien, den Palast des Königs. Er wurde abgesetzt. Im September wurde Frankreich eine **Republik**, ein Staat ohne König. Im Januar 1793 wurde Ludwig XVI. hingerichtet.
-            - **Not und Angst:** Das Brot blieb teuer. Im Westen erhoben sich Bauern gegen Paris. Man fürchtete Verräter überall.
-
-            Die **Jakobiner** waren ein politischer Club. Ihr Führer war Maximilien Robespierre. Der Wohlfahrtsausschuss war eine kleine Gruppe, die in der Not die Regierung führte. Sie wollten die Republik retten und regierten mit Härte. Ein kleiner Ausschuss, der **Wohlfahrtsausschuss**, hatte fast alle Macht. Das **Revolutionstribunal** verurteilte Menschen, die als Feinde galten. Die Hinrichtung geschah mit der **Guillotine**. Robespierre sagte:
-          en: |
-            Several things made the situation worse:
-
-            - **War:** In 1792 France declared war on Austria. Soon many states were fighting against the revolution. France felt threatened.
-            - **The fall of the king:** In August 1792 Parisians stormed the Tuileries, the king's palace. He was deposed. In September France became a **republic**, a state without a king. In January 1793 Louis XVI was executed.
-            - **Need and fear:** Bread stayed dear. In the west farmers rose against Paris. People feared traitors everywhere.
-
-            The **Jacobins** were a political club. Their leader was Maximilien Robespierre. The Committee of Public Safety was a small group that led the government in the emergency. They wanted to save the republic and ruled with harshness. A small committee, the **Committee of Public Safety**, held almost all power. The **Revolutionary Tribunal** condemned people who counted as enemies. Executions were done with the **guillotine**. Robespierre said:
+          de: "**Die Opfer.** Von September 1793 bis Juli 1794 herrschte die **Schreckensherrschaft**. Wenn man damals vom „Terror“ sprach, meinte man diese Herrschaft durch Schrecken. Oft genügte ein Verdacht, um vor Gericht zu kommen. Offiziell wurden rund 16 600 Menschen zum Tode verurteilt. Andere wurden ohne Urteil getötet oder starben im Bürgerkrieg im Westen. Wie kam es dazu? Die Gründe erklären den Terror, aber sie entschuldigen ihn nicht."
+          en: '**The victims.** From September 1793 to July 1794 there was the **Reign of Terror**. When people then spoke of "the Terror", they meant this rule by fear. Suspicion was often enough to be put on trial. Officially about 16,600 people were sentenced to death. Others were killed without a sentence or died in the civil war in the west. How did this happen? The reasons explain the terror, but they do not excuse it.'
+      - type: text
+        text:
+          de: "**Krieg.** Die Abgeordneten fürchteten, dass fremde Herrscher dem König seine alte Macht zurückgeben wollten. Auch deshalb erklärte Frankreich 1792 Österreich den Krieg. Manche Abgeordnete wollten außerdem die Ideen der Revolution in andere Länder tragen. Bald kämpften viele Staaten gegen die Revolution, denn ihre Herrscher fürchteten, sie könnte auf ihre Länder übergreifen. Frankreich fühlte sich bedroht."
+          en: "**War.** The deputies feared that foreign rulers wanted to give the king his old power back. This was one reason why France declared war on Austria in 1792. Some deputies also wanted to carry the ideas of the revolution to other countries. Soon many states were fighting against the revolution, because their rulers feared it might spread to their countries. France felt threatened."
+      - type: text
+        text:
+          de: "**Der Sturz des Königs.** Viele Pariser glaubten, dass der König heimlich zu den Feinden hielt. Deshalb stürmten sie im August 1792 die Tuilerien, seinen Palast. Der König wurde abgesetzt. Im September wurde Frankreich eine **Republik**, ein Staat ohne König. Im Januar 1793 wurde Ludwig XVI. als Verräter hingerichtet."
+          en: "**The fall of the king.** Many Parisians believed that the king was secretly siding with the enemy. That is why they stormed the Tuileries, his palace, in August 1792. The king was removed. In September France became a **republic**, a state without a king. In January 1793 Louis XVI was executed as a traitor."
+      - type: text
+        text:
+          de: "**Not und Aufstand.** Das Brot blieb teuer. Die Sansculotten, Handwerker und kleine Leute aus Paris, hungerten. Deshalb verlangten sie feste Höchstpreise und harte Strafen für Verräter. 1793 führte der Konvent Höchstpreise ein, auch für Brot. Die Revolution hatte auch die Kirche dem Staat unterstellt, und Priester sollten einen Eid auf die neue Ordnung schwören. So wollte man verhindern, dass die Kirche gegen die Revolution arbeitet. Viele Priester weigerten sich, und viele Bauern hielten zu ihnen. Im Westen erhoben sich Bauern gegen Paris, weil sie ihre Priester behalten und ihre Söhne nicht in den Krieg schicken wollten. Nun fürchtete man überall Verrat."
+          en: "**Hardship and rising.** Bread stayed expensive. The sans-culottes, craftsmen and ordinary people from Paris, were hungry. That is why they demanded fixed maximum prices and harsh punishment for traitors. In 1793 the Convention introduced maximum prices, also for bread. The revolution had also put the church under the state, and priests were to swear an oath to the new order. This was meant to stop the church from working against the revolution. Many priests refused, and many farmers stood by them. In the west farmers rose against Paris, because they wanted to keep their priests and did not want to send their sons to war. Now people feared treason everywhere."
+      - type: text
+        text:
+          de: "**Wer regierte?** Die neu gewählte Versammlung der Republik hieß **Nationalkonvent**. Dort setzten sich die **Jakobiner** durch, ein politischer Club um Maximilien Robespierre. Sie wollten die Republik retten und hielten Härte dafür für nötig. Im März 1793 schuf der Konvent das **Revolutionstribunal**, ein Gericht für Menschen, die als Feinde galten. Kurz danach setzte er eine kleine Gruppe ein, den **Wohlfahrtsausschuss**. Er bekam mit der Zeit fast alle Macht. Hingerichtet wurde mit der **Guillotine**, einem Fallbeil. Wie begründete Robespierre das? Er sagte:"
+          en: "**Who ruled?** The newly elected assembly of the republic was called the **National Convention**. There the **Jacobins**, a political club around Maximilien Robespierre, gained the upper hand. They wanted to save the republic and thought harshness was needed for this. In March 1793 the Convention set up the **Revolutionary Tribunal**, a court for people who were seen as enemies. Soon afterwards it appointed a small group, the **Committee of Public Safety**. In time this group gained almost all power. Executions were carried out with the **guillotine**, a falling blade. How did Robespierre justify this? He said:"
       - type: quote
         text:
           de: Der Terror ist nichts anderes als schnelle, strenge, unbeugsame Gerechtigkeit.
@@ -159,6 +168,10 @@ blocks:
           de: Gekürzt, eigene Übersetzung aus dem Französischen
           en: Shortened, own translation from the French
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Robespierre nannte den Terror also gerecht. Doch die Angeklagten wurden ohne lange Prüfung verurteilt. Wer sprach hier zu wem, und wozu? Das zeigt das Quellenkärtchen."
+          en: "So Robespierre called the terror just. But the accused were condemned without a long examination. Who was speaking to whom here, and why? The source card shows it."
       - type: table
         caption:
           de: Quellenkärtchen zu Robespierres Rede
@@ -194,6 +207,10 @@ blocks:
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich gesprochen, um zu überzeugen"
               en: "Intentional: spoken on purpose to convince"
+      - type: text
+        text:
+          de: "Wer hatte 1793 und 1794 die Macht? Das zeigt das Schaubild."
+          en: "Who held power in 1793 and 1794? The diagram shows it."
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -266,7 +283,7 @@ blocks:
             - von: ausschuss
               nach: konvent
               verb: kontrolliert
-            - von: ausschuss
+            - von: konvent
               nach: tribunal
               verb: setzt-ein
             - von: tribunal
@@ -323,40 +340,30 @@ blocks:
               de: "Schaubild: Herrschaft der Jakobiner 1793/94"
               en: "Diagram: Jacobin rule 1793/94"
         nojs:
-          de: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss ein. Der Ausschuss kontrolliert den Konvent und setzt das Revolutionstribunal ein. Das Tribunal verurteilt die Verdächtigen.
-          en: Diagram of Jacobin rule. The Convention appoints the Committee of Public Safety. The Committee controls the Convention and appoints the Revolutionary Tribunal. The Tribunal condemns the suspects.
+          de: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss und das Revolutionstribunal ein. Der Ausschuss kontrolliert den Konvent. Das Tribunal verurteilt die Verdächtigen.
+          en: Diagram of Jacobin rule. The Convention appoints the Committee of Public Safety and the Revolutionary Tribunal. The Committee controls the Convention. The Tribunal condemns the suspects.
       - type: text
         text:
-          de: "Vergleiche mit dem Schaubild von 1791: Die Macht ist nicht mehr geteilt. Ein kleiner Ausschuss kontrolliert den Konvent und das Gericht. Von September 1793 bis Juli 1794 sprach man von der **Schreckensherrschaft**. Offiziell wurden rund 16 600 Menschen zum Tode verurteilt. Dazu kamen Tote im Bürgerkrieg im Westen und Menschen, die ohne Urteil getötet wurden. Im Juli 1794 stürzten Abgeordnete Robespierre und ließen ihn hinrichten."
-          en: "Compare with the diagram of 1791: power is no longer divided. A small committee controls the Convention and the court. From September 1793 to July 1794 people spoke of the **Reign of Terror**. Officially about 16,600 people were sentenced to death. In addition there were deaths in the civil war in the west and people killed without a sentence. In July 1794 deputies overthrew Robespierre and had him executed."
+          de: "**Keine geteilte Macht mehr.** Vergleiche mit 1791: Jetzt lenkt ein kleiner Ausschuss den Konvent, und das Gericht urteilt in seinem Sinn. Deshalb konnte kaum jemand die Verfolgten schützen."
+          en: "**Power no longer divided.** Compare with 1791: now a small committee steers the Convention, and the court judges as the committee wants. That is why hardly anyone could protect the persecuted."
       - type: text
         text:
-          de: "Was sagen vier erfundene Menschen dazu? Sie stützen sich auf Quellen der Zeit:"
-          en: "What do four invented people say? They are based on sources of the time:"
+          de: "**Das Ende.** Schließlich fürchteten Abgeordnete, selbst als Nächste verurteilt zu werden. Deshalb stürzten sie im Juli 1794 Robespierre und ließen ihn hinrichten."
+          en: "**The end.** In the end deputies feared that they would be condemned next. That is why they overthrew Robespierre in July 1794 and had him executed."
       - type: text
         text:
-          de: |
-            **Armand de Valcourt** (Adliger, erfunden): „Ich bin ins Ausland geflohen. Der König ist tot, und mein Besitz wurde eingezogen.“
-
-            **Étienne Lenoir** (Bürger aus Paris, erfunden): „Ich war für die Rechte. Jetzt reicht ein Verdacht, und man steht vor Gericht. Ich schweige lieber.“
-
-            **Marie Thibault** (Marktfrau in Paris, erfunden): „Der Höchstpreis für Brot hilft uns. Wenn der Terror die Spekulanten trifft, soll er mir recht sein.“
-
-            **Jacques Moreau** (Bauer, erfunden): „Mein Sohn muss zur Armee. Im Westen kämpfen Bauern gegen Paris. Ich weiß nicht mehr, wofür das alles ist.“
-          en: |
-            **Armand de Valcourt** (nobleman, invented): "I fled abroad. The king is dead and my property has been seized."
-
-            **Étienne Lenoir** (townsman from Paris, invented): "I was for the rights. Now suspicion is enough and one stands before a court. I prefer to keep quiet."
-
-            **Marie Thibault** (market woman in Paris, invented): "The maximum price for bread helps us. If the terror hits the speculators, it is fine with me."
-
-            **Jacques Moreau** (farmer, invented): "My son has to join the army. In the west farmers are fighting against Paris. I no longer know what all this is for."
+          de: "Wie erlebten die Menschen diese Zeit? Vier erfundene Menschen erzählen. Ihre Sätze stützen sich auf Quellen der Zeit."
+          en: "How did people experience this time? Four invented people tell us. Their words are based on sources of the time."
+      - type: text
+        text:
+          de: "**Armand de Valcourt** (Adliger, erfunden): „Ich bin ins Ausland geflohen, weil Adlige in Gefahr sind. Der König ist tot, und mein Besitz wurde eingezogen.“\n\n**Étienne Lenoir** (Bürger aus Paris, erfunden): „Ich war für die neuen Rechte. Jetzt reicht ein Verdacht, und man steht vor Gericht. Deshalb schweige ich lieber.“\n\n**Marie Thibault** (Marktfrau in Paris, erfunden): „Meine Kinder brauchen Brot. Der Höchstpreis hilft uns. Wenn der Terror die Händler trifft, die am Hunger verdienen, soll er mir recht sein.“\n\n**Jacques Moreau** (Bauer, erfunden): „Mein Sohn muss zur Armee. Im Westen kämpfen Bauern gegen Paris. Ich weiß nicht mehr, wofür das alles gut ist.“"
+          en: "**Armand de Valcourt** (nobleman, invented): \"I fled abroad because nobles are in danger. The king is dead and my property has been seized.\"\n\n**Étienne Lenoir** (townsman from Paris, invented): \"I was for the new rights. Now suspicion is enough to put you on trial. So I prefer to keep quiet.\"\n\n**Marie Thibault** (market woman in Paris, invented): \"My children need bread. The maximum price helps us. If the terror hits the traders who make money from hunger, that is fine with me.\"\n\n**Jacques Moreau** (farmer, invented): \"My son has to join the army. In the west farmers are fighting against Paris. I no longer know what all this is for.\""
       - type: definition
         term:
           de: Republik
           en: Republic
         explanation:
-          de: Ein Staat ohne König, in dem die Macht von Gewählten ausgeübt wird.
+          de: Ein Staat ohne König, in dem gewählte Menschen die Macht ausüben.
           en: A state without a king in which power is exercised by elected people.
       - type: definition
         term:
@@ -421,103 +428,118 @@ blocks:
       - id: grund-radikaler
         type: single-choice
         text:
-          de: Warum wurde die Revolution 1792/93 radikaler als 1791?
-          en: Why did the revolution become more radical in 1792/93 than in 1791?
+          de: "Warum wurde die Revolution 1792 und 1793 radikaler als 1791?"
+          en: "Why did the revolution become more radical in 1792 and 1793 than in 1791?"
         options:
           - text:
-              de: Krieg, Not und die Angst vor Verrat ließen eine kleine Gruppe hart durchgreifen.
-              en: War, need and the fear of treason led a small group to take a hard line.
+              de: "Der König nutzte sein Veto, um tausende Gegner vor Gericht zu bringen."
+              en: "The king used his veto to put thousands of opponents on trial."
+            correct: false
+            info:
+              de: "Mit dem Veto konnte er nur Gesetze aufhalten. 1793 lebte er schon bald nicht mehr."
+              en: "With the veto he could only hold up laws. Early in 1793 he was executed."
+          - text:
+              de: "Die Aktivbürger wollten mehr Vorrechte und ließen die Armen verfolgen."
+              en: "The active citizens wanted more privileges and had the poor persecuted."
+            correct: false
+            info:
+              de: "Die Sansculotten drängten sogar selbst auf harte Strafen."
+              en: "The sans-culottes themselves pushed for harsh punishment."
+          - text:
+              de: "Krieg, Hunger und Angst vor Verrat ließen viele nach Härte rufen."
+              en: "War, hunger and fear of treason made many call for harshness."
             correct: true
             info:
-              de: Bedrohung von innen und außen machte Härte für viele rechtfertigbar.
-              en: Threats from inside and outside made harshness justifiable to many.
+              de: "Viele hielten Härte für nötig, weil sie sich von innen und außen bedroht fühlten."
+              en: "Many thought harshness was needed because they felt threatened from inside and outside."
           - text:
-              de: Der König hatte seine volle Macht zurückbekommen und ließ Gegner verfolgen.
-              en: The king had regained full power and had opponents persecuted.
+              de: "Nach dem Sieg im Krieg wollten die Jakobiner alte Gegner bestrafen."
+              en: "After winning the war the Jacobins wanted to punish old opponents."
             correct: false
             info:
-              de: Er wurde 1792 gestürzt und 1793 hingerichtet.
-              en: He was overthrown in 1792 and executed in 1793.
-          - text:
-              de: Die Aufklärer hatten die Ideen von Freiheit und Gleichheit verworfen.
-              en: The Enlightenment thinkers had dropped the ideas of freedom and equality.
-            correct: false
-            info:
-              de: Die Jakobiner beriefen sich gerade auf sie.
-              en: The Jacobins appealed precisely to them.
-          - text:
-              de: Die Kirche hatte die Regierung übernommen und ging gegen Gegner vor.
-              en: The church had taken over the government and moved against opponents.
-            correct: false
-            info:
-              de: Die Kirche wurde damals eher zurückgedrängt.
-              en: The church was rather pushed back at that time.
+              de: "Der Krieg war noch nicht gewonnen, er machte vielen Angst."
+              en: "The war had not been won; it frightened many people."
         explanation:
-          de: "Radikalisierung hat Gründe: Krieg, Not, Angst und eine Gruppe, die alle Macht an sich zog."
-          en: "Radicalisation has reasons: war, need, fear and a group that drew all power to itself."
+          de: "Krieg, Not und Angst verschärften die Lage. Eine kleine Gruppe zog deshalb fast alle Macht an sich."
+          en: "War, hardship and fear made things worse. So a small group took almost all power."
       - id: hoehe-terror
         type: multiple-choice
         text:
-          de: Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Wie hoch steht die Schreckensherrschaft 1793 auf der Kurve? Wähle alle Stufen, die du begründen kannst.
-          en: The scale goes from 1 (very calm) to 5 (very radical). How high does the Reign of Terror of 1793 stand on the curve? Choose all levels you can justify.
+          de: "Die Revolutionskurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird, von Stufe 1: gemäßigt bis Stufe 5: radikal. Wie hoch steht die Schreckensherrschaft, in der Menschen auf bloßen Verdacht hingerichtet wurden? Wähle alle Stufen, die du begründen kannst."
+          en: "The revolution curve measures how strongly and how violently the old order is overthrown, from Level 1: moderate to Level 5: radical. Where does the Reign of Terror stand, when people were executed on mere suspicion? Choose all levels you can justify."
         options:
           - text:
               de: "Stufe 3: entschlossen"
               en: "Level 3: determined"
             correct: false
             info:
-              de: "Zu niedrig: Es wurde nicht nur entschlossen gehandelt, sondern mit Terror."
-              en: "Too low: it was not only determined action, but terror."
+              de: "Zu niedrig: Die Regierung handelte nicht nur entschlossen, sie verbreitete Schrecken."
+              en: "Too low: the government was not only determined, it spread terror."
           - text:
               de: "Stufe 4: hart"
               en: "Level 4: harsh"
             correct: true
             info:
-              de: "Hart passt: Hinrichtungen auf Verdacht."
-              en: "Harsh fits: executions on suspicion."
+              de: "Passt: Menschen wurden schon auf Verdacht hingerichtet."
+              en: "This fits: people were executed on suspicion alone."
           - text:
               de: "Stufe 5: radikal"
               en: "Level 5: radical"
             correct: true
             info:
-              de: "Der höchste Punkt: Alles wird dem Ziel untergeordnet, die Revolution zu retten."
-              en: "The highest point: everything is subordinated to the aim of saving the revolution."
+              de: "Passt: Die Regierung ordnete alles dem Ziel unter, die Republik zu retten."
+              en: "This fits: the government put everything below the aim of saving the republic."
         explanation:
           de: Hier erreicht die Kurve ihren höchsten Punkt.
           en: Here the curve reaches its highest point.
       - id: terror-stimmen
         type: matching
         text:
-          de: Wer sieht den Terror so? Ordne zu.
-          en: Who sees the terror like this? Match.
+          de: "Während der Schreckensherrschaft: Wessen Lage ist hier beschrieben? Ordne zu."
+          en: "During the Reign of Terror: whose situation is described here? Match."
         pairs:
           - left:
-              de: Armand de Valcourt, Adliger
-              en: Armand de Valcourt, nobleman
+              de: "Armand de Valcourt, Adliger"
+              en: "Armand de Valcourt, nobleman"
             right:
-              de: Er ist geflohen und trauert um den König.
-              en: He has fled and mourns the king.
+              de: "Die neue Ordnung hat ihm Besitz und Heimat genommen."
+              en: "The new order has taken his property and his home."
           - left:
-              de: Étienne Lenoir, Bürger aus Paris
-              en: Étienne Lenoir, townsman from Paris
+              de: "Étienne Lenoir, Bürger aus Paris"
+              en: "Étienne Lenoir, townsman from Paris"
             right:
-              de: Er hat Angst, verdächtigt zu werden.
-              en: He is afraid of being suspected.
+              de: "Er wollte Rechte für alle und wagt nun kein offenes Wort."
+              en: "He wanted rights for all and now dares not speak openly."
           - left:
-              de: Marie Thibault, Marktfrau
-              en: Marie Thibault, market woman
+              de: "Marie Thibault, Marktfrau"
+              en: "Marie Thibault, market woman"
             right:
-              de: Sie begrüßt den Höchstpreis für Brot.
-              en: She welcomes the maximum price for bread.
+              de: "Härte ist ihr recht, wenn sie gegen den Hunger hilft."
+              en: "Harshness is fine with her if it helps against hunger."
           - left:
-              de: Jacques Moreau, Bauer
-              en: Jacques Moreau, farmer
+              de: "Jacques Moreau, Bauer"
+              en: "Jacques Moreau, farmer"
             right:
-              de: Er verliert seinen Sohn an die Armee und versteht den Sinn nicht mehr.
-              en: He loses his son to the army and no longer understands the point.
+              de: "Der Krieg trifft seine Familie, und er zweifelt am Sinn."
+              en: "The war hits his family, and he doubts what it is for."
         explanation:
-          de: Der Terror nützte wenigen und schadete vielen, aber nicht alle sahen es gleich.
-          en: The terror helped few and harmed many, but not all saw it the same way.
+          de: "Der Terror brachte vielen Angst und Tod. Trotzdem sahen ihn nicht alle gleich: Wer hungerte, hoffte auf Hilfe."
+          en: "The terror brought fear and death to many. Still, not everyone saw it the same way: hungry people hoped for help."
+        distractors:
+          - de: Die Verhaftungen stören nicht, denn verurteilt werden nur Könige.
+            en: The arrests are no worry, because only kings are condemned.
+          - de: Der Höchstpreis schadet, weil jetzt jeder mehr für Brot verlangen darf.
+            en: The maximum price does harm, as anyone may now ask more for bread.
+  - type: section
+    id: ausblick
+    title:
+      de: "Die Kurve wächst"
+      en: "The curve grows"
+    blocks:
+      - type: text
+        text:
+          de: "So geht die Kurve weiter:\n\n**1792, Sturz des Königs: Stufe 4: hart**, weil die Pariser den Palast mit Gewalt stürmten und der König abgesetzt wurde.\n\n**1793, Schreckensherrschaft: Stufe 5: radikal**, weil Menschen schon auf Verdacht hingerichtet wurden.\n\n**1794, Sturz Robespierres: Stufe 3: entschlossen**, weil die Abgeordneten den Schrecken beendeten, dafür aber selbst Hinrichtungen nutzten."
+          en: "This is how the curve continues:\n\n**1792, fall of the king: Level 4: harsh**, because Parisians stormed the palace by force and the king was removed.\n\n**1793, Reign of Terror: Level 5: radical**, because people were executed on mere suspicion.\n\n**1794, fall of Robespierre: Level 3: determined**, because the deputies ended the terror but still used executions to do so."
   - type: section
     id: urteil
     title:
@@ -535,33 +557,62 @@ blocks:
           en: Which statements about the Reign of Terror are well justified? Choose all.
         options:
           - text:
-              de: Krieg und Not machten harte Maßnahmen für viele verständlich, rechtfertigen aber nicht jede Hinrichtung.
-              en: War and need made harsh measures understandable to many, but do not justify every execution.
+              de: "Krieg und Not machten harte Maßnahmen für viele verständlich, rechtfertigen aber nicht jede Hinrichtung."
+              en: "War and hardship made harsh measures understandable to many, but do not justify every execution."
             correct: true
             info:
-              de: Erklären ist nicht entschuldigen.
-              en: Explaining is not excusing.
+              de: "Erklären ist nicht entschuldigen."
+              en: "Explaining is not excusing."
           - text:
-              de: Die Marktfrau konnte vom Höchstpreis für Brot profitieren.
-              en: The market woman could benefit from the maximum price for bread.
-            correct: true
-            info:
-              de: Für sie war die Not am größten.
-              en: For her the need was greatest.
-          - text:
-              de: Für Bürger wie Étienne wurde es gefährlicher, seine Meinung zu sagen.
-              en: For townspeople like Étienne it became more dangerous to speak his mind.
-            correct: true
-            info:
-              de: Verdacht genügte für eine Anklage.
-              en: Suspicion was enough for a charge.
-          - text:
-              de: Der Adlige Armand profitierte, weil er im Ausland in Sicherheit war.
-              en: The nobleman Armand profited because he was safe abroad.
+              de: "Der Adlige Armand profitierte vom Terror, weil er im Ausland sicher war."
+              en: "The nobleman Armand profited from the terror because he was safe abroad."
             correct: false
             info:
-              de: Er verlor Besitz und Heimat. Sicherheit allein ist kein Nutzen.
-              en: He lost property and home. Safety alone is no gain.
+              de: "Er verlor Besitz und Heimat. Sicherheit allein ist kein Nutzen."
+              en: "He lost property and home. Safety alone is no gain."
+          - text:
+              de: "Die Marktfrau konnte vom Höchstpreis für Brot profitieren."
+              en: "The market woman could benefit from the maximum price for bread."
+            correct: true
+            info:
+              de: "Sie sagt selbst: Der Höchstpreis hilft uns."
+              en: "She says herself: the maximum price helps us."
+          - text:
+              de: "Für Bürger wie Étienne wurde es gefährlicher, seine Meinung zu sagen."
+              en: "For townspeople like Étienne it became more dangerous to speak his mind."
+            correct: true
+            info:
+              de: "Verdacht genügte für eine Anklage."
+              en: "Suspicion was enough for a charge."
         explanation:
-          de: Die Revolution nützte nie allen gleich. Beim Terror zeigt sich das besonders.
-          en: The revolution never helped everyone equally. This is especially clear in the terror.
+          de: "Die Revolution nützte nicht allen gleich. Beim Terror sieht man das besonders deutlich."
+          en: "The revolution did not help everyone equally. The terror shows this especially clearly."
+      - id: offen-terror
+        type: open-task
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in Frankreich von 1792 bis 1794 war und was die Menschen dazu brachte, Gewalt gegen angebliche Feinde zu unterstützen."
+          en: "Describe in your own words what the situation in France was like from 1792 to 1794 and what led people to support violence against supposed enemies."
+        points:
+          - text:
+              de: "Opfer: Tausende wurden zum Tode verurteilt, oft schon auf einen Verdacht hin."
+              en: "Victims: thousands were sentenced to death, often on mere suspicion."
+            source: /terror/jakobiner/#erklaerung
+          - text:
+              de: "Lage: Krieg gegen viele Staaten, teures Brot, ein Aufstand im Westen und Angst vor Verrat."
+              en: "Situation: war against many states, expensive bread, a rising in the west and fear of treason."
+            source: /terror/jakobiner/#erklaerung
+          - text:
+              de: "Sansculotten: Sie hungerten und verlangten Höchstpreise und Strafen für Verräter."
+              en: "Sans-culottes: they were hungry and demanded maximum prices and punishment for traitors."
+            source: /terror/jakobiner/#erklaerung
+          - text:
+              de: "Jakobiner: Sie wollten die Republik retten und hielten Härte dafür für nötig."
+              en: "Jacobins: they wanted to save the republic and thought harshness was needed for this."
+            source: /terror/jakobiner/#erklaerung
+          - text:
+              de: "Ganze Sätze, die mit weil oder deshalb Gründe nennen."
+              en: "Full sentences that give reasons with because or so."
+            kind: form
+        solution:
+          de: "Von 1792 an führte Frankreich Krieg, und bald kämpften viele Staaten gegen die Revolution. Das Brot war teuer, und im Westen gab es einen Aufstand. Deshalb hatten viele Angst vor Verrat. Die Sansculotten hungerten und verlangten Höchstpreise und harte Strafen. Die Jakobiner um Robespierre wollten die Republik retten und hielten Gewalt dafür für nötig. So wurden Tausende zum Tode verurteilt, oft nur wegen eines Verdachts. Die Gründe erklären das, entschuldigen es aber nicht."
+          en: "From 1792 France was at war, and soon many states were fighting against the revolution. Bread was expensive, and there was a rising in the west. That is why many people were afraid of treason. The sans-culottes were hungry and demanded maximum prices and harsh punishment. The Jacobins around Robespierre wanted to save the republic and thought violence was needed for this. So thousands were sentenced to death, often just because of a suspicion. The reasons explain this but do not excuse it."

@@ -7,6 +7,11 @@ description:
   en: How Napoleon came to power, crowned himself emperor and ruled large parts of Europe.
 competencies:
   - napoleon
+scope:
+  de: |
+    Nach der Schreckensherrschaft regierte in Frankreich das schwache Direktorium (fünf Männer). General Napoleon Bonaparte, 1769 auf Korsika geboren, stürzte es am 9. November 1799 durch einen Staatsstreich; viele waren der Unruhe müde. Er wurde Erster Konsul, 1802 Konsul auf Lebenszeit und krönte sich im Dezember 1804 selbst zum Kaiser der Franzosen (der Papst salbte ihn, krönte ihn aber nicht; im Jahr 800 hatte der Papst Karl den Großen gekrönt). Der Code civil gab allen freien Männern in Frankreich gleiche Rechte vor dem Gesetz und schützte das Eigentum; Ehefrauen mussten ihrem Mann gehorchen und durften ohne seine Erlaubnis nichts verkaufen. 1802 führte er die Sklaverei in den Kolonien wieder ein, weil die Zuckerplantagen viel Geld brachten. Er ließ abstimmen, aber nicht geheim, und zensierte die Zeitungen. Durch Kriege, die er vor allem für mehr Macht führte (manchmal begannen die Gegner), beherrschte er bis 1810 große Teile Europas; in Spanien wurde sein Bruder Joseph König. Leitfrage: Er vollendete die Revolution teils und beendete sie teils.
+  en: |
+    After the Reign of Terror the weak Directory (five men) governed France. General Napoleon Bonaparte, born on Corsica in 1769, overthrew it on 9 November 1799 in a coup; many were tired of unrest. He became First Consul, consul for life in 1802 and crowned himself Emperor of the French in December 1804 (the pope anointed him but did not crown him; in 800 the pope had crowned Charlemagne). The Code civil gave all free men in France equal rights before the law and protected property; wives had to obey their husbands and could not sell anything without permission. In 1802 he reintroduced slavery in the colonies because the sugar plantations brought in much money. He held votes, but not secret ones, and censored the newspapers. Through wars, fought mainly for more power (sometimes his enemies started them), he ruled large parts of Europe by 1810; in Spain his brother Joseph became king. Key question: he partly completed and partly ended the revolution.
 blocks:
   - type: section
     id: einstieg
@@ -19,11 +24,15 @@ blocks:
           de: |
             **Leitfrage:** Hat Napoleon die Revolution vollendet oder beendet?
 
-            Nach dem Terror regierte in Frankreich ein schwaches **Direktorium**. Ein junger General nutzte das aus: Napoleon Bonaparte. Das **Direktorium** war eine Regierung aus fünf Männern.
+            Nach dem Ende der Schreckensherrschaft regierte in Frankreich das **Direktorium**. Das war eine Regierung aus fünf Männern. Sie war schwach und konnte die Unruhe im Land nicht beenden. Das nutzte ein junger General aus: Napoleon Bonaparte.
+
+            Wann regierte Napoleon? Das zeigt der Zeitstrahl.
           en: |
             **Key question:** Did Napoleon complete the revolution or end it?
 
-            After the terror a weak **Directory** governed France. A young general took advantage of this: Napoleon Bonaparte. The **Directory** was a government of five men.
+            After the end of the Reign of Terror the **Directory** governed France. This was a government of five men. It was weak and could not end the unrest in the country. A young general took advantage of this: Napoleon Bonaparte.
+
+            When did Napoleon rule? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -49,6 +58,9 @@ blocks:
                 en: Emperor Napoleon
               jahr: 1804
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
               de: "Maßstab: große Zeitleiste"
               en: "Scale: large timeline"
@@ -91,6 +103,12 @@ blocks:
         nojs:
           de: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1799 bis 1815 mit Napoleons Machtübernahme 1799 und seiner Kaiserkrönung 1804. Davor liegt der Beginn der Revolution 1789.
           en: Timeline of modern times. Marked are the years 1799 to 1815 with Napoleon taking power in 1799 and his coronation in 1804. Before it comes the start of the revolution in 1789.
+      - type: text
+        text:
+          de: |
+            Wie verlief die Revolution bisher? Die Kurve zeigt, wie gemäßigt oder radikal jedes Ereignis war. Als Nächstes folgt 1799: Napoleon übernimmt die Macht.
+          en: |
+            How has the revolution gone so far? The curve shows how moderate or radical each event was. Next comes 1799: Napoleon takes power.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -227,8 +245,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Napoleon wurde 1769 auf Korsika geboren. Er war Offizier und gewann als General viele Schlachten. Am 9. November 1799 stürzte er mit einem **Staatsstreich** das Direktorium und wurde **Erster Konsul**. Die Menschen waren der Unruhe müde. Bald hatte er alle Macht. 1802 ließ er sich zum Konsul auf Lebenszeit wählen. Das Schaubild zeigt seine Ordnung:"
-          en: "Napoleon was born on Corsica in 1769. He was an officer and as a general won many battles. On 9 November 1799 he overthrew the Directory in a **coup** and became **First Consul**. People were tired of unrest. Soon he had all power. In 1802 he had himself elected consul for life. The diagram shows his system of government:"
+          de: |
+            **Aufstieg eines Generals.** Napoleon wurde 1769 auf der Insel Korsika geboren. Er wurde Offizier und gewann als General viele Schlachten. Dadurch wurde er berühmt, und die Armee stand hinter ihm.
+
+            **Griff nach der Macht.** Am 9. November 1799 stürzte Napoleon das Direktorium durch einen **Staatsstreich**. Er setzte also die Regierung mit Gewalt ab. Viele Menschen waren der Unruhe müde und wünschten sich Ordnung. Auch deshalb konnte sich Napoleon durchsetzen.
+
+            **Herrscher auf Lebenszeit.** Napoleon wurde **Erster Konsul**, also Chef der Regierung. Bald lag fast alle Macht bei ihm. Er wollte sie nicht mehr abgeben. Deshalb ließ er sich 1802 zum Konsul auf Lebenszeit wählen.
+
+            Wer hatte unter Napoleon die Macht? Das Schaubild zeigt es für die Zeit, als er Kaiser war.
+          en: |
+            **Rise of a general.** Napoleon was born in 1769 on the island of Corsica. He became an officer and as a general won many battles. This made him famous, and the army stood behind him.
+
+            **Grab for power.** On 9 November 1799 Napoleon overthrew the Directory in a **coup**. That means he removed the government by force. Many people were tired of unrest and wished for order. This is one reason why Napoleon could win through.
+
+            **Ruler for life.** Napoleon became **First Consul**, that is, head of the government. Soon almost all power lay with him. He did not want to give it up. So in 1802 he had himself elected consul for life.
+
+            Who held power under Napoleon? The diagram shows it for the time when he was emperor.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -367,12 +399,30 @@ blocks:
           en: Diagram of Napoleon's Empire. Napoleon appoints the Senate and the prefects. The citizens confirm Napoleon in votes. The prefects obey Napoleon.
       - type: text
         text:
-          de: "Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember 1804 krönte sich Napoleon in Paris zum **Kaiser der Franzosen**. Er behielt Teile der Revolution: gleiche Rechte vor dem Gesetz und ein Gesetzbuch, den **Code civil**. Frauen stellte dieses Gesetzbuch aber schlechter. Außerdem führte Napoleon 1802 die Sklaverei in den französischen Kolonien wieder ein."
-          en: "Compare with 1791 and 1793: again power lies with one man. In December 1804 Napoleon crowned himself in Paris **Emperor of the French**. He kept parts of the revolution: equal rights before the law and a law book, the **Code civil**. But this law book put women at a disadvantage. In 1802 Napoleon also reintroduced slavery in the French colonies."
-      - type: text
-        text:
-          de: Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
-          en: You can compare the coronation of 1804 with that of Charlemagne in the year 800. You see the painting of 1804 in the original. Napoleon had it painted to show himself this way. So it is a picture with a purpose.
+          de: |
+            **Wieder ein Mann an der Spitze.** 1791 musste der König die Macht mit einer gewählten Versammlung teilen. 1793 herrschte ein kleiner Ausschuss mit Robespierre. Nun entschied fast allein Napoleon. Der Senat, eine Versammlung, und die Präfekten, seine Beamten in den Bezirken, hingen von ihm ab. Im Dezember 1804 krönte er sich in Paris zum **Kaiser der Franzosen**.
+
+            **Was von der Revolution blieb.** Viele Menschen wollten die Gleichheit von 1789 nicht wieder verlieren. Napoleon behielt sie zum Teil. Er ließ ein Gesetzbuch schreiben, den **Code civil**. Danach hatten alle freien Männer in Frankreich die gleichen Rechte vor dem Gesetz, und das Eigentum war geschützt. Das war besonders dem Bürgertum wichtig.
+
+            **Frauen.** Der Code civil stellte Frauen schlechter als Männer. Eine verheiratete Frau musste zum Beispiel ihrem Mann gehorchen. Ohne seine Erlaubnis durfte sie nichts verkaufen und keinen Vertrag schließen.
+
+            **Sklaverei.** In den Kolonien, also in Gebieten in Übersee, die Frankreich beherrschte, führte Napoleon 1802 die Sklaverei wieder ein. Dort arbeiteten versklavte Menschen auf Zuckerplantagen, also großen Feldern. Der Zucker brachte Frankreich viel Geld, und die Besitzer wollten Arbeiter, die sie nicht bezahlen mussten. Die betroffenen Menschen verloren ihre Freiheit.
+
+            **Abstimmen ohne freie Wahl.** Napoleon ließ die Männer abstimmen, zum Beispiel über sein Kaisertum. So konnte er sagen, seine Macht komme vom Volk. Frei war das aber nicht: Die Stimmen waren nicht geheim, jeder trug sich mit Namen ein. Außerdem ließ Napoleon die Zeitungen zensieren. Sie durften also nur drucken, was er erlaubte.
+
+            **Zwei Krönungen.** Die Krönung von 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Die erste Abbildung zeigt Karl, die zweite Napoleon. Napoleon ließ sein Gemälde selbst malen, um sich als mächtigen Herrscher zu zeigen. Es ist also ein Bild mit Absicht.
+          en: |
+            **One man at the top again.** In 1791 the king had to share power with an elected assembly. In 1793 a small committee with Robespierre ruled. Now Napoleon decided almost alone. The Senate, an assembly, and the prefects, his officials in the districts, depended on him. In December 1804 he crowned himself in Paris **Emperor of the French**.
+
+            **What remained of the revolution.** Many people did not want to lose the equality of 1789 again. Napoleon kept part of it. He had a law book written, the **Code civil**. Under it all free men in France had equal rights before the law, and property was protected. This mattered especially to the middle class.
+
+            **Women.** The Code civil put women at a disadvantage compared with men. A married woman, for example, had to obey her husband. Without his permission she could not sell anything or sign a contract.
+
+            **Slavery.** In the colonies, that is, areas overseas that France ruled, Napoleon reintroduced slavery in 1802. There, enslaved people worked on sugar plantations, which are large fields. Sugar brought France much money, and the owners wanted workers they did not have to pay. The people concerned lost their freedom.
+
+            **Votes without free choice.** Napoleon let the men vote, for example on his emperorship. So he could say that his power came from the people. But this was not free: the votes were not secret, everyone signed with their name. Napoleon also had the newspapers censored. So they could only print what he allowed.
+
+            **Two coronations.** You can compare the coronation of 1804 with that of Charlemagne in the year 800. The first picture shows Charlemagne, the second Napoleon. Napoleon had his painting made to show himself as a mighty ruler. So it is a picture with a purpose.
       - type: figure
         image: images/karl-kaiserkroenung-800.jpg
         alt:
@@ -401,18 +451,18 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de: "Der Unterschied: **800** setzte der Papst Karl die Krone auf. **1804** krönte sich Napoleon selbst, und der Papst sah zu."
-          en: "The difference: in **800** the pope put the crown on Charlemagne. In **1804** Napoleon crowned himself, and the pope watched."
-      - type: text
-        text:
           de: |
-            Was heißt das? 800 bekam Karl seine Macht vom Papst. 1804 zeigte Napoleon: Meine Macht kommt von mir und vom Volk, nicht von der Kirche.
+            **Woher kommt die Macht?** Im Jahr **800** setzte der Papst Karl die Krone auf. Karl empfing sein Kaisertum also von der Kirche. **1804** setzte sich Napoleon die Krone selbst auf. Der Papst salbte ihn, also bestrich ihn mit geweihtem Öl, krönte ihn aber nicht. So zeigte Napoleon: Meine Macht kommt nicht von der Kirche.
 
-            Als Kaiser führte Napoleon viele Kriege. Er besiegte Österreich und Russland 1805 bei Austerlitz, danach Preußen. Bis 1810 stand fast ganz Europa unter seiner Herrschaft, entweder als Teil Frankreichs oder als abhängiger Staat. Auf der Karte kannst du zwischen den Jahren umschalten.
+            **Kriege in Europa.** Als Kaiser führte Napoleon viele Kriege, vor allem, weil er seine Macht ausdehnen wollte. Manchmal begannen auch seine Gegner den Krieg. 1805 besiegte er bei Austerlitz Österreich und Russland, danach Preußen. Bis 1810 beherrschte er große Teile Europas. Manche Länder gehörten nun zu Frankreich. Andere blieben Staaten, mussten aber tun, was Napoleon verlangte. In Spanien setzte er seinen Bruder Joseph als König ein.
+
+            Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Du kannst zwischen den Jahren umschalten. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
           en: |
-            What does that mean? In 800 Charlemagne got his power from the pope. In 1804 Napoleon showed: my power comes from me and from the people, not from the church.
+            **Where does power come from?** In the year **800** the pope put the crown on Charlemagne. So Charlemagne received his emperorship from the church. In **1804** Napoleon put the crown on himself. The pope anointed him, that is, marked him with holy oil, but did not crown him. In this way Napoleon showed: my power does not come from the church.
 
-            As emperor Napoleon fought many wars. He defeated Austria and Russia in 1805 at Austerlitz, then Prussia. By 1810 almost all of Europe was under his rule, either as part of France or as a dependent state. On the map you can switch between the years.
+            **Wars in Europe.** As emperor Napoleon fought many wars, mainly because he wanted to extend his power. Sometimes his enemies started the war too. In 1805 he defeated Austria and Russia at Austerlitz, then Prussia. By 1810 he ruled large parts of Europe. Some countries now belonged to France. Others remained states but had to do what Napoleon demanded. In Spain he made his brother Joseph king.
+
+            How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. You can switch between the years. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -503,15 +553,15 @@ blocks:
           de: Staatsstreich
           en: Coup
         explanation:
-          de: Wenn Mächtige im Staat die Regierung heimlich oder mit Gewalt absetzen.
-          en: A violent or secret overthrow of the government by a group from within the state itself.
+          de: "Wenn eine Gruppe im Staat die Regierung heimlich oder mit Gewalt absetzt."
+          en: "When a group inside the state removes the government secretly or by force."
       - type: definition
         term:
           de: Code civil
           en: Code civil
         explanation:
-          de: "Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz, Schutz des Eigentums. Es wurde ein Vorbild in Europa."
-          en: "Napoleon's law book of 1804: equal rights before the law, protection of property. It became a model in Europe."
+          de: "Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz für alle freien Männer, Schutz des Eigentums. Es wurde ein Vorbild in Europa."
+          en: "Napoleon's law book of 1804: equal rights before the law for all free men, protection of property. It became a model in Europe."
       - type: definition
         term:
           de: Direktorium
@@ -535,141 +585,148 @@ blocks:
       - id: kroenung-vergleich
         type: single-choice
         text:
-          de: 800 setzt der Papst Karl dem Großen die Krone auf. 1804 setzt Napoleon sich selbst die Krone auf. Was sagt der Unterschied über die Quelle der Macht?
-          en: In 800 the pope puts the crown on Charlemagne. In 1804 Napoleon puts the crown on himself. What does the difference say about the source of power?
+          de: "Im Jahr 800 setzte der Papst Karl dem Großen die Krone auf. 1804 war bei Napoleons Krönung wieder ein Papst dabei. Wer setzte Napoleon die Krone auf, und was zeigte das?"
+          en: "In 800 the pope put the crown on Charlemagne. In 1804 a pope was again present at Napoleon's coronation. Who put the crown on Napoleon, and what did that show?"
         options:
           - text:
-              de: Karl bekam seine Macht durch die Kirche, Napoleon wollte sie aus eigener Kraft und vom Volk haben.
-              en: Charlemagne received power through the church; Napoleon wanted it by his own strength and from the people.
+              de: "Der Papst: Napoleons Macht sollte wie bei Karl von der Kirche kommen."
+              en: "The pope: Napoleon's power was to come from the church, as Charlemagne's did."
+            correct: false
+            info:
+              de: "Der Papst salbte Napoleon nur, er krönte ihn nicht."
+              en: "The pope only anointed Napoleon; he did not crown him."
+          - text:
+              de: "Napoleon selbst: Seine Macht sollte nicht von der Kirche abhängen."
+              en: "Napoleon himself: his power was not to depend on the church."
             correct: true
             info:
-              de: Er krönte sich selbst, der Papst sah zu.
-              en: He crowned himself; the pope watched.
+              de: "Er setzte sich die Krone selbst auf."
+              en: "He put the crown on himself."
           - text:
-              de: Napoleon hatte weniger Macht als Karl und brauchte darum keine Kirche.
-              en: Napoleon had less power than Charlemagne and therefore did not need a church.
+              de: "Napoleon selbst: Er wollte die Kirche in Frankreich ganz abschaffen."
+              en: "Napoleon himself: he wanted to abolish the church in France completely."
             correct: false
             info:
-              de: Es ging um das Zeichen, nicht um das Maß der Macht.
-              en: It was about the sign, not the measure of power.
+              de: "Er schaffte die Kirche nicht ab. Der Papst salbte ihn sogar."
+              en: "He did not abolish the church. The pope even anointed him."
           - text:
-              de: Der Papst war 1804 mächtiger als 800 und erlaubte es Napoleon.
-              en: The pope was more powerful in 1804 than in 800 and allowed it for Napoleon.
+              de: "Ein Abgeordneter: Eine gewählte Versammlung sollte über Napoleon stehen."
+              en: "A deputy: an elected assembly was to stand above Napoleon."
             correct: false
             info:
-              de: Der Papst sah nur zu.
-              en: The pope only watched.
-          - text:
-              de: Beide wurden vom Volk gekrönt, nur an verschiedenen Orten.
-              en: Both were crowned by the people, only in different places.
-            correct: false
-            info:
-              de: 800 krönte der Papst in Rom.
-              en: In 800 the pope crowned in Rome.
+              de: "Napoleon ließ niemanden über sich stehen."
+              en: "Napoleon let nobody stand above him."
         explanation:
-          de: Eine Krönung ist ein Zeichen. Wer krönt, zeigt, woher die Macht kommt.
-          en: A coronation is a sign. Who crowns shows where power comes from.
+          de: "Eine Krönung ist ein Zeichen. Wer die Krone aufsetzt, zeigt, woher die Macht kommt."
+          en: "A coronation is a sign. Whoever places the crown shows where the power comes from."
       - id: karte-dazu
         type: multiple-choice
         text:
-          de: Auf der Karte siehst du die Ansichten 1799 und 1810. Was kam zwischen 1799 und 1810 neu hinzu? Wähle alle.
-          en: On the map you see the views 1799 and 1810. What was new between 1799 and 1810? Choose all.
+          de: "Was veränderte sich durch Napoleon in Europa zwischen 1799 und 1810? Wähle alle."
+          en: "What changed in Europe through Napoleon between 1799 and 1810? Choose all."
         options:
           - text:
-              de: Der Rheinbund
-              en: The Confederation of the Rhine
+              de: "Deutsche Fürsten bildeten unter seinem Schutz den Rheinbund."
+              en: "German princes formed the Confederation of the Rhine under his protection."
             correct: true
             info:
-              de: Er entstand 1806 mit Napoleons Hilfe.
-              en: It arose in 1806 with Napoleon's help.
+              de: "Diese Fürsten standen auf Napoleons Seite."
+              en: "These princes stood on Napoleon's side."
           - text:
-              de: Ein Königreich Spanien unter Napoleons Bruder
-              en: A kingdom of Spain under Napoleon's brother
-            correct: true
-            info:
-              de: Napoleon setzte seinen Bruder Joseph als König von Spanien ein.
-              en: Napoleon installed his brother Joseph as king.
-          - text:
-              de: Die Republik Frankreich ohne König
-              en: The republic of France without a king
+              de: "Österreich und Preußen wurden größer und mächtiger als vorher."
+              en: "Austria and Prussia became larger and more powerful than before."
             correct: false
             info:
-              de: Die Republik gab es schon 1799. 1804 wurde sie zum Kaiserreich.
-              en: The republic already existed in 1799. In 1804 it became an empire.
+              de: "Napoleon besiegte beide. Sie wurden kleiner."
+              en: "Napoleon defeated both. They became smaller."
+          - text:
+              de: "In Spanien wurde Napoleons Bruder Joseph als König eingesetzt."
+              en: "In Spain Napoleon's brother Joseph was made king."
+            correct: true
+            info:
+              de: "So bestimmte Napoleon auch über Spanien."
+              en: "In this way Napoleon also controlled Spain."
+          - text:
+              de: "Alle Länder Europas wurden zu Republiken ohne Könige."
+              en: "All countries of Europe became republics without kings."
+            correct: false
+            info:
+              de: "Frankreich selbst wurde 1804 zum Kaiserreich."
+              en: "France itself became an empire in 1804."
         explanation:
-          de: Napoleon vergrößerte seinen Einfluss durch Eroberung und durch abhängige Staaten.
-          en: Napoleon enlarged his influence by conquest and by dependent states.
+          de: "Napoleon vergrößerte seine Macht durch Kriege und durch abhängige Staaten."
+          en: "Napoleon enlarged his power through wars and through dependent states."
       - id: hoehe-napoleon
         type: multiple-choice
         text:
-          de: Auf der Kurve steht 1799 der Staatsstreich bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
-          en: On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the Empire? Choose all you can justify.
+          de: "Auf der Kurve steht der Staatsstreich von 1799 bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (gemäßigt) bis 5 (radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst."
+          en: 'On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from 1 (moderate) to 5 (radical). Which levels fit the Empire? Choose all you can justify.'
         options:
           - text:
-              de: "Stufe 1: gemäßigt"
-              en: "Level 1: moderate"
+              de: "Auf Stufe 1: gemäßigt"
+              en: "At level 1: moderate"
             correct: true
             info:
-              de: Ein Kaiser ordnet und beendet den Umbruch.
-              en: An emperor orders things and ends the upheaval.
+              de: "Der Kaiser sorgt für Ordnung und beendet den Umbruch."
+              en: "The emperor keeps order and ends the upheaval."
           - text:
-              de: "Stufe 2: reformfreudig"
-              en: "Level 2: reform-minded"
+              de: "Auf Stufe 2: reformfreudig"
+              en: "At level 2: reform-minded"
             correct: true
             info:
-              de: Er führt noch Neuerungen ein, etwa das Gesetzbuch.
-              en: He still introduces novelties, such as the law book.
+              de: "Er führt auch Neues ein, zum Beispiel das Gesetzbuch."
+              en: "He also brings in new things, for example the law book."
           - text:
-              de: "Stufe 4: hart"
-              en: "Level 4: harsh"
+              de: "Auf Stufe 4: hart"
+              en: "At level 4: harsh"
             correct: false
             info:
-              de: Der Terror ist vorbei. Härte zeigt sich nach außen in Kriegen.
-              en: The terror is over. Harshness shows outwards in wars.
+              de: "Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen."
+              en: "The Reign of Terror is over. Napoleon is harsh mainly towards other countries, with wars."
           - text:
-              de: "Stufe 5: radikal"
-              en: "Level 5: radical"
+              de: "Auf Stufe 5: radikal"
+              en: "At level 5: radical"
             correct: false
             info:
               de: "Nein: Die Revolution wird beendet, nicht weitergetrieben."
               en: "No: the revolution is ended, not driven further."
         explanation:
-          de: "Die Kurve endet unten: Nach dem Terror kehrt die Herrschaft eines Einzelnen zurück."
-          en: "The curve ends low: after the terror one-man rule returns."
+          de: "Die Kurve endet unten: Nach der Schreckensherrschaft herrscht wieder ein einzelner Mann."
+          en: "The curve ends low: after the Reign of Terror one man rules again."
       - id: urteil-napoleon
         type: single-choice
         text:
-          de: "Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort ist am besten begründet?"
-          en: "Key question: Did Napoleon complete the revolution or end it? Which answer is best justified?"
+          de: "Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort stützt sich auf richtige Belege?"
+          en: "Key question: Did Napoleon complete the revolution or end it? Which answer rests on correct evidence?"
         options:
           - text:
-              de: "Beides: Er sicherte die Gleichheit vor dem Gesetz, beendete aber die Mitbestimmung."
-              en: "Both: he secured equality before the law but ended participation."
+              de: "Beides: Er ließ die Presse frei, aber er schaffte die Gleichheit ab."
+              en: "Both: he left the press free, but he abolished equality."
+            correct: false
+            info:
+              de: "Es war umgekehrt: Die Presse wurde zensiert, gleiche Rechte für freie Männer blieben."
+              en: "It was the other way round: the press was censored, equal rights for free men remained."
+          - text:
+              de: "Vollendet: Er gab Frauen und Versklavten dieselben Rechte wie Männern."
+              en: "Completed: he gave women and enslaved people the same rights as men."
+            correct: false
+            info:
+              de: "Frauen wurden benachteiligt, und die Sklaverei kehrte zurück."
+              en: "Women were put at a disadvantage, and slavery returned."
+          - text:
+              de: "Beides: Er sicherte gleiche Rechte, aber freie Wahlen gab es nicht."
+              en: "Both: he secured equal rights, but there were no free elections."
             correct: true
             info:
-              de: "Das nennt Belege auf beiden Seiten: Code civil und Kaisertum."
-              en: "This names evidence on both sides: Code civil and Empire."
+              de: "Code civil und gelenkte Abstimmungen belegen beide Seiten."
+              en: "The Code civil and steered votes are evidence for both sides."
           - text:
-              de: Er vollendete sie, denn er schützte die Freiheit der Presse und der Wahl.
-              en: He completed it, because he protected freedom of the press and of voting.
+              de: "Beendet: Er gab Adel und Klerus alle alten Vorrechte zurück."
+              en: "Ended: he gave the nobility and clergy back all their old privileges."
             correct: false
             info:
-              de: "Das stimmt nicht: Wahlen und Presse waren gelenkt oder eingeschränkt."
-              en: "That is not right: elections and press were steered or restricted."
-          - text:
-              de: Er beendete sie, denn er schaffte alle Gesetze der Revolution wieder ab.
-              en: He ended it, because he abolished all laws of the revolution again.
-            correct: false
-            info:
-              de: Er behielt viele Gesetze und gab sogar ein neues Gesetzbuch.
-              en: He kept many laws and even gave a new law book.
-          - text:
-              de: Er vollendete sie, denn er wurde mächtig und beendete die Unruhen.
-              en: He completed it, because he became powerful and ended the unrest.
-            correct: false
-            info:
-              de: Macht und Ruhe sagen nichts über die Ziele Freiheit und Gleichheit.
-              en: Power and calm say nothing about the aims of freedom and equality.
+              de: "Vor dem Gesetz blieben freie Männer gleich."
+              en: "Before the law free men remained equal."
         explanation:
           de: "Eine gute Antwort wägt ab: Was blieb, was ging verloren?"
           en: "A good answer weighs up: what stayed, what was lost?"
@@ -679,6 +736,12 @@ blocks:
       de: Die Kurve ist komplett
       en: The curve is complete
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder bei „gemäßigt“, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
+          en: |
+            How does the revolution end? The complete curve shows all events. At the end it is back at "moderate", because Napoleon created order. In return people had less say.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:

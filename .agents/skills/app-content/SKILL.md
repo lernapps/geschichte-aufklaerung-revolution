@@ -32,6 +32,8 @@ Ids as in `https://lernapps.net/apps/map/geschichte.json`; never invented. One c
 
 Du-Form, einfache Sprache. Terms: Stände (Erster, Zweiter, Dritter Stand), Revolutionskurve, Verfassungsschaubild, Schreckensherrschaft, Rheinbund, Altes Reich. A glossary term is defined once in the whole app (`definition`), at its first page. Years: „1789“, „20. Juni 1789“. Invented figures carry „erfunden“: Armand de Valcourt (Adliger, A), Étienne Lenoir (Bürger aus Paris, P), Marie Thibault (Marktfrau, M), Jacques Moreau (Bauer, B/F). Real people speak only with words from sources (own translation, marked).
 
+Sprache (Deutsch nach Wolf Schneider, Englisch gleich): Verständlich und folgerichtig geht vor kurz. Zusammenhänge ausschreiben (weil, deshalb, trotzdem) und bei jeder beteiligten Gruppe Lage und Motive nennen. Ein Gedanke je Absatz. Vor jeder Tabelle, Karte und jedem Schaubild steht ein Satz, welche Frage sie beantwortet. „Darstellung“ steht nur neben einer Quelle. Dieselbe Sache heißt überall gleich. Kurvenstufen im Text als „Stufe N: name“, mit „weil“. Jede Seite hat `scope` für den Tutor. Wo mehrere Gruppen handeln, endet das Kapitel mit einer offenen Aufgabe (Lage und Motive) mit Musterantwort. Die richtige Option steht an wechselnden Stellen und ist höchstens 1,6-mal so lang wie jede falsche (Ausnahme: die festen Stufennamen der Kurve).
+
 ## Exercise patterns
 
 - `ordering`: events in order, no digit in any option; years go into the explanation (`reihenfolge-1789`).

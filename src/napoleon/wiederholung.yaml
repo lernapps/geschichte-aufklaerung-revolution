@@ -8,19 +8,30 @@ description:
 recap:
   - geschichte/heiliges-roemisches-reich
   - geschichte/kaiserkroenung-800
+scope:
+  de: |
+    Wiederholung: Das Heilige Römische Reich war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser (kurz: das Alte Reich). Im Jahr 800 krönte Papst Leo III. Karl den Großen in Rom zum Kaiser.
+  en: |
+    Recap: the Holy Roman Empire was an association of many principalities and towns under one emperor (in short: the Old Empire). In the year 800 Pope Leo III crowned Charlemagne emperor in Rome.
 blocks:
   - type: text
     text:
       de: |
         Kannst du das schon?
 
-        - **Entstehung des Heiligen Römischen Reiches:** Ich kann erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war. Das Reich war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser.
-        - **Kaiserkrönung im Jahr 800:** Ich kann erklären, warum Karl der Große im Jahr 800 vom Papst zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete. Der Papst setzte Karl die Krone auf.
+        - **Das Heilige Römische Reich:** Ich kann erklären, was das Heilige Römische Reich war.
+
+        Das **Heilige Römische Reich** war kein einheitlicher Staat. Zu ihm gehörten viele Städte und Fürstentümer, also Gebiete, in denen ein Fürst regierte. Über allen stand ein Kaiser. Man nennt es auch kurz das Alte Reich.
+
+        - **Kaiserkrönung im Jahr 800:** Ich kann sagen, wer Karl den Großen im Jahr 800 zum Kaiser krönte. Bei der Krönung setzte der Papst Karl die Krone auf.
       en: |
         Can you do this already?
 
-        - **Origin of the Holy Roman Empire:** I can explain how the Holy Roman Empire arose under Otto the Great and why it was linked to the emperorship. The Empire was an association of many principalities and cities under one emperor.
-        - **Imperial coronation in the year 800:** I can explain why Charlemagne was crowned emperor by the pope in the year 800 and what that meant for emperor and pope. The pope put the crown on Charlemagne.
+        - **The Holy Roman Empire:** I can explain what the Holy Roman Empire was.
+
+        The **Holy Roman Empire** was not a single state. Many towns and principalities belonged to it, that is, areas ruled by a prince. An emperor stood above them all. In short it is also called the Old Empire.
+
+        - **Imperial coronation in the year 800:** I can say who crowned Charlemagne emperor in the year 800. At the coronation the pope put the crown on Charlemagne.
   - type: self-test
     question:
       de: Wer setzte Karl dem Großen im Jahr 800 die Kaiserkrone auf?
