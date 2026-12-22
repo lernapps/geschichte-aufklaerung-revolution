@@ -26,13 +26,13 @@ blocks:
 
             Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Damals herrschten in vielen Ländern Könige allein. Diese Herrschaft heißt **Absolutismus**. Am Ende des Jahrhunderts kam es zu Revolutionen: Menschen stürzten die alte Ordnung.
 
-            Wann war das? Der Zeitstrahl zeigt es.
+            Wann war das? Der Zeitstrahl zeigt es. Oben siehst du die ganze Geschichte als Balken mit vier Epochen; der dunkle Strich darunter markiert die Zeit dieser Seite. Im „Ausschnitt“ stehen die Ereignisse dieser Zeit mit Nummern, die Liste darunter nennt sie und auch das, was schon davor war. Anklicken musst du nichts: Du liest nur ab.
           en: |
             **Key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
 
             The 18th century is also called the **age of the Enlightenment**. At that time kings ruled alone in many countries. This kind of rule is called **absolutism**. At the end of the century there were revolutions: people overthrew the old order.
 
-            When was this? The timeline shows it.
+            When was this? The timeline shows it. At the top you see all of history as a bar with four ages; the dark mark below it shows the time of this page. The "close-up" has the events of that time with numbers, and the list below names them and also what came before. There is nothing to click: you just read it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:

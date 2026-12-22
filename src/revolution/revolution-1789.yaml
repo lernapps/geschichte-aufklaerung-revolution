@@ -25,12 +25,16 @@ blocks:
             Die Kurve beantwortet die Frage: Wie **radikal** ist die Revolution gerade? Die Stufe sagt, wie stark und wie gewaltsam jemand die alte Ordnung umwirft. Es gibt fünf Stufen: Stufe 1: gemäßigt, Stufe 2: reformfreudig, Stufe 3: entschlossen, Stufe 4: hart, Stufe 5: radikal.
 
             Der Ballhausschwur steht auf Stufe 2: reformfreudig, weil die Abgeordneten die Ordnung ändern wollten, aber keine Gewalt nutzten. Bei den Übungen überlegst du, wo der Sturm auf die Bastille steht.
+
+            So liest du die Kurve: Von links nach rechts stehen die Ereignisse, von unten nach oben die fünf Stufen. Jeder Punkt hat eine Nummer, die Liste darunter nennt ihn. Das „?“ ist das nächste Ereignis. In der Kurve klickst du nichts an: Du antwortest in den Übungen.
           en: |
             A **revolution** is a great overthrow. It rarely happens on a single day. That is why a **revolution curve** shows it step by step.
 
             The curve answers the question: how **radical** is the revolution at the moment? The level says how strongly and how violently someone overturns the old order. There are five levels: Level 1: moderate, Level 2: reform-minded, Level 3: determined, Level 4: harsh, Level 5: radical.
 
             The Tennis Court Oath is at Level 2: reform-minded, because the deputies wanted to change the order but used no violence. In the exercises you think about where the storming of the Bastille belongs.
+
+            How to read the curve: the events run from left to right, the five levels from bottom to top. Each point has a number, and the list below names it. The "?" is the next event. There is nothing to click in the curve: you answer in the exercises.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -61,8 +65,8 @@ blocks:
               de: Revolutionskurve
               en: Revolution curve
             satz:
-              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 1 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
-              en: "Curve of the revolution: on a scale from moderate to radical, 1 events are entered. The sentences below the curve name each point."
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal ist 1 Ereignis eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 1 event is entered. The sentences below the curve name each point."
             offen:
               de: "Als Nächstes:"
               en: "Next:"
@@ -70,8 +74,8 @@ blocks:
               de: "Die Figuren und die Stufe, die sie sich wünschen:"
               en: "The characters and the level they wish for:"
         nojs:
-          de: "Kurve der Revolution mit 1 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig. Als Nächstes folgt: 1789 Sturm auf die Bastille."
-          en: "Curve of the revolution with 1 points: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille."
+          de: "Kurve der Revolution mit 1 Punkt: 1789 Ballhausschwur: Stufe 2: reformfreudig. Als Nächstes folgt: 1789 Sturm auf die Bastille."
+          en: "Curve of the revolution with 1 point: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille."
   - type: section
     id: erklaerung
     title:
@@ -297,12 +301,12 @@ blocks:
               de: Es waren nur sieben Gefangene. Wichtig war das Zeichen.
               en: There were only seven prisoners. The sign was what mattered.
           - text:
-              de: Der Adel schaffte danach alle seine Vorrechte selbst ab.
-              en: The nobility then abolished all its privileges itself.
+              de: Beim Ballhausschwur ging es noch nicht um eine neue Ordnung.
+              en: The Tennis Court Oath was not yet about a new order.
             correct: false
             info:
-              de: Die Vorrechte fielen im August 1789, nach der Bastille, durch die Versammlung.
-              en: The privileges fell in August 1789, after the Bastille, through the Assembly.
+              de: "Doch: Die Abgeordneten wollten eine Verfassung, also neue Regeln für den Staat."
+              en: "It was: the deputies wanted a constitution, that is, new rules for the state."
         explanation:
           de: Gewalt von unten machte die Revolution härter, doch der König blieb im Amt.
           en: Violence from below made the revolution harder, yet the king stayed in office.

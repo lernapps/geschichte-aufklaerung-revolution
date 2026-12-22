@@ -19,12 +19,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Trotzdem schickte zwei Jahre später ein Gericht Tausende Menschen in den Tod. Wie konnte das geschehen? Die Kurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird. Sie zeigt, wie weit du die Revolution schon kennst."
-          en: "After the constitution of 1791 the revolution seemed to be calming down. Yet two years later a court was sending thousands of people to their deaths. How could this happen? The curve measures how strongly and how violently the old order is overthrown. It shows how far you already know the revolution."
-      - type: text
-        text:
-          de: "Auf der Kurve siehst du auch vier erfundene Menschen mit ihren Zeichen: Armand de Valcourt, ein Adliger (A), Étienne Lenoir, ein Bürger aus Paris (P), Marie Thibault, eine Marktfrau (M), und Jacques Moreau, ein Bauer (B). Die Zeichen zeigen, welche Stufe sich jede Figur wünscht."
-          en: "On the curve you also see four invented people with their marks: Armand de Valcourt, a nobleman (A), Étienne Lenoir, a townsman from Paris (P), Marie Thibault, a market woman (M), and Jacques Moreau, a farmer (F). The marks show which level each of them wishes for."
+          de: "Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Trotzdem schickte zwei Jahre später ein Gericht Tausende Menschen in den Tod. Wie konnte das geschehen? Sieh auf der Kurve nach, wie weit du die Revolution schon kennst."
+          en: "After the constitution of 1791 the revolution seemed to be calming down. Yet two years later a court was sending thousands of people to their deaths. How could this happen? Check on the curve how far you already know the revolution."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -146,8 +142,8 @@ blocks:
           en: "**The fall of the king.** Many Parisians believed that the king was secretly siding with the enemy. That is why they stormed the Tuileries, his palace, in August 1792. The king was removed. In September France became a **republic**, a state without a king. In January 1793 Louis XVI was executed as a traitor."
       - type: text
         text:
-          de: "**Not und Aufstand.** Das Brot blieb teuer. Die Sansculotten, Handwerker und kleine Leute aus Paris, hungerten. Deshalb verlangten sie feste Höchstpreise und harte Strafen für Verräter. 1793 führte der Konvent Höchstpreise ein, auch für Brot. Die Revolution hatte auch die Kirche dem Staat unterstellt, und Priester sollten einen Eid auf die neue Ordnung schwören. So wollte man verhindern, dass die Kirche gegen die Revolution arbeitet. Viele Priester weigerten sich, und viele Bauern hielten zu ihnen. Im Westen erhoben sich Bauern gegen Paris, weil sie ihre Priester behalten und ihre Söhne nicht in den Krieg schicken wollten. Nun fürchtete man überall Verrat."
-          en: "**Hardship and rising.** Bread stayed expensive. The sans-culottes, craftsmen and ordinary people from Paris, were hungry. That is why they demanded fixed maximum prices and harsh punishment for traitors. In 1793 the Convention introduced maximum prices, also for bread. The revolution had also put the church under the state, and priests were to swear an oath to the new order. This was meant to stop the church from working against the revolution. Many priests refused, and many farmers stood by them. In the west farmers rose against Paris, because they wanted to keep their priests and did not want to send their sons to war. Now people feared treason everywhere."
+          de: "**Not und Aufstand.** Das Brot blieb teuer. Die Sansculotten, Handwerker und kleine Leute aus Paris, hungerten. Deshalb verlangten sie feste Höchstpreise, also Preise, die niemand überschreiten darf, und harte Strafen für Verräter. 1793 führte der Konvent Höchstpreise ein, auch für Brot. Die Revolution hatte auch die Kirche dem Staat unterstellt, und Priester sollten einen Eid auf die neue Ordnung schwören. So wollte man verhindern, dass die Kirche gegen die Revolution arbeitet. Viele Priester weigerten sich, und viele Bauern hielten zu ihnen. Im Westen erhoben sich Bauern gegen Paris, weil sie ihre Priester behalten und ihre Söhne nicht in den Krieg schicken wollten. Nun fürchtete man überall Verrat."
+          en: "**Hardship and rising.** Bread stayed expensive. The sans-culottes, craftsmen and ordinary people from Paris, were hungry. That is why they demanded fixed maximum prices, that is, prices no one may go above, and harsh punishment for traitors. In 1793 the Convention introduced maximum prices, also for bread. The revolution had also put the church under the state, and priests were to swear an oath to the new order. This was meant to stop the church from working against the revolution. Many priests refused, and many farmers stood by them. In the west farmers rose against Paris, because they wanted to keep their priests and did not want to send their sons to war. Now people feared treason everywhere."
       - type: text
         text:
           de: "**Wer regierte?** Die neu gewählte Versammlung der Republik hieß **Nationalkonvent**. Dort setzten sich die **Jakobiner** durch, ein politischer Club um Maximilien Robespierre. Sie wollten die Republik retten und hielten Härte dafür für nötig. Im März 1793 schuf der Konvent das **Revolutionstribunal**, ein Gericht für Menschen, die als Feinde galten. Kurz danach setzte er eine kleine Gruppe ein, den **Wohlfahrtsausschuss**. Er bekam mit der Zeit fast alle Macht. Hingerichtet wurde mit der **Guillotine**, einem Fallbeil. Wie begründete Robespierre das? Er sagte:"
@@ -253,8 +249,8 @@ blocks:
                 de: Wohlfahrtsausschuss
                 en: Committee of Public Safety
               zeile:
-                de: Robespierre, fast alle Macht
-                en: Robespierre, almost all power
+                de: hat fast alle Macht
+                en: has almost all power
               satzVon:
                 de: Der Wohlfahrtsausschuss
                 en: The Committee of Public Safety
@@ -292,18 +288,18 @@ blocks:
           verben:
             - id: setzt-ein
               text:
-                de: setzt ein
-                en: appoints
+                de: bildet
+                en: sets up
               mehr:
-                de: setzen ein
-                en: appoint
+                de: bilden
+                en: set up
             - id: kontrolliert
               text:
-                de: kontrolliert
-                en: controls
+                de: lenkt
+                en: steers
               mehr:
-                de: kontrollieren
-                en: control
+                de: lenken
+                en: steer
             - id: verurteilt
               text:
                 de: verurteilt
@@ -340,8 +336,8 @@ blocks:
               de: "Schaubild: Herrschaft der Jakobiner 1793/94"
               en: "Diagram: Jacobin rule 1793/94"
         nojs:
-          de: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss und das Revolutionstribunal ein. Der Ausschuss kontrolliert den Konvent. Das Tribunal verurteilt die Verdächtigen.
-          en: Diagram of Jacobin rule. The Convention appoints the Committee of Public Safety and the Revolutionary Tribunal. The Committee controls the Convention. The Tribunal condemns the suspects.
+          de: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss und das Revolutionstribunal ein. Der Ausschuss lenkt den Konvent. Das Tribunal verurteilt die Verdächtigen.
+          en: Diagram of Jacobin rule. The Convention sets up the Committee of Public Safety and the Revolutionary Tribunal. The Committee steers the Convention. The Tribunal condemns the suspects.
       - type: text
         text:
           de: "**Keine geteilte Macht mehr.** Vergleiche mit 1791: Jetzt lenkt ein kleiner Ausschuss den Konvent, und das Gericht urteilt in seinem Sinn. Deshalb konnte kaum jemand die Verfolgten schützen."

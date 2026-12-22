@@ -24,13 +24,13 @@ blocks:
 
             Am Ende dieses Kapitels antwortest du darauf mit Gründen.
 
-            Wann spielt das? Der Zeitstrahl zeigt es: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod des Sonnenkönigs Ludwig XIV. Damals regiert in Frankreich König Ludwig XVI.
+            Wann spielt das? Der Zeitstrahl zeigt es: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod von König Ludwig XIV. Damals regiert in Frankreich König Ludwig XVI.
           en: |
             **Key question:** Why did unhappiness in France turn into a revolution, and who gained from it?
 
             At the end of this chapter you answer it with reasons.
 
-            When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV. At that time King Louis XVI rules France.
+            When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of King Louis XIV. At that time King Louis XVI rules France.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:

@@ -97,11 +97,11 @@ blocks:
           de: |
             Vier erfundene Figuren begleiten dich: Armand de Valcourt, ein Adliger (Zeichen A, wie Adel), Étienne Lenoir, ein Bürger aus Paris (P, wie Paris), Marie Thibault, eine Marktfrau (M, wie Marie), und Jacques Moreau, ein Bauer (B, wie Bauer).
 
-            Wie radikal wünschen sie sich die Revolution? Das zeigt die Kurve.
+            Wie radikal wünschen sie sich die Revolution? Das zeigt die Kurve. Jede Figur hat dort ein Zeichen mit eigener Form und ihrem Buchstaben. Es steht auf der Stufe, die sie sich beim jeweiligen Ereignis wünscht.
           en: |
             Four invented characters go with you: Armand de Valcourt, a nobleman (sign A, as in aristocrat), Étienne Lenoir, a townsman from Paris (P, as in Paris), Marie Thibault, a market woman (M, as in Marie), and Jacques Moreau, a farmer (F, as in farmer).
 
-            How radical do they want the revolution to be? The curve shows it.
+            How radical do they want the revolution to be? The curve shows it. Each character has a mark there with its own shape and letter. It stands at the level the character wishes for at each event.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -232,11 +232,11 @@ blocks:
       - type: text
         text:
           de: |
-            Auf der Kurve oben zeigen die Buchstaben A, P, M und B, welche Stufe sich jede Figur wünscht (A = Armand, P = Étienne, M = Marie, B = Jacques). Das ist ihre Meinung, kein Beweis.
+            Die Zeichen auf der Kurve oben sind die Meinung der Figuren, kein Beweis.
 
             Was ist von der Erklärung geblieben? **Heute** steht ihr wichtigster Gedanke, der Schutz jedes Menschen, im **Grundgesetz** der Bundesrepublik Deutschland von 1949:
           en: |
-            On the curve above, the letters A, P, M and F show which level each character wishes for (A = Armand, P = Étienne, M = Marie, F = Jacques). That is their opinion, not proof.
+            The marks on the curve above are the opinion of the characters, not proof.
 
             What is left of the declaration? **Today** its most important idea, the protection of every person, stands in the **Basic Law** of the Federal Republic of Germany of 1949:
       - type: quote
@@ -456,6 +456,47 @@ blocks:
             name:
               de: Verfassung
               en: Constitution
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
           texte:
             titel: *id001
             satz:

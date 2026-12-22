@@ -99,7 +99,7 @@ blocks:
 
             So kann keiner allein alles bestimmen. Zwei Beispiele: Will die Regierung eine neue Steuer, muss das Parlament zuerst ein Gesetz dafür beschließen. Sperrt die Regierung jemanden gegen das Gesetz ein, kann ein Gericht ihn freilassen.
 
-            Wer wählt wen, und wer kontrolliert wen? Das zeigt das Schaubild.
+            Wer wählt wen, und wer kontrolliert wen? Das zeigt das Schaubild. Jeder Kasten ist eine Gruppe oder eine Stelle im Staat. Farbe und Rand zeigen die Art: **Volk**, **Amt** (eine Stelle mit einer Aufgabe) oder **Versammlung** (viele, die gemeinsam entscheiden). Wer etwas mit wem tut, steht in den Sätzen darunter und auf breiten Bildschirmen auch an Pfeilen. Anklicken musst du nichts: Du liest nur ab.
           en: |
             Montesquieu's solution is called **separation of powers**. "Power" here means power in the state. This power is spread over three bodies that check one another.
 
@@ -109,7 +109,7 @@ blocks:
 
             So no one can decide everything alone. Two examples: if the government wants a new tax, parliament must first pass a law for it. If the government locks someone up against the law, a court can set this person free.
 
-            Who elects whom, and who checks whom? The diagram shows it.
+            Who elects whom, and who checks whom? The diagram shows it. Each box is a group or a body in the state. Colour and border show the kind: **people**, **office** (a body with a task) or **assembly** (many who decide together). Who does what to whom is said in the sentences below, and on wide screens also on arrows. There is nothing to click: you just read it.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -237,8 +237,8 @@ blocks:
           en: Diagram of the separation of powers. The citizens elect parliament. Parliament checks the government. The courts check government and parliament.
       - type: text
         text:
-          de: "Und wie war die Macht im Absolutismus verteilt? Das zeigt das nächste Schaubild zum Vergleich. Alle Linien führen zum König in der Mitte, denn er hat die ganze Macht: Er macht die Gesetze, lässt sie ausführen und ist der oberste Richter. Adel und Untertanen, also alle, über die der König herrscht, müssen ihm gehorchen. Bei der Gewaltenteilung dagegen kontrollieren sich mehrere Stellen."
-          en: And how was power spread in absolutism? The next diagram shows it for comparison. All lines lead to the king in the middle, because he has all the power. He makes the laws, has them carried out and is the highest judge. Nobility and subjects, that is, all the people the king rules over, have to obey him. With separation of powers, by contrast, several bodies check one another.
+          de: "Und wie war die Macht im Absolutismus verteilt? Das zeigt das nächste Schaubild zum Vergleich. Neu ist der **Herrscher**, der König: Bei ihm liegt die ganze Macht. Er macht die Gesetze, lässt sie ausführen und ist der oberste Richter. Adel und Untertanen, also alle, über die der König herrscht, müssen ihm gehorchen. Bei der Gewaltenteilung dagegen kontrollieren sich mehrere Stellen."
+          en: "And how was power spread in absolutism? The next diagram shows it for comparison. New here is the **ruler**, the king: all power lies with him. He makes the laws, has them carried out and is the highest judge. Nobility and subjects, that is, all the people the king rules over, have to obey him. With separation of powers, by contrast, several bodies check one another."
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -268,7 +268,7 @@ blocks:
                 de: Minister
                 en: Ministers
               zeile:
-                de: vom König ausgewählt
+                de: vom König ernannt
                 en: chosen by the king
               satzVon:
                 de: Die Minister
@@ -278,7 +278,7 @@ blocks:
                 en: the ministers
               mehrzahl: true
             - id: adel
-              art: versammlung
+              art: volk
               platz: links
               name:
                 de: Adel
@@ -367,8 +367,8 @@ blocks:
             versammlung: *id007
             herrscher: *id008
             titel:
-              de: "Schaubild: Absolutismus (Sonne)"
-              en: "Diagram: absolutism (sun)"
+              de: "Schaubild: Absolutismus"
+              en: "Diagram: absolutism"
           form: sonne
         nojs:
           de: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Minister. Die Minister beraten den König. Adel und Untertanen gehorchen dem König. Die Untertanen zahlen Steuern an den König.
@@ -380,6 +380,13 @@ blocks:
         explanation:
           de: Die Macht im Staat ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig, damit niemand die Macht missbraucht.
           en: Power in the state is divided between legislature, government and courts. They check one another so that no one misuses power.
+      - type: definition
+        term:
+          de: Parlament
+          en: Parliament
+        explanation:
+          de: Eine Versammlung gewählter Vertreter, die Gesetze beschließt.
+          en: An assembly of elected representatives that passes laws.
   - type: section
     id: uebung
     title:

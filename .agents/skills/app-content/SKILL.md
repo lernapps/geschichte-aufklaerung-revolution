@@ -49,6 +49,17 @@ Sprache (Deutsch nach Wolf Schneider, Englisch gleich): Verständlich und folger
 - `ZeitstrahlAnzeige` (G-01): keep the section name short (long names overflow at 360 px near the right edge).
 - Historical images are originals, never redrawn (rule of the epic): cartoon 1789 (LoC), engraving of the Tennis Court Oath 1804 (LoC), Houël Bastille 1789, Le Barbier declaration, David coronation 1804, Fouquet coronation 800 (BnF). Each as `figure` with `author`, `source`, licence `gemeinfrei`/CC0, caption „Original“ and, for later pictures, „Darstellung“ with the year. Own SVG only for the three-estates pyramid (author Oliver Jägle, CC-BY-4.0), diagrams, curve and maps; no drawn historical persons.
 
+## Components: introduction, use, words
+
+Where a component appears first, the page says in a short scene what one sees and what can be operated; later pages name only the task. Show no legend entry, marking or term the page does not need or explain.
+
+| Name | Introduced on | Operation | Terms | Labels |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `aufklaerung/aufklaerung` | read only | Epochen, Ausschnitt; `abschnitt` name short | „Maßstab: große Zeitleiste“, „Ausschnitt“, „Eingetragen:“, „Davor schon eingetragen:“ |
+| Schaubild (`SchaubildAnzeige`) | `aufklaerung/gewaltenteilung` (Herrscher on the second diagram) | read only; narrow screens show no arrows, so text never relies on lines or positions | Volk, Amt, Versammlung, Herrscher (`art` matches the word: nobility is `volk`); same verb, same meaning (kontrolliert = checks, lenkt = steers) | title „Schaubild: …“, „Die Pfeile als Sätze:“; box name and line short (160 px box) |
+| Karte (`KarteAnzeige`) | `napoleon/napoleon` | year buttons | Stand, Gebiet, Ort; only places the text names or needs; area names short, dependence explained in the text | „Stand der Karte“, „Gebiete:“, „Orte:“, „neu“ (thick border, explained on the first map page; cannot be switched off) |
+| Revolutionskurve (`VerlaufskurveAnzeige`) | `revolution/revolution-1789`; figure marks on `revolution/menschenrechte` | read only, answers in the exercises | „Stufe N: name“ (gemäßigt, reformfreudig, entschlossen, hart, radikal); Figuren with marks A, P, M, B (English F for Moreau) | „Revolutionskurve“, „Als Nächstes:“, „Die Figuren und die Stufe, die sie sich wünschen:“; from the first curve with figures on, every curve shows them |
+
 ## Sources
 
 Lernlandkarte; Fachwissen aus Standardwerken (Schulbuch-Niveau). Texts of old sources are own translations or retellings, marked in the Quellenkärtchen/`source` field: Kant 1784, Montesquieu 1748, Declaration of Independence 1776, Declaration of the Rights of Man 1789, Constitution 1791, Robespierre 1794, Oktoberedikt 1807, Grundgesetz Art. 1. Facts of dates and numbers were checked by a subject reviewer; the research file of lernapps/apps was not readable (unchecked).

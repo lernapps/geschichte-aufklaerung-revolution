@@ -63,8 +63,8 @@ blocks:
                 - wien
                 - berlin
               satz:
-                de: "Nach 1806: Der Rheinbund steht unter Napoleons Schutz. Österreich und Preußen sind eigene Staaten."
-                en: "After 1806: the Confederation of the Rhine stands under Napoleon's protection. Austria and Prussia are states of their own."
+                de: "Nach 1806: Der Rheinbund steht unter Napoleons Schutz. Österreich und Preußen sind eigene Staaten. Preußen ist schon so klein wie ab 1807."
+                en: "After 1806: the Confederation of the Rhine stands under Napoleon's protection. Austria and Prussia are states of their own. Prussia is already as small as from 1807."
               ausschnitt: *id001
           texte:
             staende:
@@ -80,8 +80,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: "neu"
+              en: "new"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.

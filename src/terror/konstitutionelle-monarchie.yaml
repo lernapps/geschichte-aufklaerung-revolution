@@ -97,12 +97,8 @@ blocks:
           en: Timeline of modern times. Marked are the years 1791 to 1794 with the constitution of 1791 and the Reign of Terror in 1793. Before it comes the start of the revolution in 1789.
       - type: text
         text:
-          de: "Die Kurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird. Die Verfassung von 1791 schätzt du gleich selbst ein."
-          en: "The curve measures how strongly and how violently the old order is overthrown. You will soon judge the constitution of 1791 yourself."
-      - type: text
-        text:
-          de: "Auf der Kurve siehst du auch vier erfundene Menschen mit ihren Zeichen: Armand de Valcourt, ein Adliger (A), Étienne Lenoir, ein Bürger aus Paris (P), Marie Thibault, eine Marktfrau (M), und Jacques Moreau, ein Bauer (B). Die Zeichen zeigen, welche Stufe sich jede Figur wünscht."
-          en: "On the curve you also see four invented people with their marks: Armand de Valcourt, a nobleman (A), Étienne Lenoir, a townsman from Paris (P), Marie Thibault, a market woman (M), and Jacques Moreau, a farmer (F). The marks show which level each of them wishes for."
+          de: "Die Verfassung von 1791 schätzt du gleich selbst ein. Vergleiche vorher auf der Kurve, welche Stufe sich jede Figur wünscht."
+          en: "You will soon judge the constitution of 1791 yourself. First compare on the curve which level each character wishes for."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -287,8 +283,8 @@ blocks:
                 de: Aktivbürger
                 en: Active citizens
               zeile:
-                de: Männer, die genug zahlen
-                en: men who pay enough tax
+                de: zahlen genug Steuern
+                en: pay enough tax
               satzVon:
                 de: Die Aktivbürger
                 en: The active citizens
@@ -300,8 +296,8 @@ blocks:
               art: versammlung
               platz: links
               name:
-                de: Gesetzgebende Versammlung
-                en: Legislative Assembly
+                de: Versammlung
+                en: Assembly
               zeile:
                 de: macht die Gesetze
                 en: makes the laws
@@ -321,8 +317,8 @@ blocks:
                 de: König
                 en: King
               zeile:
-                de: bleibt im Amt, kann Gesetze aufhalten
-                en: stays in office, can delay laws
+                de: hat ein Veto
+                en: has a veto
               satzVon:
                 de: Der König
                 en: The king
@@ -349,11 +345,11 @@ blocks:
               art: amt
               platz: unten-rechts
               name:
-                de: Richter
-                en: Judges
+                de: Gerichte
+                en: Courts
               zeile:
-                de: gewählt, sprechen Recht
-                en: elected, give judgement
+                de: sprechen Recht
+                en: judge cases
               satzVon:
                 de: Die Richter
                 en: The judges
@@ -460,13 +456,6 @@ blocks:
         explanation:
           de: Das Recht, einen Beschluss aufzuhalten. Der König konnte 1791 Gesetze eine Zeit lang aufhalten.
           en: The right to hold up a decision. In 1791 the king could hold up laws for a time.
-      - type: definition
-        term:
-          de: Verfassung
-          en: Constitution
-        explanation:
-          de: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
-          en: The most important law of a state. It lays down who may decide what.
   - type: section
     id: uebung
     title:
@@ -576,8 +565,8 @@ blocks:
               de: "Zu hoch: Die Versammlung wollte nun nicht weiter umstürzen, sondern ordnen."
               en: "Too high: the Assembly now wanted to put things in order, not overthrow more."
           - text:
-              de: "Stufe 4: hart, mit Zwang"
-              en: "Level 4: harsh, by force"
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
             correct: false
             info:
               de: "Zu hoch: Die Verfassung legt Regeln fest und setzt nicht auf Gewalt."

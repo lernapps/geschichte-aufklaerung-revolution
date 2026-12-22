@@ -134,11 +134,11 @@ blocks:
           en: A territory overseas that belongs to a foreign state and is governed by it.
       - type: definition
         term:
-          de: Parlament
-          en: Parliament
+          de: Verfassung
+          en: Constitution
         explanation:
-          de: Eine Versammlung gewählter Vertreter, die Gesetze beschließt.
-          en: An assembly of elected representatives that passes laws.
+          de: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
+          en: The most important law of a state. It lays down who may decide what.
   - type: section
     id: uebung
     title:

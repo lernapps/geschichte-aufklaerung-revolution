@@ -30,8 +30,8 @@
   y: 377.0
 - id: schwestern-1799
   name:
-    de: Von Frankreich abhängige Republiken
-    en: Republics dependent on France
+    de: Abhängige Republiken
+    en: Dependent republics
   kuerzel: R
   muster: 3
   pfad: M280.3 249.4L317.5 188.5L352.8 185.6L350.8 226.2L333.2 237.8L313.6 246.5ZM335.2 400.2L352.8 408.9L401.8 394.4L419.4 382.8L401.8 362.5L364.6 359.6ZM354.8 417.6L401.8 397.3L435.1 394.4L460.6 411.8L456.7 440.8L421.4 455.3L395.9 446.6L378.3 432.1Z
@@ -39,8 +39,8 @@
   y: 400.2
 - id: reich-1799
   name:
-    de: Heiliges Römisches Reich (östlich des Rheins)
-    en: Holy Roman Empire (east of the Rhine)
+    de: Heiliges Römisches Reich
+    en: Holy Roman Empire
   kuerzel: H
   muster: 2
   pfad: M372.4 284.2L356.7 261.0L352.8 185.6L384.2 171.1L431.2 165.3L493.9 174.0L519.4 237.8L558.6 275.5L552.7 333.5L539.0 362.5L499.8 394.4L482.2 414.7L435.1 411.8L421.4 382.8L401.8 371.2L364.6 359.6L376.3 319.0Z
@@ -66,8 +66,8 @@
   y: 290.0
 - id: italien-1810
   name:
-    de: Königreich Italien und Neapel (von Napoleon abhängig)
-    en: Kingdom of Italy and Naples (dependent on Napoleon)
+    de: Italien und Neapel
+    en: Italy and Naples
   kuerzel: I
   muster: 4
   pfad: M362.6 406.0L417.5 391.5L480.2 397.3L486.1 435.0L456.7 449.5L407.7 449.5L380.2 426.3ZM486.1 522.0L509.6 533.6L578.2 574.2L529.2 638.0L521.4 632.2L490.0 565.5L466.5 545.2Z
@@ -75,26 +75,26 @@
   y: 429.2
 - id: spanien-1810
   name:
-    de: Spanien (unter Napoleons Bruder)
-    en: Spain (under Napoleon's brother)
+    de: Spanien
+    en: Spain
   kuerzel: S
   muster: 5
   pfad: M31.4 469.8L180.3 475.6L282.2 507.5L274.4 638.0L196.0 678.6L103.9 698.9L70.6 661.2L78.4 609.0L80.4 536.5L43.1 522.0Z
   x: 141.1
-  y: 574.2
+  y: 625.0
 - id: oesterreich-1810
   name:
-    de: Kaisertum Österreich
-    en: Austrian Empire
+    de: Österreich
+    en: Austria
   kuerzel: Ö
   muster: 6
   pfad: M415.5 377.0L470.4 330.6L499.8 275.5L586.0 301.6L656.6 319.0L656.6 406.0L588.0 435.0L529.2 411.8L486.1 417.6L450.8 388.6Z
-  x: 529.2
-  y: 353.8
+  x: 560.0
+  y: 385.0
 - id: preussen-1810
   name:
-    de: Preußen (verkleinert)
-    en: Prussia (reduced)
+    de: Preußen
+    en: Prussia
   kuerzel: P
   muster: 4
   pfad: M446.9 171.1L637.0 142.1L660.5 162.4L637.0 203.0L578.2 226.2L548.8 255.2L509.6 266.8L505.7 249.4L460.6 208.8Z
@@ -107,5 +107,5 @@
   kuerzel: W
   muster: 3
   pfad: M548.8 208.8L588.0 174.0L646.8 203.0L676.2 246.5L637.0 284.2L588.0 281.3L548.8 252.3Z
-  x: 617.4
-  y: 232.0
+  x: 635.0
+  y: 258.0

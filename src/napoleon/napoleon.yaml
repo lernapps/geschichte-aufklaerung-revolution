@@ -272,8 +272,8 @@ blocks:
                 de: Bürger
                 en: Citizens
               zeile:
-                de: stimmen ab, sonst wenig Rechte
-                en: vote, otherwise few rights
+                de: stimmen nur ab
+                en: may only vote
               satzVon:
                 de: Die Bürger
                 en: The citizens
@@ -456,13 +456,13 @@ blocks:
 
             **Kriege in Europa.** Als Kaiser führte Napoleon viele Kriege, vor allem, weil er seine Macht ausdehnen wollte. Manchmal begannen auch seine Gegner den Krieg. 1805 besiegte er bei Austerlitz Österreich und Russland, danach Preußen. Bis 1810 beherrschte er große Teile Europas. Manche Länder gehörten nun zu Frankreich. Andere blieben Staaten, mussten aber tun, was Napoleon verlangte. In Spanien setzte er seinen Bruder Joseph als König ein.
 
-            Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Du kannst zwischen den Jahren umschalten. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
+            Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Mit den drei Knöpfen darüber wechselst du das Jahr. Jedes Gebiet hat eine Farbe und ein Muster, die Liste darunter nennt die Namen; die Punkte sind Städte. Auf schmalen Bildschirmen stehen in der Karte Buchstaben statt Namen. Dick umrandet und mit „neu“ ist, was sich gegenüber der Karte davor geändert hat. 1810 hingen auch Italien, Spanien und das Herzogtum Warschau, im heutigen Polen, von Napoleon ab. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
           en: |
             **Where does power come from?** In the year **800** the pope put the crown on Charlemagne. So Charlemagne received his emperorship from the church. In **1804** Napoleon put the crown on himself. The pope anointed him, that is, marked him with holy oil, but did not crown him. In this way Napoleon showed: my power does not come from the church.
 
             **Wars in Europe.** As emperor Napoleon fought many wars, mainly because he wanted to extend his power. Sometimes his enemies started the war too. In 1805 he defeated Austria and Russia at Austerlitz, then Prussia. By 1810 he ruled large parts of Europe. Some countries now belonged to France. Others remained states but had to do what Napoleon demanded. In Spain he made his brother Joseph king.
 
-            How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. You can switch between the years. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
+            How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. The three buttons above it switch the year. Each area has a colour and a pattern, and the list below gives the names; the dots are towns. On narrow screens the map shows letters instead of names. A thick border and "new" mark what has changed since the map before. In 1810 Italy, Spain and the Duchy of Warsaw, in today's Poland, also depended on Napoleon. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -518,7 +518,6 @@ blocks:
                 - wien
                 - berlin
                 - austerlitz
-                - leipzig
                 - madrid
               satz:
                 de: "1810: Napoleons Kaiserreich, der Rheinbund und abhängige Staaten. Österreich und Preußen sind kleiner."
@@ -537,8 +536,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: "neu"
+              en: "new"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
@@ -659,33 +658,33 @@ blocks:
       - id: hoehe-napoleon
         type: multiple-choice
         text:
-          de: "Auf der Kurve steht der Staatsstreich von 1799 bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (gemäßigt) bis 5 (radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst."
-          en: 'On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from 1 (moderate) to 5 (radical). Which levels fit the Empire? Choose all you can justify.'
+          de: "Auf der Kurve steht „Napoleon übernimmt die Macht“ (1799) auf Stufe 2: reformfreudig. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von Stufe 1: gemäßigt bis Stufe 5: radikal. Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst."
+          en: 'On the curve "Napoleon takes power" (1799) stands at Level 2: reform-minded. In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the Empire? Choose all you can justify.'
         options:
           - text:
-              de: "Auf Stufe 1: gemäßigt"
-              en: "At level 1: moderate"
+              de: "Stufe 1: gemäßigt"
+              en: "Level 1: moderate"
             correct: true
             info:
               de: "Der Kaiser sorgt für Ordnung und beendet den Umbruch."
               en: "The emperor keeps order and ends the upheaval."
           - text:
-              de: "Auf Stufe 2: reformfreudig"
-              en: "At level 2: reform-minded"
+              de: "Stufe 2: reformfreudig"
+              en: "Level 2: reform-minded"
             correct: true
             info:
               de: "Er führt auch Neues ein, zum Beispiel das Gesetzbuch."
               en: "He also brings in new things, for example the law book."
           - text:
-              de: "Auf Stufe 4: hart"
-              en: "At level 4: harsh"
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
             correct: false
             info:
               de: "Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen."
               en: "The Reign of Terror is over. Napoleon is harsh mainly towards other countries, with wars."
           - text:
-              de: "Auf Stufe 5: radikal"
-              en: "At level 5: radical"
+              de: "Stufe 5: radikal"
+              en: "Level 5: radical"
             correct: false
             info:
               de: "Nein: Die Revolution wird beendet, nicht weitergetrieben."
@@ -739,9 +738,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder bei „gemäßigt“, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
+            Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder auf Stufe 1: gemäßigt, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
           en: |
-            How does the revolution end? The complete curve shows all events. At the end it is back at "moderate", because Napoleon created order. In return people had less say.
+            How does the revolution end? The complete curve shows all events. At the end it is back at Level 1: moderate, because Napoleon created order. In return people had less say.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
