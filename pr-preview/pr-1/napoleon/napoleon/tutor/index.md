@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,37 +47,55 @@ Wie Napoleon an die Macht kam, sich zum Kaiser krönte und große Teile Europas 
 
 **Leitfrage:** Hat Napoleon die Revolution vollendet oder beendet?
 
-Nach dem Terror regierte in Frankreich ein schwaches **Direktorium**. Ein junger General nutzte das aus: Napoleon Bonaparte. Das **Direktorium** war eine Regierung aus fünf Männern.
+Nach dem Ende der Schreckensherrschaft regierte in Frankreich das **Direktorium**. Das war eine Regierung aus fünf Männern. Sie war schwach und konnte die Unruhe im Land nicht beenden. Das nutzte ein junger General aus: Napoleon Bonaparte.
+
+Wann regierte Napoleon? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1799 bis 1815 mit Napoleons Machtübernahme 1799 und seiner Kaiserkrönung 1804. Davor liegt der Beginn der Revolution 1789.
+
+Wie verlief die Revolution bisher? Die Kurve zeigt, wie gemäßigt oder radikal jedes Ereignis war. Als Nächstes folgt 1799: Napoleon übernimmt die Macht.
 
 Interaktiv: Kurve der Revolution mit 7 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1); 1792 Sturz des Königs: hart (4); 1793 Schreckensherrschaft: radikal (5); 1794 Sturz Robespierres: entschlossen (3). Als Nächstes folgt: 1799 Napoleon übernimmt die Macht.
 
 ### Vom General zum Kaiser
 
-Napoleon wurde 1769 auf Korsika geboren. Er war Offizier und gewann als General viele Schlachten. Am 9. November 1799 stürzte er mit einem **Staatsstreich** das Direktorium und wurde **Erster Konsul**. Die Menschen waren der Unruhe müde. Bald hatte er alle Macht. 1802 ließ er sich zum Konsul auf Lebenszeit wählen. Das Schaubild zeigt seine Ordnung:
+**Aufstieg eines Generals.** Napoleon wurde 1769 auf der Insel Korsika geboren. Er wurde Offizier und gewann als General viele Schlachten. Dadurch wurde er berühmt, und die Armee stand hinter ihm.
+
+**Griff nach der Macht.** Am 9. November 1799 stürzte Napoleon das Direktorium durch einen **Staatsstreich**. Er setzte also die Regierung mit Gewalt ab. Viele Menschen waren der Unruhe müde und wünschten sich Ordnung. Auch deshalb konnte sich Napoleon durchsetzen.
+
+**Herrscher auf Lebenszeit.** Napoleon wurde **Erster Konsul**, also Chef der Regierung. Bald lag fast alle Macht bei ihm. Er wollte sie nicht mehr abgeben. Deshalb ließ er sich 1802 zum Konsul auf Lebenszeit wählen.
+
+Wer hatte unter Napoleon die Macht? Das Schaubild zeigt es für die Zeit, als er Kaiser war.
 
 Interaktiv: Schaubild von Napoleons Kaiserreich. Napoleon ernennt den Senat und die Präfekten. Die Bürger bestätigen Napoleon in Abstimmungen. Die Präfekten gehorchen Napoleon.
 
-Vergleiche mit 1791 und 1793: Wieder liegt die Macht bei einem Mann. Im Dezember 1804 krönte sich Napoleon in Paris zum **Kaiser der Franzosen**. Er behielt Teile der Revolution: gleiche Rechte vor dem Gesetz und ein Gesetzbuch, den **Code civil**. Frauen stellte dieses Gesetzbuch aber schlechter. Außerdem führte Napoleon 1802 die Sklaverei in den französischen Kolonien wieder ein.
+**Wieder ein Mann an der Spitze.** 1791 musste der König die Macht mit einer gewählten Versammlung teilen. 1793 herrschte ein kleiner Ausschuss mit Robespierre. Nun entschied fast allein Napoleon. Der Senat, eine Versammlung, und die Präfekten, seine Beamten in den Bezirken, hingen von ihm ab. Im Dezember 1804 krönte er sich in Paris zum **Kaiser der Franzosen**.
 
-Die Krönung 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Das Gemälde von 1804 siehst du im Original. Napoleon ließ es malen, um sich so zu zeigen. Es ist also ein Bild mit Absicht.
+**Was von der Revolution blieb.** Viele Menschen wollten die Gleichheit von 1789 nicht wieder verlieren. Napoleon behielt sie zum Teil. Er ließ ein Gesetzbuch schreiben, den **Code civil**. Danach hatten alle freien Männer in Frankreich die gleichen Rechte vor dem Gesetz, und das Eigentum war geschützt. Das war besonders dem Bürgertum wichtig.
+
+**Frauen.** Der Code civil stellte Frauen schlechter als Männer. Eine verheiratete Frau musste zum Beispiel ihrem Mann gehorchen. Ohne seine Erlaubnis durfte sie nichts verkaufen und keinen Vertrag schließen.
+
+**Sklaverei.** In den Kolonien, also in Gebieten in Übersee, die Frankreich beherrschte, führte Napoleon 1802 die Sklaverei wieder ein. Dort arbeiteten versklavte Menschen auf Zuckerplantagen, also großen Feldern. Der Zucker brachte Frankreich viel Geld, und die Besitzer wollten Arbeiter, die sie nicht bezahlen mussten. Die betroffenen Menschen verloren ihre Freiheit.
+
+**Abstimmen ohne freie Wahl.** Napoleon ließ die Männer abstimmen, zum Beispiel über sein Kaisertum. So konnte er sagen, seine Macht komme vom Volk. Frei war das aber nicht: Die Stimmen waren nicht geheim, jeder trug sich mit Namen ein. Außerdem ließ Napoleon die Zeitungen zensieren. Sie durften also nur drucken, was er erlaubte.
+
+**Zwei Krönungen.** Die Krönung von 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Die erste Abbildung zeigt Karl, die zweite Napoleon. Napoleon ließ sein Gemälde selbst malen, um sich als mächtigen Herrscher zu zeigen. Es ist also ein Bild mit Absicht.
 
 Bild: Eine mittelalterliche Buchmalerei: In einer Kirche setzt der Papst einem knienden Kaiser die Krone auf. Viele Geistliche und Ritter schauen zu. Bildunterschrift: Darstellung (Buchmalerei, Original): Die Krönung Karls des Großen im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, also lange danach. Kleidung und Kirche stammen aus der Zeit des Malers.
 
 Bild: Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte steht Napoleon und hält eine Krone über Josephine, die vor ihm kniet. Hinter ihm sitzt der Papst. Viele Gäste schauen zu. Bildunterschrift: Darstellung (Gemälde, Original): „Die Krönung Napoleons“ von Jacques-Louis David, 1805 bis 1807, Louvre. Napoleon krönt Josephine, die Kaiserkrone hatte er sich vorher selbst aufgesetzt.
 
-Der Unterschied: **800** setzte der Papst Karl die Krone auf. **1804** krönte sich Napoleon selbst, und der Papst sah zu.
+**Woher kommt die Macht?** Im Jahr **800** setzte der Papst Karl die Krone auf. Karl empfing sein Kaisertum also von der Kirche. **1804** setzte sich Napoleon die Krone selbst auf. Der Papst salbte ihn, also bestrich ihn mit geweihtem Öl, krönte ihn aber nicht. So zeigte Napoleon: Meine Macht kommt nicht von der Kirche.
 
-Was heißt das? 800 bekam Karl seine Macht vom Papst. 1804 zeigte Napoleon: Meine Macht kommt von mir und vom Volk, nicht von der Kirche.
+**Kriege in Europa.** Als Kaiser führte Napoleon viele Kriege, vor allem, weil er seine Macht ausdehnen wollte. Manchmal begannen auch seine Gegner den Krieg. 1805 besiegte er bei Austerlitz Österreich und Russland, danach Preußen. Bis 1810 beherrschte er große Teile Europas. Manche Länder gehörten nun zu Frankreich. Andere blieben Staaten, mussten aber tun, was Napoleon verlangte. In Spanien setzte er seinen Bruder Joseph als König ein.
 
-Als Kaiser führte Napoleon viele Kriege. Er besiegte Österreich und Russland 1805 bei Austerlitz, danach Preußen. Bis 1810 stand fast ganz Europa unter seiner Herrschaft, entweder als Teil Frankreichs oder als abhängiger Staat. Auf der Karte kannst du zwischen den Jahren umschalten.
+Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Du kannst zwischen den Jahren umschalten. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
 
 Interaktiv: Karte von Europa in drei Ständen. 1789 stehen Frankreich und das Heilige Römische Reich nebeneinander. 1799 ist Frankreich größer und von abhängigen Republiken umgeben. 1810 reicht Napoleons Einfluss von Spanien bis Polen: Kaiserreich, Rheinbund, abhängige Staaten.
 
-- **Staatsstreich**: Wenn Mächtige im Staat die Regierung heimlich oder mit Gewalt absetzen.
+- **Staatsstreich**: Wenn eine Gruppe im Staat die Regierung heimlich oder mit Gewalt absetzt.
 
-- **Code civil**: Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz, Schutz des Eigentums. Es wurde ein Vorbild in Europa.
+- **Code civil**: Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz für alle freien Männer, Schutz des Eigentums. Es wurde ein Vorbild in Europa.
 
 - **Direktorium**: Die schwache Regierung aus fünf Männern in Frankreich von 1795 bis 1799.
 
@@ -93,55 +113,58 @@ Interaktiv: Karte von Europa in drei Ständen. 1789 stehen Frankreich und das He
 
 ### Die Kurve ist komplett
 
+Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder bei „gemäßigt“, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
+
 Interaktiv: Kurve der Revolution mit 9 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1); 1792 Sturz des Königs: hart (4); 1793 Schreckensherrschaft: radikal (5); 1794 Sturz Robespierres: entschlossen (3); 1799 Napoleon übernimmt die Macht: reformfreudig (2); 1804 Kaiser Napoleon: gemäßigt (1).
 
 ### Aufgabe kroenung-vergleich
 
-- Aufgabe: 800 setzt der Papst Karl dem Großen die Krone auf. 1804 setzt Napoleon sich selbst die Krone auf. Was sagt der Unterschied über die Quelle der Macht?
+- Aufgabe: Im Jahr 800 setzte der Papst Karl dem Großen die Krone auf. 1804 war bei Napoleons Krönung wieder ein Papst dabei. Wer setzte Napoleon die Krone auf, und was zeigte das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Karl bekam seine Macht durch die Kirche, Napoleon wollte sie aus eigener Kraft und vom Volk haben. – Er krönte sich selbst, der Papst sah zu.
-  - ✗ Napoleon hatte weniger Macht als Karl und brauchte darum keine Kirche. – Es ging um das Zeichen, nicht um das Maß der Macht.
-  - ✗ Der Papst war 1804 mächtiger als 800 und erlaubte es Napoleon. – Der Papst sah nur zu.
-  - ✗ Beide wurden vom Volk gekrönt, nur an verschiedenen Orten. – 800 krönte der Papst in Rom.
-- Lösung: Karl bekam seine Macht durch die Kirche, Napoleon wollte sie aus eigener Kraft und vom Volk haben.
-- Erklärung: Eine Krönung ist ein Zeichen. Wer krönt, zeigt, woher die Macht kommt.
+  - ✗ Der Papst: Napoleons Macht sollte wie bei Karl von der Kirche kommen. – Der Papst salbte Napoleon nur, er krönte ihn nicht.
+  - ✓ Napoleon selbst: Seine Macht sollte nicht von der Kirche abhängen. – Er setzte sich die Krone selbst auf.
+  - ✗ Napoleon selbst: Er wollte die Kirche in Frankreich ganz abschaffen. – Er schaffte die Kirche nicht ab. Der Papst salbte ihn sogar.
+  - ✗ Ein Abgeordneter: Eine gewählte Versammlung sollte über Napoleon stehen. – Napoleon ließ niemanden über sich stehen.
+- Lösung: Napoleon selbst: Seine Macht sollte nicht von der Kirche abhängen.
+- Erklärung: Eine Krönung ist ein Zeichen. Wer die Krone aufsetzt, zeigt, woher die Macht kommt.
 - Link: [../?via=tutor#kroenung-vergleich](../?via=tutor#kroenung-vergleich)
 
 ### Aufgabe karte-dazu
 
-- Aufgabe: Auf der Karte siehst du die Ansichten 1799 und 1810. Was kam zwischen 1799 und 1810 neu hinzu? Wähle alle.
+- Aufgabe: Was veränderte sich durch Napoleon in Europa zwischen 1799 und 1810? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Rheinbund – Er entstand 1806 mit Napoleons Hilfe.
-  - ✓ Ein Königreich Spanien unter Napoleons Bruder – Napoleon setzte seinen Bruder Joseph als König von Spanien ein.
-  - ✗ Die Republik Frankreich ohne König – Die Republik gab es schon 1799. 1804 wurde sie zum Kaiserreich.
-- Lösung: Der Rheinbund; Ein Königreich Spanien unter Napoleons Bruder
-- Erklärung: Napoleon vergrößerte seinen Einfluss durch Eroberung und durch abhängige Staaten.
+  - ✓ Deutsche Fürsten bildeten unter seinem Schutz den Rheinbund. – Diese Fürsten standen auf Napoleons Seite.
+  - ✗ Österreich und Preußen wurden größer und mächtiger als vorher. – Napoleon besiegte beide. Sie wurden kleiner.
+  - ✓ In Spanien wurde Napoleons Bruder Joseph als König eingesetzt. – So bestimmte Napoleon auch über Spanien.
+  - ✗ Alle Länder Europas wurden zu Republiken ohne Könige. – Frankreich selbst wurde 1804 zum Kaiserreich.
+- Lösung: Deutsche Fürsten bildeten unter seinem Schutz den Rheinbund.; In Spanien wurde Napoleons Bruder Joseph als König eingesetzt.
+- Erklärung: Napoleon vergrößerte seine Macht durch Kriege und durch abhängige Staaten.
 - Link: [../?via=tutor#karte-dazu](../?via=tutor#karte-dazu)
 
 ### Aufgabe hoehe-napoleon
 
-- Aufgabe: Auf der Kurve steht 1799 der Staatsstreich bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (sehr ruhig) bis 5 (sehr radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
+- Aufgabe: Auf der Kurve steht der Staatsstreich von 1799 bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (gemäßigt) bis 5 (radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Stufe 1: gemäßigt – Ein Kaiser ordnet und beendet den Umbruch.
-  - ✓ Stufe 2: reformfreudig – Er führt noch Neuerungen ein, etwa das Gesetzbuch.
-  - ✗ Stufe 4: hart – Der Terror ist vorbei. Härte zeigt sich nach außen in Kriegen.
-  - ✗ Stufe 5: radikal – Nein: Die Revolution wird beendet, nicht weitergetrieben.
-- Lösung: Stufe 1: gemäßigt; Stufe 2: reformfreudig
-- Erklärung: Die Kurve endet unten: Nach dem Terror kehrt die Herrschaft eines Einzelnen zurück.
+  - ✓ Auf Stufe 1: gemäßigt – Der Kaiser sorgt für Ordnung und beendet den Umbruch.
+  - ✓ Auf Stufe 2: reformfreudig – Er führt auch Neues ein, zum Beispiel das Gesetzbuch.
+  - ✗ Auf Stufe 4: hart – Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen.
+  - ✗ Auf Stufe 5: radikal – Nein: Die Revolution wird beendet, nicht weitergetrieben.
+- Lösung: Auf Stufe 1: gemäßigt; Auf Stufe 2: reformfreudig
+- Erklärung: Die Kurve endet unten: Nach der Schreckensherrschaft herrscht wieder ein einzelner Mann.
 - Link: [../?via=tutor#hoehe-napoleon](../?via=tutor#hoehe-napoleon)
 
 ### Aufgabe urteil-napoleon
 
-- Aufgabe: Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort ist am besten begründet?
+- Aufgabe: Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort stützt sich auf richtige Belege?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beides: Er sicherte die Gleichheit vor dem Gesetz, beendete aber die Mitbestimmung. – Das nennt Belege auf beiden Seiten: Code civil und Kaisertum.
-  - ✗ Er vollendete sie, denn er schützte die Freiheit der Presse und der Wahl. – Das stimmt nicht: Wahlen und Presse waren gelenkt oder eingeschränkt.
-  - ✗ Er beendete sie, denn er schaffte alle Gesetze der Revolution wieder ab. – Er behielt viele Gesetze und gab sogar ein neues Gesetzbuch.
-  - ✗ Er vollendete sie, denn er wurde mächtig und beendete die Unruhen. – Macht und Ruhe sagen nichts über die Ziele Freiheit und Gleichheit.
-- Lösung: Beides: Er sicherte die Gleichheit vor dem Gesetz, beendete aber die Mitbestimmung.
+  - ✗ Beides: Er ließ die Presse frei, aber er schaffte die Gleichheit ab. – Es war umgekehrt: Die Presse wurde zensiert, gleiche Rechte für freie Männer blieben.
+  - ✗ Vollendet: Er gab Frauen und Versklavten dieselben Rechte wie Männern. – Frauen wurden benachteiligt, und die Sklaverei kehrte zurück.
+  - ✓ Beides: Er sicherte gleiche Rechte, aber freie Wahlen gab es nicht. – Code civil und gelenkte Abstimmungen belegen beide Seiten.
+  - ✗ Beendet: Er gab Adel und Klerus alle alten Vorrechte zurück. – Vor dem Gesetz blieben freie Männer gleich.
+- Lösung: Beides: Er sicherte gleiche Rechte, aber freie Wahlen gab es nicht.
 - Erklärung: Eine gute Antwort wägt ab: Was blieb, was ging verloren?
 - Link: [../?via=tutor#urteil-napoleon](../?via=tutor#urteil-napoleon)

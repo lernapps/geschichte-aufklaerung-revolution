@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,32 +45,42 @@ Warum sich die Kolonien von England lösten und was die Unabhängigkeitserkläru
 
 ### Ein Satz, der die Welt veränderte
 
-Dreizehn Kolonien an der Ostküste Nordamerikas gehörten zum englischen Königreich. 1776 erklärten sie sich für unabhängig. Hier ein Satz aus ihrer Erklärung:
+An der Ostküste Nordamerikas lagen dreizehn Kolonien. Kolonien sind Gebiete in Übersee, die ein fremder Staat regiert. Diese dreizehn gehörten zum englischen Königreich. 1776 erklärten sie sich für unabhängig: Sie wollten nicht länger von England regiert werden. Hier ein Satz aus ihrer Erklärung:
 
 > Wir halten diese Wahrheiten für selbstverständlich: dass alle Menschen gleich geschaffen sind und dass sie unveräußerliche Rechte haben, darunter Leben, Freiheit und das Streben nach Glück.
 >
 > – Thomas Jefferson und andere, Unabhängigkeitserklärung der Vereinigten Staaten, 4. Juli 1776
 
+„Unveräußerlich“ heißt: Niemand kann einem Menschen diese Rechte wegnehmen, und er kann sie auch nicht abgeben. Der Satz wirkte weit über Amerika hinaus: Auch in Frankreich beriefen sich Menschen später auf solche Rechte.
+
+Wer schrieb die Erklärung, für wen und warum? Das zeigt das Quellenkärtchen.
+
 Quellenkärtchen zur Unabhängigkeitserklärung:
 - Frage | Antwort
 - Was? | Ein Satz aus der Erklärung der Kolonien
-- Wer? | Thomas Jefferson schrieb den Text, ein Ausschuss und der Kongress änderten ihn
+- Wer? | Thomas Jefferson schrieb den Text. Ein Ausschuss und der Kongress, die Versammlung der Kolonien, änderten ihn.
 - Wann? | 4. Juli 1776
 - Für wen? | Für den englischen König, die Kolonisten und die Welt
-- Warum? | Sie wollten ihren Krieg gegen England rechtfertigen.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben, um zu überzeugen
+- Warum? | Die Kolonisten führten Krieg gegen England und wollten zeigen, dass sie das Recht dazu hatten.
+- Überrest oder Tradition? | Tradition: Der Text sollte andere überzeugen. Ein „Überrest“, etwa ein Einkaufszettel, will das nicht.
 
 ### Vom Streit um Steuern zum Krieg
 
-**Warum lösten sich die Kolonien von England?** England hatte nach einem großen Krieg hohe Schulden. Es verlangte neue Steuern von den Kolonisten, zum Beispiel auf Papier und Tee. Die Kolonisten durften aber im Parlament in London nicht mitbestimmen. Sie riefen: „Keine Steuern ohne Vertretung!“ 1773 warfen Kolonisten in Boston Tee ins Hafenbecken, die **Boston Tea Party**. England reagierte hart. 1775 begann der Krieg.
+**Warum wollte England mehr Geld?** England hatte nach einem großen Krieg hohe Schulden. Deshalb verlangte es neue Steuern von den Kolonisten, den Menschen in den Kolonien, zum Beispiel auf Papier und Tee.
 
-Die Kolonisten beriefen sich auf die **Aufklärung**: Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. 1776 erklärten sie sich unabhängig. Frankreich half ihnen im Krieg. 1783 erkannte England die **Vereinigten Staaten von Amerika** an.
+**Warum wehrten sich die Kolonisten?** Sie durften im Parlament in London nicht mitbestimmen. Trotzdem sollten sie zahlen, was dieses Parlament beschloss. Deshalb riefen sie: „Keine Steuern ohne Vertretung!“
 
-Die Verfassung von 1787 setzte Montesquieus Idee um: Der **Kongress** macht die Gesetze, der **Präsident** führt sie aus, und ein **Oberstes Gericht** wacht über das Recht.
+**Wie wurde daraus Krieg?** 1773 warfen Kolonisten in Boston aus Protest Tee ins Hafenbecken. Das ist die **Boston Tea Party**. England wollte zeigen, wer in den Kolonien bestimmt: Es sperrte den Hafen von Boston und schickte mehr Soldaten. England forderte Gehorsam und Geld für den Tee. Die Kolonisten forderten: Wer zahlen soll, muss mitbestimmen. Keine Seite gab nach, und 1775 begann der Krieg.
 
-Aber „alle Menschen“ galt damals nicht für alle. Sklavinnen und Sklaven blieben unfrei, Frauen und die Ureinwohner waren ohne Rechte. Das gehört zur ganzen Geschichte dazu.
+**Womit begründeten die Kolonisten die Trennung?** Mit den Ideen der **Aufklärung**: Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. Weil England ohne ihre Zustimmung über sie bestimmte, erklärten sie sich 1776 unabhängig.
 
-- **Unabhängigkeitserklärung**: Der Text von 1776, in dem sich die 13 Kolonien von England lossagten und Rechte aller Menschen nannten.
+**Wie ging der Krieg aus?** Frankreich half den Kolonisten, denn es wollte seinen alten Gegner England schwächen. 1783 erkannte England die **Vereinigten Staaten von Amerika** an.
+
+**Wie wurde der neue Staat regiert?** 1787 gaben sich die Vereinigten Staaten eine Verfassung. Das sind die obersten Regeln eines Staates. Sie folgte Montesquieus Idee, damit niemand zu mächtig wird: Der **Kongress**, das Parlament der USA, macht die Gesetze. Der **Präsident** führt sie aus. Ein **Oberstes Gericht** wacht über das Recht.
+
+Aber die Rechte für „alle Menschen“ galten damals nicht für alle. Die meisten versklavten Menschen blieben unfrei, vor allem im Süden. Dort verdienten viele Weiße an ihrer Arbeit und wollten darauf nicht verzichten. Auch Frauen und die Ureinwohner bekamen nicht die gleichen Rechte. Das gehört zur ganzen Geschichte dazu.
+
+- **Unabhängigkeitserklärung**: Der Text von 1776, in dem die 13 Kolonien erklärten, dass sie nicht mehr zu England gehören. Er nennt auch Rechte aller Menschen.
 
 - **Kolonie**: Ein Gebiet in Übersee, das zu einem fremden Staat gehört und von ihm regiert wird.
 
@@ -88,25 +100,27 @@ Am Anfang stand die **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die 
 
 - Aufgabe `belege-kapitel-1` (unten)
 
+- Aufgabe `offen-kolonisten` (unten)
+
 ### Aufgabe amerika-reihenfolge
 
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge. Das früheste kommt zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. England verlangt neue Steuern von den Kolonien, 2. Die Boston Tea Party, 3. Die Unabhängigkeitserklärung, 4. England erkennt die Vereinigten Staaten an, 5. Die Verfassung der Vereinigten Staaten
-- Erklärung: Steuern ab 1765, Tea Party 1773, Erklärung 1776, Frieden 1783, Verfassung 1787.
+- Erklärung: Zuerst kamen die neuen Steuern (ab 1765), dann aus Protest die Tea Party (1773). Im Krieg folgte die Erklärung (1776). Am Ende erkannte England die neuen Staaten an (1783), und diese gaben sich eine Verfassung (1787).
 - Link: [../?via=tutor#amerika-reihenfolge](../?via=tutor#amerika-reihenfolge)
 
 ### Aufgabe amerika-gruende
 
-- Aufgabe: Ein Kolonist schreibt 1775: „Wir zahlen die Steuern, aber in London entscheiden andere über uns.“ Welche Gründe für den Streit lassen sich daraus ableiten? Wähle alle.
+- Aufgabe: Was trieb die Kolonisten in den Streit und schließlich in den Krieg mit England? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Kolonisten hatten im Parlament in London keine Vertreter. – Das meint der Ruf „Keine Steuern ohne Vertretung“.
-  - ✓ Die Steuern wurden ohne ihre Zustimmung festgelegt. – Nach aufklärerischer Idee braucht Herrschaft die Zustimmung der Beherrschten.
-  - ✗ Die Kolonisten wollten keine Steuern zahlen, weil sie arm waren. – Es ging um das Mitbestimmen, nicht um Armut.
-  - ✗ Die Kolonisten wollten wieder unter die Herrschaft des Königs Frankreichs. – Sie wollten selbst regieren.
-- Lösung: Die Kolonisten hatten im Parlament in London keine Vertreter.; Die Steuern wurden ohne ihre Zustimmung festgelegt.
-- Erklärung: Der Streit ging um Mitbestimmung und Zustimmung, nicht nur um Geld.
+  - ✓ Sie sollten Steuern zahlen, bei denen sie nicht mitbestimmen durften. – Genau das meint der Ruf „Keine Steuern ohne Vertretung“.
+  - ✗ Sie wollten überhaupt keine Steuern mehr zahlen, an keine Regierung. – Es ging nicht gegen jede Steuer, sondern gegen Steuern ohne Mitbestimmung.
+  - ✗ Sie durften das Londoner Parlament wählen, wurden dort aber überstimmt. – Die Kolonisten hatten im Londoner Parlament gar keine Vertreter.
+  - ✓ England antwortete auf ihren Protest mit Härte, statt nachzugeben. – Nach der Boston Tea Party sperrte England den Hafen und schickte Soldaten.
+- Lösung: Sie sollten Steuern zahlen, bei denen sie nicht mitbestimmen durften.; England antwortete auf ihren Protest mit Härte, statt nachzugeben.
+- Erklärung: Es ging nicht nur um Geld. Die Kolonisten wollten mitbestimmen, bevor sie zahlen mussten.
 - Link: [../?via=tutor#amerika-gruende](../?via=tutor#amerika-gruende)
 
 ### Aufgabe urteil-kapitel-1
@@ -114,12 +128,12 @@ Am Anfang stand die **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die 
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil sie alle Menschen für frei und gleich hielten, wollten sie Macht begrenzen und teilen. – Hier stehen Idee (Menschenrechte) und Folge (Gewaltenteilung) zusammen.
-  - ✗ Weil Könige oft Kriege führten, wollten sie Frieden zwischen Staaten. – Das kommt vor, ist aber nicht der Kern ihrer Begründung.
-  - ✗ Weil sie selbst regieren wollten, kritisierten sie die Könige. – Die Denker begründeten mit Vernunft und Rechten, nicht mit Machtgier.
-  - ✗ Weil die Kirche es verlangte, begrenzten sie die Macht der Könige. – Viele Aufklärer kritisierten auch die Kirche.
-- Lösung: Weil sie alle Menschen für frei und gleich hielten, wollten sie Macht begrenzen und teilen.
-- Erklärung: Die Aufklärung begründete Begrenzung der Macht mit Freiheit, Gleichheit und Vernunft.
+  - ✗ Sie hielten Könige für unnötig und wollten gar keine Regierung mehr. – Die Aufklärer wollten die Macht begrenzen, nicht jede Regierung abschaffen.
+  - ✓ Sie hielten alle Menschen für frei und gleich und wollten Macht teilen. – Diese Antwort nennt den Grund (alle sind frei und gleich) und das Ziel (Macht teilen).
+  - ✗ Sie hielten nur Gelehrte für klug und wollten, dass diese allein regieren. – Nach der Aufklärung hat jeder Mensch Vernunft, nicht nur Gelehrte.
+  - ✗ Sie hielten Könige für zu schwach und wollten ihnen mehr Macht geben. – Das Gegenteil: Die Denker sahen die Gefahr in zu viel Macht.
+- Lösung: Sie hielten alle Menschen für frei und gleich und wollten Macht teilen.
+- Erklärung: Die Aufklärer sagten, dass alle Menschen frei und gleich sind und Vernunft haben. Deshalb sollte kein Herrscher unbegrenzte Macht haben.
 - Link: [../?via=tutor#urteil-kapitel-1](../?via=tutor#urteil-kapitel-1)
 
 ### Aufgabe belege-kapitel-1
@@ -127,10 +141,23 @@ Am Anfang stand die **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die 
 - Aufgabe: Welche Belege stützen die Antwort „Die Aufklärer wollten die Macht begrenzen“? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Montesquieu: Die Macht soll der Macht Grenzen setzen. – Das sagt es fast wörtlich.
-  - ✓ Die amerikanische Verfassung teilt die Macht in drei Gewalten. – Hier wurde die Idee umgesetzt.
-  - ✗ Kant: Habe Mut, dich deines eigenen Verstandes zu bedienen. – Das fordert Selbstdenken. Es sagt nicht unmittelbar, dass Macht begrenzt werden soll.
-  - ✗ Der englische König erhöhte 1765 die Steuern in den Kolonien. – Das ist ein Anlass des Streits, kein Beleg für einen Gedanken der Aufklärer.
-- Lösung: Montesquieu: Die Macht soll der Macht Grenzen setzen.; Die amerikanische Verfassung teilt die Macht in drei Gewalten.
-- Erklärung: Belege müssen zur Aussage passen: Hier Aussagen über Macht und Verfassung.
+  - ✗ Englands Parlament beschloss neue Steuern für die Kolonien in Amerika. – Die Steuern lösten den Streit in Amerika aus. Sie zeigen aber nicht, was die Aufklärer dachten.
+  - ✓ Montesquieu schrieb, dass eine Macht der anderen Grenzen setzen muss. – Grenzen für die Macht: Genau davon spricht Montesquieu.
+  - ✓ Die Verfassung der USA verteilte die Macht auf drei getrennte Stellen. – Hier wurde die Idee wirklich angewendet, damit niemand zu mächtig wird.
+  - ✗ Kant forderte die Menschen auf, mutig selbst über alles nachzudenken. – Das fordert Selbstdenken. Es sagt nicht unmittelbar, dass Macht begrenzt werden soll.
+- Lösung: Montesquieu schrieb, dass eine Macht der anderen Grenzen setzen muss.; Die Verfassung der USA verteilte die Macht auf drei getrennte Stellen.
+- Erklärung: Ein Beleg muss zur Behauptung passen. Hier braucht man etwas, das zeigt: Die Macht sollte Grenzen bekommen.
 - Link: [../?via=tutor#belege-kapitel-1](../?via=tutor#belege-kapitel-1)
+
+### Aufgabe offen-kolonisten
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Kolonisten in Amerika vor dem Krieg war und was die Menschen dazu brachte, sich von England für unabhängig zu erklären.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich beschreibe die Lage. England hatte Schulden und verlangte neue Steuern von den Kolonien. Quelle: [/aufklaerung/amerika/#erklaerung](../../../aufklaerung/amerika/#erklaerung)
+  - P2 (Inhalt) Ich erkläre, dass die Kolonisten im Parlament in London nicht mitbestimmen durften. Quelle: [/aufklaerung/amerika/#erklaerung](../../../aufklaerung/amerika/#erklaerung)
+  - P3 (Inhalt) Ich erzähle, dass der Streit nach der Boston Tea Party schärfer wurde und zum Krieg führte. Quelle: [/aufklaerung/amerika/#erklaerung](../../../aufklaerung/amerika/#erklaerung)
+  - P4 (Inhalt) Ich nenne die Idee der Aufklärung, dass eine Regierung die Zustimmung des Volkes braucht. Quelle: [/aufklaerung/amerika/#erklaerung](../../../aufklaerung/amerika/#erklaerung)
+- Musterantwort: England hatte nach einem großen Krieg Schulden und verlangte deshalb neue Steuern von den Kolonien. Die Kolonisten durften aber im Parlament in London nicht mitbestimmen. Das fanden sie ungerecht. Nach der Boston Tea Party reagierte England hart, und es kam zum Krieg. Die Kolonisten beriefen sich auf die Aufklärung. Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. Weil England ohne ihre Zustimmung über sie bestimmte, erklärten sie sich 1776 unabhängig.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#offen-kolonisten](../?via=tutor#offen-kolonisten)

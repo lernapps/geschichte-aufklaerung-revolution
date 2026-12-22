@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,19 +47,31 @@ Why the revolution came in France in 1789: causes and trigger.
 
 **Key question:** Why did unhappiness in France turn into a revolution, and who gained from it?
 
-At the end of this chapter you answer it with reasons. First the time: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV.
+At the end of this chapter you answer it with reasons.
+
+When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV. At that time King Louis XVI rules France.
 
 Interactive: Timeline: the revolution begins in 1789. Before it come absolutism (about 1661) and the Enlightenment (about 1748).
 
 ### Three estates and a cartoon
 
-In 1789 France was divided into three **estates**. The **First Estate** was the clergy, the **Second Estate** the nobility. The **Third Estate** was everyone else: townspeople, craftspeople, farmers, almost all people in the country. The first two estates paid hardly any taxes and had privileges. The Third Estate paid almost everything and had hardly any say.
+In 1789 France was still divided into three **estates**. Your estate decided which rights you had.
 
-Picture: A pyramid of three layers. At the top is 1 the First Estate, the clergy. In the middle is 2 the Second Estate, the nobility. At the bottom is 3 the Third Estate, everyone else: townspeople, craftspeople and farmers. At the top are few people, at the bottom almost everyone. Caption: France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Representation (own drawing). Labels: ▲ A few people, 1 First Estate: clergy, 2 Second Estate: nobility, 3 Third Estate: everyone else, ▼ Almost everyone
+The **First Estate** was the **clergy**, the people who worked for the church. The **Second Estate** was the **nobility**. Both had **privileges**: rights that others did not have. For example, they paid hardly any taxes. They wanted to keep these privileges.
 
-In 1789 cartoons spread. This one shows a woman of the Third Estate with a child and a spindle. She carries a nobleman and a nun on her back. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). The picture is an original of the year 1789.
+The **Third Estate** was everyone else, almost all people in the country. It included the **middle class**, for example merchants and craftspeople in the towns, and the **farmers**. They paid almost all the taxes and still had hardly any say. That is why many were unhappy.
+
+How many people belonged to each estate? The pyramid shows it.
+
+Picture: A pyramid of three layers. At the top is 1 the First Estate, the clergy. In the middle is 2 the Second Estate, the nobility. At the bottom is 3 the Third Estate, everyone else: townspeople, craftspeople and farmers. At the top are few people, at the bottom almost everyone. Caption: France before 1789 as a pyramid. The higher the layer, the fewer people and the more privileges. Own drawing. Labels: ▲ A few people, 1 First Estate: clergy, 2 Second Estate: nobility, 3 Third Estate: everyone else, ▼ Almost everyone
+
+How did people see the estates then? In 1789 **cartoons** spread, that is, drawings that exaggerate on purpose.
+
+This one shows a woman of the Third Estate with a child and a spindle (a tool for spinning thread). She carries a nobleman and a nun on her back. The nun stands for the clergy. The caption reads "Vive le Roi, Vive la Nation" ("Long live the king, long live the nation"). In 1789 many still hoped that the king would change the unfair burdens. The **nation** means all the people of a country together. The picture is an original of the year 1789.
 
 Picture: A coloured engraving: a woman with a straw hat, a child in her arm and a spindle carries a man in a blue coat on her back. Next to her stands a nun in a black habit. Caption: Original: French cartoon "Vive le Roi, Vive la Nation", 1789, artist unknown. The Third Estate carries nobility and clergy.
+
+Who drew the picture, when and why? The source card answers this.
 
 Source card for the cartoon:
 - Question | Answer
@@ -68,12 +82,14 @@ Source card for the cartoon:
 - Why? | It wanted to show: the Third Estate carries the burden of the others.
 - Unintentional or intentional? | Intentional: drawn on purpose to convince
 
-But the estate was not the only reason. Historians tell **causes** (they last a long time) apart from the **trigger** (it sets things off).
+The estates alone do not yet explain the revolution. Historians tell **causes** (they last a long time) apart from the **trigger** (it sets the event off).
 
-- **Causes:** The state had large debts, also from wars and the royal court. Taxes were spread unfairly. The ideas of the Enlightenment said: all people are free and equal.
-- **Trigger:** After a bad harvest in 1788, the price of bread rose sharply. In May 1789 the king called the **Estates-General**, the representatives of the three estates, to settle the money.
+- **Causes:** The state had large debts because wars and the king's court cost a lot. Taxes were spread unfairly. Then came the ideas of the Enlightenment: all people are free and equal. So the order of estates seemed unfair to many.
+- **Trigger:** After the bad harvest of 1788 the price of bread rose sharply. Many people went hungry. At the same time King Louis XVI urgently needed money. For new taxes he wanted the estates to agree. So in May 1789 he called the **Estates-General**, the representatives of the three estates.
 
 - **Estates**: Groups into which people were divided by birth: clergy, nobility and everyone else.
+
+- **Privileges**: Rights that only one group has, for example the nobility, and others do not.
 
 - **Estates-General**: The assembly of representatives of the three estates in France. In 1789 it met for the first time since 1614.
 
@@ -92,8 +108,8 @@ But the estate was not the only reason. Historians tell **causes** (they last a 
 - Task: What was the trigger of the revolution of 1789, the thing that set it off suddenly?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The price of bread rose sharply after the bad harvest. – This hit many people suddenly and made them angry.
   - ✗ Taxes were spread unfairly between the estates. – That had lasted a long time and is a cause.
+  - ✓ The price of bread rose sharply after the bad harvest. – This hit many people suddenly and made them angry.
   - ✗ The ideas of the Enlightenment had spread in the country. – That too worked over years. It is a cause.
   - ✗ The state had run up large debts through wars. – The debts grew over years and are a cause.
 - Solution: The price of bread rose sharply after the bad harvest.
@@ -102,14 +118,14 @@ But the estate was not the only reason. Historians tell **causes** (they last a 
 
 ### Exercise karikatur-sinn
 
-- Task: The cartoon shows a farmer carrying a clergyman and a nobleman. What does it say about taxes before 1789?
+- Task: In this cartoon of 1789 the woman stands for the Third Estate. The two other people stand for nobility and clergy. What does the picture want to say?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Third Estate paid the taxes, and the two other estates lived off them. – That is the criticism of the picture: unequal burdens.
-  - ✗ All three estates bore the taxes in equal parts. – Exactly this is what the picture does not show: the farmer carries alone.
-  - ✗ The clergy paid more than the nobles. – The picture shows both on the farmer's back.
-  - ✗ The farmers paid nothing because they were poor. – They paid a lot; that is the anger.
-- Solution: The Third Estate paid the taxes, and the two other estates lived off them.
+  - ✗ The three estates share the burden in equal parts. – Look closely: only one person carries.
+  - ✗ Nobility and clergy take good care of the poor Third Estate. – In the picture nobody helps the woman.
+  - ✗ The Third Estate is glad to help the others of its own accord. – The picture criticises the burden. It is not voluntary.
+  - ✓ The Third Estate carries the burden for the other two. – That is the criticism of the picture: unequal burdens.
+- Solution: The Third Estate carries the burden for the other two.
 - Explanation: A cartoon exaggerates on purpose to convince. It is intentional, not a neutral report.
 - Link: [../?via=tutor#karikatur-sinn](../?via=tutor#karikatur-sinn)
 
@@ -118,10 +134,10 @@ But the estate was not the only reason. Historians tell **causes** (they last a 
 - Task: A classmate says: "The revolution happened only because bread was expensive." Which reply is best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ That was the trigger. Without the older causes it would have set off nothing. – This is how you separate trigger and causes.
-  - ✗ True, because hunger alone quickly turns people into revolutionaries. – Hunger was common without a revolution following.
-  - ✗ Wrong, because the price of bread played no role at all in the revolution. – The price of bread was the trigger.
-  - ✗ True, because the king alone had made bread dear on purpose. – The bad harvest was the reason for the price.
-- Solution: That was the trigger. Without the older causes it would have set off nothing.
+  - ✗ Yes, dear bread was the only reason, because everyone was hungry. – There were also reasons that had existed for a long time.
+  - ✗ No, the debts set it off, the bread did not. – The debts grew over years. The price of bread set it off.
+  - ✓ Dear bread set it off, but the reasons were much older. – This is how you separate trigger and causes.
+  - ✗ No, only the Enlightenment counts; bread played no part. – The high price of bread was the trigger.
+- Solution: Dear bread set it off, but the reasons were much older.
 - Explanation: A trigger sets off, but causes prepare over a long time.
 - Link: [../?via=tutor#ursachen-tf](../?via=tutor#ursachen-tf)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,32 +45,44 @@ What the declaration of 1789 promised, for whom it held, and what the Basic Law 
 
 ### A promise
 
-On 26 August 1789 the National Assembly passed the **Declaration of the Rights of Man and of the Citizen**. It is a short text with 17 articles. Here is the first:
+After the storming of the Bastille many farmers in the countryside also attacked the houses of their lords. They burned lists of their dues, that is, of the payments to the **lord** who owned the land.
+
+To restore calm, the National Assembly abolished the privileges in August 1789. Nobles and clergy joined in: many feared the violence, some found the old order unfair themselves. Then the Assembly wanted to write down which rights every person has.
+
+So on 26 August 1789 it passed the **Declaration of the Rights of Man and of the Citizen**. It is a short text with 17 articles, that is, sections. Here is the first:
 
 > Men are born and remain free and equal in rights. Social distinctions may only be founded on the common good.
 >
 > – Nationalversammlung, Declaration of the Rights of Man and of the Citizen, article 1, 26 August 1789
 
+In simple words: all people have the same rights; "men" here is meant to mean all people. Differences between them, for example an office with more respect, are only allowed if they are useful for everyone.
+
+Who wrote this article, for whom and why? The source card answers this.
+
 Source card for article 1:
 - Question | Answer
 - What? | An article of a declaration
-- Who? | The National Assembly, almost only men from the Third Estate, nobility and clergy
+- Who? | The National Assembly: only men, from the Third Estate, nobility and clergy
 - When? | 26 August 1789
 - For whom? | For all France and for the world
 - Why? | They wanted to end the old order of privileges.
 - Unintentional or intentional? | Intentional: written on purpose to fix rights
 
-Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3). Next comes: 1789 Declaration of Rights.
+Four invented characters go with you: Armand de Valcourt, a nobleman (sign A, as in aristocrat), Étienne Lenoir, a townsman from Paris (P, as in Paris), Marie Thibault, a market woman (M, as in Marie), and Jacques Moreau, a farmer (F, as in farmer).
+
+How radical do they want the revolution to be? The curve shows it.
+
+Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined. Next comes: 1789 Declaration of Rights.
 
 ### For whom did it hold?
 
-The text names as natural rights **freedom, property, security** and **resistance to oppression**. It also says: power comes from the nation, not from the king. And: the law should be the same for all.
+**What the declaration promises.** It names rights that every person has by nature: **freedom, property, security** and **resistance to oppression**. Power now comes from the **nation**, that is, from all the people of the country, not from the king. And the law should be the same for all.
 
-But "man" and "citizen" meant mostly men in 1789. Women were not allowed to vote. Olympe de Gouges therefore wrote a "Declaration of the Rights of Woman" in 1791. In the colonies slavery continued until it was abolished in 1794. Soon, voting also depended on property.
+**For whom it held.** But in 1789 "man" and "citizen" meant mostly men. Women were not allowed to vote. That is why Olympe de Gouges wrote a "Declaration of the Rights of Woman" in 1791. In the colonies, the lands overseas that France ruled, there was still slavery: people belonged to others like a thing. Plantation owners and merchants earned a lot from their work. It was not abolished until 1794. Soon it also mattered for voting how much you owned.
 
-The promise was bigger than reality. Even so, the declaration became a model for many later constitutions.
+**What remained.** So the promise was bigger than reality. Even so, the declaration became a model for many later constitutions.
 
-Four people judge the declaration. They are invented, based on sources of the time:
+What did people think of the declaration? That depended on their situation. Here four characters speak. They are invented, based on sources of the time.
 
 **Armand de Valcourt** (nobleman, invented): "All equal? My ancestors fought for the king. Should a merchant now have the same rights as I?"
 
@@ -78,7 +92,9 @@ Four people judge the declaration. They are invented, based on sources of the ti
 
 **Jacques Moreau** (farmer, invented): "If the dues to the lord fall away, every word counts for me. But first the land must be mine."
 
-On the curve the letters A, P, M and F show which level each character wishes for (A = Armand, P = Étienne, M = Marie, F = Jacques). That is their opinion, not proof. **Today** the most important part of the declaration stands in the **Basic Law** of the Federal Republic of Germany of 1949:
+On the curve above, the letters A, P, M and F show which level each character wishes for (A = Armand, P = Étienne, M = Marie, F = Jacques). That is their opinion, not proof.
+
+What is left of the declaration? **Today** its most important idea, the protection of every person, stands in the **Basic Law** of the Federal Republic of Germany of 1949:
 
 > Human dignity is inviolable. To respect and protect it is the duty of all state authority.
 >
@@ -86,13 +102,11 @@ On the curve the letters A, P, M and F show which level each character wishes fo
 
 Picture: A painting: two tablets like law tablets with the articles of the declaration, above them an eye in a triangle and allegorical figures. Caption: Original: The Declaration of the Rights of Man and of the Citizen of 1789, painting (attributed to Jean-Jacques-François Le Barbier), Musée Carnavalet.
 
-- **Rights of Man and of the Citizen**: Rights granted in France in 1789 to all people from birth, but which then applied only to men.
+- **Rights of Man and of the Citizen**: Rights granted in France in 1789 to all people from birth, but which then applied mainly to men.
 
 - **Basic Law**: The constitution of the Federal Republic of Germany of 1949. It begins with the basic rights.
 
 - **Nation**: All the people of a country together, seen as one people.
-
-- **Privileges**: Rights that only one group has, for example the nobility, and others do not.
 
 ### Practise
 
@@ -104,11 +118,13 @@ Picture: A painting: two tablets like law tablets with the articles of the decla
 
 ### The curve goes on
 
-Interactive: Curve of the revolution with 3 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2). Next comes: 1791 Constitution.
+Where does the declaration stand compared with the oath and the storming? The curve shows it. The declaration is at Level 2: reform-minded, because a decision changed the rights, without violence. Next comes the constitution of 1791.
+
+Interactive: Curve of the revolution with 3 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined; 1789 Declaration of Rights: Level 2: reform-minded. Next comes: 1791 Constitution.
 
 ### Exercise hoehe-menschenrechte
 
-- Task: The declaration of human rights is a text, not a fight. But it wants to end the old order of privileges. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the declaration on the revolution curve? Choose all you can justify well.
+- Task: The Declaration of the Rights of Man and of the Citizen is a text, not a fight. But it wants to end the old order of privileges. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the declaration on the revolution curve? Choose all you can justify well.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Level 1: moderate – The declaration is more than a small change. It questions the privileges of the nobility.
@@ -125,11 +141,11 @@ Interactive: Curve of the revolution with 3 points: 1789 Tennis Court Oath: refo
 - Task: Marie Thibault, a market woman, reads article 1: "Men are born free and equal in rights." What does that mean for her in 1789?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The text promises it, yet women could not vote and had fewer rights. – That was the contradiction between word and reality.
-  - ✗ She may vote and enter the Assembly from now on. – The right to vote stayed reserved for men.
-  - ✗ She no longer has to pay taxes because she is a woman. – Nothing of this stands in the text.
-  - ✗ She is recognised as a noblewoman because all are equal. – Equal in rights does not mean changing estate.
-- Solution: The text promises it, yet women could not vote and had fewer rights.
+  - ✗ She may now vote and have a say like the men. – The right to vote stayed reserved for men.
+  - ✗ She may vote, but only if she owns a lot. – Women could not vote even with property.
+  - ✓ Equal rights on paper, but no right to vote. – That was the contradiction between word and reality.
+  - ✗ Nothing changes, because only nobles have rights now. – The privileges of the nobility had just ended.
+- Solution: Equal rights on paper, but no right to vote.
 - Explanation: The declaration promised more than it kept in 1789.
 - Link: [../?via=tutor#menschenrechte-wer](../?via=tutor#menschenrechte-wer)
 
@@ -137,6 +153,6 @@ Interactive: Curve of the revolution with 3 points: 1789 Tennis Court Oath: refo
 
 - Task: Who says what? Match the four invented characters to their view.
 - Answer format: match each item on the left with one on the right
-- Solution: Armand de Valcourt, nobleman – He fears losing privileges.; Étienne Lenoir, townsman from Paris – He is glad about freedom and rights.; Marie Thibault, market woman – She misses bread and rights for women.; Jacques Moreau, farmer – He wishes for his own land.
+- Solution: Armand de Valcourt – He asks whether a merchant should have the same rights.; Étienne Lenoir – He wants to print the text today.; Marie Thibault – She asks what good fine words are when bread is dear.; Jacques Moreau – He wants the land to be his first.
 - Explanation: Each character sees the declaration from their situation. Different views stand side by side.
 - Link: [../?via=tutor#stimmen-zuordnen](../?via=tutor#stimmen-zuordnen)

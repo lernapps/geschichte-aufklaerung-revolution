@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,17 +45,19 @@ How the Holy Roman Empire ended in 1806 and the map of Germany was redrawn.
 
 ### An empire disappears
 
-For over 800 years the **Holy Roman Empire** existed. On 6 August 1806 it ceased to exist. How did that happen? The map shows how Napoleon reorganised Germany.
+For over 800 years the **Holy Roman Empire** existed, in short the Old Empire. It was an association of many principalities and towns under one emperor. On 6 August 1806 it came to an end. How did that happen? The map shows how Germany changed: which areas were there before, which afterwards?
 
 Interactive: Map of Germany in two stages. Until 1806 the Holy Roman Empire forms one area. After 1806 the Confederation of the Rhine, Austria and Prussia stand side by side.
 
 ### How the Empire ended
 
-Already in 1803 Napoleon and the princes had changed the map. Many church lands and many small towns went to larger princes. So from several hundred areas only a few dozen states remained.
+**The map is redrawn.** France had conquered the German land west of the Rhine. The princes who had lost territory there were to be compensated. So in 1803 they were given church lands and many small towns, which could hardly defend themselves. The princes hoped for more land, more subjects and more taxes. Napoleon had a say because he wanted strong allies. This was the beginning: by 1815 several hundred areas had become only a few dozen states.
 
-On 12 July 1806, 16 German princes founded the **Confederation of the Rhine**. They left the Empire and placed themselves under Napoleon's protection. Napoleon demanded that Emperor Francis II lay down the crown. On 6 August 1806 Francis II declared that he regarded the bond with the Empire as dissolved and resigned his office as its head. The **Old Empire** was over. Francis stayed Emperor of Austria.
+**Princes leave the Empire.** On 12 July 1806, 16 German princes founded the **Confederation of the Rhine**. They left the Empire and placed themselves under Napoleon's protection. The most powerful of them had gained land and higher titles through Napoleon. Under his protection they wanted to keep both.
 
-This is a retelling of the declaration in my own words, not a quotation.
+**The emperor gives up.** Emperor Francis II was now under pressure. Napoleon demanded that he lay down the crown. Francis also feared that Napoleon might claim the crown for himself. So on 6 August 1806 he declared that he regarded the bond with the Empire as dissolved and resigned his office as its head. With that the **Old Empire** was over. Francis was still an emperor: already in 1804 he had also taken the title Emperor of Austria.
+
+What the emperor declared is retold here in our own words, not quoted word for word. The card answers: who declared this, when and why?
 
 Card for the emperor's declaration of 1806:
 - Question | Answer
@@ -81,23 +85,24 @@ Card for the emperor's declaration of 1806:
 - Task: Why can the end of the Empire in 1806 not be traced back to Napoleon's force alone?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Because German princes also left and sought advantages in the Confederation of the Rhine. – Napoleon pressed, but the princes went along.
   - ✗ Because the people in the Empire overthrew the emperor in a great revolution. – There was no revolution as in France.
   - ✗ Because the pope declared the Empire ended by a decree. – The pope was not involved.
   - ✗ Because Prussia defeated the Empire militarily in a long war. – Prussia itself was defeated by Napoleon in 1806.
-- Solution: Because German princes also left and sought advantages in the Confederation of the Rhine.
-- Explanation: The Empire ended through Napoleon's pressure and the behaviour of the princes.
+  - ✓ Because German princes also left and hoped to gain from the Confederation of the Rhine. – Napoleon pressed, but the princes went along because they gained from it.
+- Solution: Because German princes also left and hoped to gain from the Confederation of the Rhine.
+- Explanation: The Empire ended because Napoleon applied pressure and many princes went along.
 - Link: [../?via=tutor#reich-1806-wer](../?via=tutor#reich-1806-wer)
 
 ### Exercise karte-1806
 
-- Task: Compare the two views of the map of Germany. What changed in 1806? Choose all.
+- Task: What was different in Germany at the end of 1806 compared with before? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Empire as one area no longer exists. – After 1806 several states stand side by side.
-  - ✓ The Confederation of the Rhine stands in place of many small areas. – It unites states under Napoleon's protection.
-  - ✗ Austria is no longer an empire. – Francis II stayed Emperor of Austria.
-- Solution: The Empire as one area no longer exists.; The Confederation of the Rhine stands in place of many small areas.
+  - ✗ All German areas now belonged to one single state. – The Confederation of the Rhine, Austria and Prussia stood side by side.
+  - ✓ There was no longer an emperor above all German princes. – Francis II had resigned his office.
+  - ✗ Austria had lost its emperor and was now a republic. – Francis remained Emperor of Austria.
+  - ✓ Many princes were in the Confederation of the Rhine under Napoleon's protection. – 16 princes had founded it in July 1806.
+- Solution: There was no longer an emperor above all German princes.; Many princes were in the Confederation of the Rhine under Napoleon's protection.
 - Explanation: In 1806 Germany did not become one; it fell into new parts.
 - Link: [../?via=tutor#karte-1806](../?via=tutor#karte-1806)
 
@@ -106,10 +111,10 @@ Card for the emperor's declaration of 1806:
 - Task: A classmate says: "In 1806 Germany became a single state." Which answer with evidence is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ No, the Confederation of the Rhine, Austria and Prussia stood side by side. A German state came in 1871. – The map shows several states instead of one empire.
   - ✗ Yes, because the Confederation of the Rhine then included all German lands together. – Austria and Prussia were not part of it.
+  - ✓ No, the Confederation of the Rhine, Austria and Prussia stood side by side. – The map shows several states instead of one empire. A German state came only in 1871.
   - ✗ Yes, because Napoleon was also crowned emperor of Germany in 1806. – He never became emperor of Germany.
   - ✗ No, because the Empire continued and was only given another name. – It ended on 6 August 1806.
-- Solution: No, the Confederation of the Rhine, Austria and Prussia stood side by side. A German state came in 1871.
-- Explanation: In 1806 the Empire fell into new parts. A German state followed only later.
+- Solution: No, the Confederation of the Rhine, Austria and Prussia stood side by side.
+- Explanation: In 1806 the Empire fell into new parts. A German state came only in 1871.
 - Link: [../?via=tutor#reich-1806-tf](../?via=tutor#reich-1806-tf)

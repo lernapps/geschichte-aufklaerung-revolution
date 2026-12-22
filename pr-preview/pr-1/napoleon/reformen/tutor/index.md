@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,11 +45,13 @@ Wie Preußen und Bayern nach 1800 modernisiert wurden, und was davon heute bleib
 
 ### Nach der Niederlage
 
-1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele sagten: Der alte Staat ist zu schwach. Wir müssen ihn erneuern. Hier ein Satz aus dem Gesetz, mit dem 1807 die Bauernbefreiung begann. Frei waren alle erst ab 1810:
+1806 besiegte Napoleon Preußen. Im Frieden von 1807 verlor Preußen etwa die Hälfte seines Gebiets. Viele Verantwortliche sahen: Der alte Staat war zu schwach, und man musste ihn erneuern. Dazu gehörte, die Bauern zu befreien. Das Gesetz dafür hieß Oktoberedikt. Mit ihm begann 1807 die Befreiung, frei waren alle Bauern aber erst ab 1810. Ein Satz daraus lautet (der Martinitag ist der 11. November):
 
 > Nach dem Martinitage 1810 gibt es nur freie Leute.
 >
 > – König Friedrich Wilhelm III. von Preußen, Oktoberedikt (Edikt über den erleichterten Besitz und den freien Gebrauch des Grundeigentums), 9. Oktober 1807
+
+Wer erließ dieses Gesetz, und warum? Das Quellenkärtchen beantwortet das.
 
 Quellenkärtchen zum Oktoberedikt:
 - Frage | Antwort
@@ -55,21 +59,22 @@ Quellenkärtchen zum Oktoberedikt:
 - Wer? | Der König von Preußen, geschrieben mit dem Minister Stein
 - Wann? | 9. Oktober 1807
 - Für wen? | Für alle Untertanen in Preußen
-- Warum? | Der Staat wollte freie Bauern und mehr Wirtschaftskraft nach der Niederlage.
+- Warum? | Nach der Niederlage wollte der Staat freie Bauern, die mehr erwirtschaften.
 - Überrest oder Tradition? | Tradition: absichtlich erlassen, um Recht zu setzen
 
 ### Reformen von oben
 
-Die Minister **Stein** und **Hardenberg** erneuerten Preußen:
+**Preußen erneuert sich.** Die Minister **Stein** und **Hardenberg** wollten Preußen wieder stark machen. Die Menschen sollten freier sein und sich für den Staat einsetzen.
 
-- **Bauernbefreiung** (1807): Die Bauern waren nicht mehr persönlich an den Gutsherrn gebunden. Land konnte gekauft und verkauft werden. Für das Land mussten sie sich aber freikaufen.
-- **Städteordnung** (1808): Städte verwalteten sich selbst. Bürger wählten Stadträte.
-- **Heer** (Scharnhorst und Gneisenau): Nicht mehr Söldner, sondern bald eine **allgemeine Wehrpflicht**.
-- **Schulen und Universität** (Humboldt): Die Universität Berlin wurde 1810 gegründet.
+- **Persönliche Freiheit** (ab 1807): Die Bauern waren nicht mehr persönlich an den Gutsherrn gebunden, dem das große Landgut gehörte. Sie durften nun wegziehen und einen Beruf wählen. Diese Freiheit kostete nichts.
+- **Eigenes Land:** Land durfte nun gekauft und verkauft werden. Viele Bauern leisteten für ihr Land Dienste, arbeiteten also auf den Feldern des Gutsherrn. Wer eigenes Land ohne Dienste wollte, musste den Gutsherrn entschädigen, oft mit einem Teil des Landes. Beides zusammen nennt man **Bauernbefreiung**.
+- **Städteordnung** (1808): Die Städte verwalteten sich selbst. Die Bürger wählten Stadträte.
+- **Heer** (Scharnhorst und Gneisenau): Früher dienten angeworbene Söldner, also Kämpfer gegen Geld, und nur ein Teil der Untertanen. Bald sollten alle Männer dienen. Das nennt man **allgemeine Wehrpflicht**.
+- **Schulen und Universität** (Humboldt): Mehr Bildung sollte dem Staat fähige Menschen bringen. 1810 wurde die Universität Berlin gegründet.
 
-Auch in **Bayern** erneuerte der Minister Montgelas den Staat nach französischem Vorbild. 1808 gab es eine Verfassung, die Leibeigenschaft wurde aufgehoben, und die Verwaltung wurde nach Ministerien geordnet.
+**Bayern zieht mit.** Bayern war unter Napoleon größer geworden. Die neuen Gebiete sollten zu einem Staat zusammenwachsen. Deshalb erneuerte der Minister Montgelas Bayern nach französischem Vorbild. 1808 gab es eine Verfassung, also die obersten Regeln für den Staat. Die Leibeigenschaft wurde aufgehoben, und Ministerien, Ämter für einzelne Aufgaben, führten die Verwaltung.
 
-Das waren **Reformen**, keine Revolution. Sie kamen von oben, von Ministern und Königen, und sollten den Staat stärken. Die Franzosen hatten gezeigt, wie stark ein Staat mit freien Bürgern sein kann.
+**Reform statt Revolution.** Das waren **Reformen**, keine Revolution. Die Veränderungen kamen von oben, von Königen und Ministern. Sie wollten den Staat stärken. Frankreich hatte gezeigt, wie stark ein Staat mit freien Bürgern sein kann.
 
 - **Wehrpflicht**: Die Pflicht, in der Armee zu dienen. Sie gilt für alle Männer eines Staates.
 
@@ -87,31 +92,37 @@ Die **Leitfrage** dieses Kapitels war: Hat Napoleon die Revolution vollendet ode
 
 - Aufgabe `urteil-kapitel-4` (unten)
 
+- Aufgabe `offen-kapitel-4` (unten)
+
 ### Gegenwart: Was bleibt?
 
-Viele Ideen dieser Zeit findest du heute noch. Das **Grundgesetz** der Bundesrepublik Deutschland enthält Menschenrechte wie die Würde und die Gleichheit. Es teilt die Macht nach Montesquieu: Der **Bundestag** macht die Gesetze, die **Bundesregierung** führt sie aus, und **unabhängige Gerichte** sprechen Recht. Die Ideen von 1789 waren das Vorbild. Aber du hast auch gesehen: Rechte müssen verteidigt werden. Auch heute fragen Menschen, wer dazugehört.
+Was aus dieser Zeit gilt heute noch? Das **Grundgesetz** der Bundesrepublik Deutschland schützt Menschenrechte wie die Würde und die Gleichheit. Die Ideen von 1789 waren dafür ein Vorbild.
+
+Das Grundgesetz teilt auch die Macht, so wie es Montesquieu vorschlug. Der **Bundestag** macht die Gesetze, die **Bundesregierung** führt sie aus, und **unabhängige Gerichte** sprechen Recht.
+
+Du hast aber auch gesehen: Rechte gelten nicht von selbst. Napoleon schränkte Freiheiten wieder ein, und Frauen und versklavte Menschen blieben benachteiligt. Auch heute müssen Menschen Rechte verteidigen und fragen, für wen sie gelten.
 
 - Aufgabe `gegenwart-gewalten` (unten)
 
 ### Aufgabe reformen-folge
 
-- Aufgabe: Ordne die Reform ihrer Wirkung zu.
+- Aufgabe: Preußen reformierte sich nach 1806. Welche Veränderung gehört zu welcher Reform?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Bauernbefreiung – Bauern sind nicht mehr persönlich an den Gutsherrn gebunden.; Städteordnung – Städte verwalten sich selbst.; Universität Berlin – Bildung wird ausgebaut.
-- Erklärung: Jede Reform veränderte einen Bereich des Staates.
+- Lösung: Bauernbefreiung – Wer auf einem Gut geboren ist, darf nun ohne Erlaubnis wegziehen.; Städteordnung – Bürger wählen Männer, die im Rathaus entscheiden.; Wehrpflicht – Nicht nur angeworbene Männer kämpfen für den König.; Universität Berlin – Mehr Menschen sollen forschen und studieren.
+- Erklärung: Jede Reform sollte den Staat stärker machen.
 - Link: [../?via=tutor#reformen-folge](../?via=tutor#reformen-folge)
 
 ### Aufgabe reformen-grund
 
-- Aufgabe: Wie lässt sich erklären, dass Preußen nach 1806 seine Bauern befreite, obwohl der König ein Herrscher blieb?
+- Aufgabe: Warum befreite Preußen nach 1806 seine Bauern, obwohl der König weiter allein herrschte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nach der Niederlage wollte der Staat sich stärken, und freie Bauern machten ihn wirtschaftlich leistungsfähiger. – Reformen von oben sollten Revolution verhindern und den Staat stärken.
-  - ✗ Die Bauern hatten den König durch einen Aufstand dazu gezwungen. – Es gab keinen Aufstand. Die Reformen kamen von oben.
-  - ✗ Napoleon hatte befohlen, die Bauern in ganz Europa zu befreien. – Die Reformer handelten selbst. Frankreich war nur ein Vorbild.
-  - ✗ Der König war überzeugt, dass alle Menschen gleich sind, und wollte das sofort überall umsetzen. – Die Reformen blieben begrenzt: Bauern mussten sich das Land freikaufen.
-- Lösung: Nach der Niederlage wollte der Staat sich stärken, und freie Bauern machten ihn wirtschaftlich leistungsfähiger.
-- Erklärung: Reformer handelten nach der Niederlage, um den Staat zu stärken.
+  - ✗ Die Bauern hatten den König durch einen großen Aufstand dazu gezwungen. – Es gab keinen Aufstand. Die Reformen kamen von oben.
+  - ✗ Napoleon hatte befohlen, die Bauern überall in ganz Europa zu befreien. – Die Reformer handelten selbst. Frankreich war nur ein Vorbild.
+  - ✓ Nach der Niederlage sollte der Staat stärker werden, auch durch freie Bauern. – Reformen von oben sollten den Staat stärken. So kam man auch einer Revolution zuvor.
+  - ✗ Der König hielt alle Menschen für gleich und wollte das sofort umsetzen. – Die Reformen hatten Grenzen: Für eigenes Land mussten Bauern den Gutsherrn entschädigen.
+- Lösung: Nach der Niederlage sollte der Staat stärker werden, auch durch freie Bauern.
+- Erklärung: Die Reformer handelten, weil sie den Staat nach der Niederlage stärken wollten.
 - Link: [../?via=tutor#reformen-grund](../?via=tutor#reformen-grund)
 
 ### Aufgabe urteil-kapitel-4
@@ -119,18 +130,30 @@ Viele Ideen dieser Zeit findest du heute noch. Das **Grundgesetz** der Bundesrep
 - Aufgabe: Welche Aussagen belegen, dass Napoleon Ideen der Revolution weitertrug? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Code civil führte gleiche Rechte vor dem Gesetz ein. – Das ist eine Idee von 1789.
-  - ✓ Deutsche Staaten reformierten sich nach französischem Vorbild. – Auch das zeigt Wirkung über Frankreich hinaus.
   - ✗ Napoleon führte 1802 die Sklaverei in den Kolonien wieder ein. – Das widerspricht der Gleichheit, es ist also kein Beleg dafür.
+  - ✓ Der Code civil gab freien Männern gleiche Rechte vor dem Gesetz. – Das ist eine Idee von 1789.
   - ✗ Napoleon ließ sich vom Volk in Abstimmungen bestätigen. – Die Abstimmungen waren gelenkt. Sie belegen eher, dass er die Freiheit einschränkte.
-- Lösung: Der Code civil führte gleiche Rechte vor dem Gesetz ein.; Deutsche Staaten reformierten sich nach französischem Vorbild.
-- Erklärung: Beides stimmt zugleich: Napoleon trug Ideen weiter und beendete Freiheit.
+  - ✓ Deutsche Staaten reformierten sich nach französischem Vorbild. – Seine Ideen wirkten also auch außerhalb Frankreichs.
+- Lösung: Der Code civil gab freien Männern gleiche Rechte vor dem Gesetz.; Deutsche Staaten reformierten sich nach französischem Vorbild.
+- Erklärung: Beides stimmt zugleich: Napoleon trug Ideen der Revolution weiter und nahm den Menschen Freiheiten.
 - Link: [../?via=tutor#urteil-kapitel-4](../?via=tutor#urteil-kapitel-4)
+
+### Aufgabe offen-kapitel-4
+
+- Aufgabe: Erkläre, was die Fürsten, Kaiser Franz II. und die Reformer in Preußen jeweils wollten und warum.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Fürsten: Sie wollten mehr Land, Untertanen und Titel. Deshalb stellten sie sich unter Napoleons Schutz. Quelle: [/napoleon/ende-des-reiches/#erklaerung](../../../napoleon/ende-des-reiches/#erklaerung)
+  - P2 (Inhalt) Kaiser Franz II.: Napoleon setzte ihn unter Druck, und Napoleon sollte die Krone nicht bekommen. Quelle: [/napoleon/ende-des-reiches/#erklaerung](../../../napoleon/ende-des-reiches/#erklaerung)
+  - P3 (Inhalt) Reformer in Preußen: Nach der Niederlage wollten sie den Staat stärken, etwa durch freie Bauern. Quelle: [/napoleon/reformen/#erklaerung](../../../napoleon/reformen/#erklaerung)
+- Musterantwort: Die deutschen Fürsten wollten größer und mächtiger werden: mehr Land, mehr Untertanen, höhere Titel. Napoleon half ihnen dazu. Deshalb gründeten 16 von ihnen unter seinem Schutz den Rheinbund und verließen das Alte Reich. Kaiser Franz II. stand unter Druck, weil Napoleon verlangte, dass er die Krone niederlegt. Franz wollte auch verhindern, dass Napoleon sie für sich beansprucht. Darum beendete er sein Amt. Die Reformer in Preußen wollten den Staat wieder stark machen, weil Preußen gegen Napoleon verloren hatte. Deshalb befreiten sie die Bauern und erneuerten Städte, Heer und Schulen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#offen-kapitel-4](../?via=tutor#offen-kapitel-4)
 
 ### Aufgabe gegenwart-gewalten
 
-- Aufgabe: Wer macht heute in Deutschland was? Ordne zu.
+- Aufgabe: Das Grundgesetz teilt die Macht in Deutschland. Wer ist in diesen Beispielen zuständig?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Bundestag – beschließt die Gesetze; Die Bundesregierung – führt die Gesetze aus; Die Gerichte – sprechen Recht nach den Gesetzen
+- Lösung: Der Bundestag – Die gewählten Abgeordneten stimmen über eine neue Regel zum Klimaschutz ab.; Die Bundesregierung – Ein Ministerium sorgt dafür, dass Familien ihr neues Geld bekommen.; Die Gerichte – Eine Frau streitet mit einem Amt, und jemand Unabhängiges entscheidet.
 - Erklärung: Das ist die Gewaltenteilung von Montesquieu in der Gegenwart.
 - Link: [../?via=tutor#gegenwart-gewalten](../?via=tutor#gegenwart-gewalten)

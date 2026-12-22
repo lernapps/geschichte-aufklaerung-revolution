@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,11 +45,15 @@ Montesquieus Idee: Die Macht im Staat wird geteilt. Das erste Verfassungsschaubi
 
 ### Ein Vergleich
 
-Im Absolutismus liegt alle Macht bei einem Mann, dem König. Was ist daran gefährlich? Montesquieu, ein französischer Denker, schrieb 1748 über diese Gefahr:
+Im Absolutismus hat ein Mann alle Macht: der König. Was ist daran gefährlich? Montesquieu, ein französischer Denker, sah die Gefahr so: Wer alle Macht hat, kann sie missbrauchen, weil niemand ihn aufhält. Montesquieu wollte die Freiheit der Menschen schützen. 1748 schrieb er:
 
 > Damit man die Macht nicht missbrauchen kann, muss durch die Ordnung der Dinge die Macht der Macht Grenzen setzen.
 >
 > – Montesquieu, Vom Geist der Gesetze (Buch 11, Kapitel 4), 1748
+
+Der Satz klingt schwierig. „Die Macht der Macht Grenzen setzen“ heißt: Eine Stelle mit Macht bremst eine andere. Dann kann keine tun, was sie will.
+
+Wer schrieb diesen Satz, für wen und warum? Das zeigt das Quellenkärtchen.
 
 Quellenkärtchen zu Montesquieu:
 - Frage | Antwort
@@ -56,25 +62,27 @@ Quellenkärtchen zu Montesquieu:
 - Wann? | 1748
 - Für wen? | Für gebildete Leserinnen und Leser in Europa
 - Warum? | Er wollte zeigen, wie ein Staat die Freiheit schützt.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben, um zu überzeugen
+- Überrest oder Tradition? | Tradition: Der Text sollte andere überzeugen. Ein „Überrest“, etwa ein Einkaufszettel, will das nicht.
 
 ### Drei Gewalten, ein Schaubild
 
-Montesquieus Lösung heißt **Gewaltenteilung**: Die Macht im Staat wird auf drei Gruppen verteilt, die sich gegenseitig kontrollieren.
+Montesquieus Lösung heißt **Gewaltenteilung**. „Gewalt“ bedeutet hier: Macht im Staat. Diese Macht wird auf drei Stellen verteilt, die sich gegenseitig kontrollieren.
 
-- Die **Gesetzgebung** macht die Gesetze. Das ist das Parlament, das das Volk wählt.
-- Die **Regierung** führt die Gesetze aus. Im Beispiel unten ist das der König mit seinen Ministern.
-- Die **Gerichte** sprechen Recht. Sie sind unabhängig und folgen nur den Gesetzen.
+- Die **Gesetzgebung** macht die Gesetze. Das ist das Parlament, eine Versammlung, die das Volk wählt.
+- Die **Regierung** führt die Gesetze aus. Montesquieu dachte dabei an den König und seine Minister.
+- Die **Gerichte** sprechen Recht, sie entscheiden also Streit und bestrafen Verbrechen. Sie sind unabhängig und folgen nur den Gesetzen.
 
-So kann keiner allein alles bestimmen. Das Schaubild zeigt, wer wen wählt und kontrolliert.
+So kann keiner allein alles bestimmen. Zwei Beispiele: Will die Regierung eine neue Steuer, muss das Parlament zuerst ein Gesetz dafür beschließen. Sperrt die Regierung jemanden gegen das Gesetz ein, kann ein Gericht ihn freilassen.
+
+Wer wählt wen, und wer kontrolliert wen? Das zeigt das Schaubild.
 
 Interaktiv: Schaubild der Gewaltenteilung. Die Bürger wählen das Parlament. Das Parlament kontrolliert die Regierung. Die Gerichte kontrollieren Regierung und Parlament.
 
-Zum Vergleich: So sah der Absolutismus aus. Alle Strahlen laufen zum König in der Mitte. Er macht die Gesetze, führt sie aus und spricht Recht. Das Schaubild der Gewaltenteilung hat dagegen mehrere Zentren, die sich kontrollieren.
+Und wie war die Macht im Absolutismus verteilt? Das zeigt das nächste Schaubild zum Vergleich. Alle Linien führen zum König in der Mitte, denn er hat die ganze Macht: Er macht die Gesetze, lässt sie ausführen und ist der oberste Richter. Adel und Untertanen, also alle, über die der König herrscht, müssen ihm gehorchen. Bei der Gewaltenteilung dagegen kontrollieren sich mehrere Stellen.
 
 Interaktiv: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Minister. Die Minister beraten den König. Adel und Untertanen gehorchen dem König. Die Untertanen zahlen Steuern an den König.
 
-- **Gewaltenteilung**: Die Macht im Staat ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig.
+- **Gewaltenteilung**: Die Macht im Staat ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig, damit niemand die Macht missbraucht.
 
 ### Üben
 
@@ -86,8 +94,8 @@ Interaktiv: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Min
 
 - Aufgabe: Welche Aufgabe gehört zu welcher Gewalt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Das Parlament – beschließt ein neues Gesetz; Die Regierung – baut nach dem Gesetz neue Straßen; Die Gerichte – verurteilen einen Dieb nach dem Gesetz
-- Erklärung: Gesetze machen, ausführen und Recht sprechen: drei Aufgaben, drei Hände.
+- Lösung: Das Parlament – beschließt, wie hoch eine neue Steuer sein soll; Die Regierung – schickt Beamte los, um die neue Steuer einzusammeln; Die Gerichte – entscheiden, ob ein Beamter zu viel Steuer verlangt hat
+- Erklärung: Alle drei haben mit der Steuer zu tun, aber jede anders: Das Parlament beschließt das Gesetz, die Regierung führt es aus, die Gerichte entscheiden im Streit.
 - Link: [../?via=tutor#gewalten-aufgaben](../?via=tutor#gewalten-aufgaben)
 
 ### Aufgabe warum-teilen
@@ -95,10 +103,10 @@ Interaktiv: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Min
 - Aufgabe: Ein Land hat ein Parlament, aber die Regierung ernennt die Richter und kann sie entlassen. Warum sah Montesquieu darin ein Problem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Gerichte könnten die Regierung nicht mehr kontrollieren, weil sie von ihr abhängen. – Macht soll Macht begrenzen. Das geht nur, wenn die Gewalten unabhängig sind.
-  - ✗ Die Regierung hätte zu viel Arbeit, wenn sie auch Richter auswählt. – Montesquieu geht es um Kontrolle, nicht um die Arbeitsmenge.
-  - ✗ Das Parlament dürfte dann keine Gesetze mehr machen. – Das folgt nicht daraus. Das Problem liegt bei den Gerichten.
+  - ✗ Die Regierung hätte zu viel Arbeit, wenn sie auch Richter auswählt. – Montesquieu geht es darum, wer wen kontrolliert, nicht um die Menge der Arbeit.
+  - ✗ Das Parlament dürfte dann selbst keine neuen Gesetze mehr beschließen. – Das folgt nicht daraus. Das Problem liegt bei den Gerichten.
   - ✗ Die Richter würden zu streng urteilen, weil sie Angst haben. – Eher das Gegenteil: Sie urteilen so, wie die Regierung es will.
+  - ✓ Die Gerichte könnten die Regierung nicht mehr kontrollieren, weil sie von ihr abhängen. – Eine Macht soll der anderen Grenzen setzen. Wer Angst vor der Entlassung hat, kann das nicht.
 - Lösung: Die Gerichte könnten die Regierung nicht mehr kontrollieren, weil sie von ihr abhängen.
-- Erklärung: Gewaltenteilung schützt nur, wenn jede Gewalt unabhängig von den anderen ist.
+- Erklärung: Gewaltenteilung schützt nur, wenn jede Gewalt frei entscheiden kann. Richter, die die Regierung entlassen kann, trauen sich kaum, gegen sie zu urteilen.
 - Link: [../?via=tutor#warum-teilen](../?via=tutor#warum-teilen)

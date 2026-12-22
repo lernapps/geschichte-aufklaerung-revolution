@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,17 +45,19 @@ Wie 1806 das Heilige Römische Reich endete und die Landkarte Deutschlands neu g
 
 ### Ein Reich verschwindet
 
-Über 800 Jahre lang gab es das **Heilige Römische Reich**. Am 6. August 1806 hörte es auf zu bestehen. Wie kam das? Die Karte zeigt, wie Napoleon Deutschland neu ordnete.
+Über 800 Jahre lang gab es das **Heilige Römische Reich**, kurz das Alte Reich. Es war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser. Am 6. August 1806 endete es. Wie kam das? Die Karte zeigt, wie sich Deutschland dabei veränderte: Welche Gebiete gab es vorher, welche nachher?
 
 Interaktiv: Karte von Deutschland in zwei Ständen. Bis 1806 bildet das Heilige Römische Reich ein Gebiet. Nach 1806 stehen der Rheinbund, Österreich und Preußen nebeneinander.
 
 ### Wie das Reich endete
 
-Schon 1803 hatten Napoleon und die Fürsten die Karte verändert. Viele Gebiete der Kirche und viele kleine Städte gingen an größere Fürsten. So blieben von mehreren hundert Gebieten nur wenige Dutzend Staaten übrig.
+**Die Karte wird neu geordnet.** Frankreich hatte das deutsche Land westlich des Rheins erobert. Die Fürsten, die dort Gebiete verloren hatten, sollten Ersatz bekommen. Dafür gab man ihnen 1803 Gebiete der Kirche und viele kleine Städte, denn diese konnten sich kaum wehren. Die Fürsten erhofften sich mehr Land, mehr Untertanen und mehr Steuern. Napoleon redete mit, weil er starke Verbündete wollte. Das war der Anfang: Bis 1815 wurden aus mehreren hundert Gebieten nur noch wenige Dutzend Staaten.
 
-Am 12. Juli 1806 gründeten 16 deutsche Fürsten den **Rheinbund**. Sie traten aus dem Reich aus und stellten sich unter Napoleons Schutz. Napoleon verlangte vom Kaiser Franz II., die Krone niederzulegen. Am 6. August 1806 erklärte Franz II., dass er das Band zum Reich als gelöst ansehe und sein Amt als Oberhaupt niederlege. Das **Alte Reich** war zu Ende. Franz blieb Kaiser von Österreich.
+**Fürsten verlassen das Reich.** Am 12. Juli 1806 gründeten 16 deutsche Fürsten den **Rheinbund**. Sie traten aus dem Reich aus und stellten sich unter Napoleons Schutz. Die mächtigsten von ihnen hatten durch Napoleon Land und höhere Titel bekommen. Unter seinem Schutz wollten sie beides behalten.
 
-Das ist eine Nacherzählung der Erklärung in eigenen Worten, kein Zitat.
+**Der Kaiser gibt auf.** Kaiser Franz II. stand nun unter Druck. Napoleon verlangte, dass er die Krone niederlegt. Franz fürchtete auch, Napoleon könne die Krone für sich beanspruchen. Deshalb erklärte er am 6. August 1806, dass er das Band zum Reich als gelöst ansehe und sein Amt als Oberhaupt niederlege. Damit war das **Alte Reich** zu Ende. Kaiser blieb Franz trotzdem: Schon 1804 hatte er auch den Titel Kaiser von Österreich angenommen.
+
+Was der Kaiser erklärte, ist hier in eigenen Worten nacherzählt, nicht wörtlich zitiert. Das Kärtchen beantwortet: Wer erklärte das, wann und warum?
 
 Kärtchen zur Erklärung des Kaisers 1806:
 - Frage | Antwort
@@ -81,23 +85,24 @@ Kärtchen zur Erklärung des Kaisers 1806:
 - Aufgabe: Warum kann man das Ende des Reiches 1806 nicht allein auf Napoleons Gewalt zurückführen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil auch deutsche Fürsten austraten und im Rheinbund Vorteile suchten. – Napoleon drängte, doch die Fürsten machten mit.
   - ✗ Weil das Volk im Reich in einer großen Revolution den Kaiser stürzte. – Es gab keine Revolution wie in Frankreich.
   - ✗ Weil der Papst das Reich durch einen Beschluss für beendet erklärte. – Der Papst war nicht beteiligt.
   - ✗ Weil Preußen das Reich in einem langen Krieg militärisch besiegte. – Preußen wurde 1806 selbst von Napoleon besiegt.
-- Lösung: Weil auch deutsche Fürsten austraten und im Rheinbund Vorteile suchten.
-- Erklärung: Das Reich endete durch Napoleons Druck und das Verhalten der Fürsten.
+  - ✓ Weil auch deutsche Fürsten austraten und sich vom Rheinbund Vorteile erhofften. – Napoleon drängte, aber die Fürsten machten mit, weil sie davon Vorteile hatten.
+- Lösung: Weil auch deutsche Fürsten austraten und sich vom Rheinbund Vorteile erhofften.
+- Erklärung: Das Reich endete, weil Napoleon Druck machte und viele Fürsten mitmachten.
 - Link: [../?via=tutor#reich-1806-wer](../?via=tutor#reich-1806-wer)
 
 ### Aufgabe karte-1806
 
-- Aufgabe: Vergleiche die beiden Ansichten der Karte von Deutschland. Was hat sich 1806 verändert? Wähle alle.
+- Aufgabe: Was war in Deutschland am Ende des Jahres 1806 anders als vorher? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Reich als ein Gebiet gibt es nicht mehr. – Nach 1806 stehen mehrere Staaten nebeneinander.
-  - ✓ Der Rheinbund steht an der Stelle vieler kleiner Gebiete. – Er fasst Staaten unter Napoleons Schutz zusammen.
-  - ✗ Österreich ist nicht mehr Kaiserreich. – Franz II. blieb Kaiser von Österreich.
-- Lösung: Das Reich als ein Gebiet gibt es nicht mehr.; Der Rheinbund steht an der Stelle vieler kleiner Gebiete.
+  - ✗ Alle deutschen Gebiete gehörten nun zu einem einzigen Staat. – Rheinbund, Österreich und Preußen standen nebeneinander.
+  - ✓ Es gab keinen Kaiser mehr, der über allen deutschen Fürsten stand. – Franz II. hatte sein Amt niedergelegt.
+  - ✗ Österreich hatte seinen Kaiser verloren und war eine Republik. – Franz blieb Kaiser von Österreich.
+  - ✓ Viele Fürsten standen im Rheinbund unter Napoleons Schutz. – 16 Fürsten hatten ihn im Juli 1806 gegründet.
+- Lösung: Es gab keinen Kaiser mehr, der über allen deutschen Fürsten stand.; Viele Fürsten standen im Rheinbund unter Napoleons Schutz.
 - Erklärung: 1806 wurde Deutschland nicht eins, sondern es zerfiel in neue Teile.
 - Link: [../?via=tutor#karte-1806](../?via=tutor#karte-1806)
 
@@ -106,10 +111,10 @@ Kärtchen zur Erklärung des Kaisers 1806:
 - Aufgabe: Ein Mitschüler sagt: „1806 wurde Deutschland ein einziger Staat.“ Welche Antwort mit Beleg stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, Rheinbund, Österreich und Preußen standen nebeneinander. Ein deutscher Staat kam 1871. – Die Karte zeigt mehrere Staaten statt eines Reiches.
   - ✗ Ja, denn der Rheinbund umfasste damals alle deutschen Länder zusammen. – Österreich und Preußen waren nicht dabei.
+  - ✓ Nein, Rheinbund, Österreich und Preußen standen nebeneinander. – Die Karte zeigt mehrere Staaten statt eines Reiches. Ein deutscher Staat entstand erst 1871.
   - ✗ Ja, denn Napoleon wurde 1806 auch zum Kaiser von Deutschland gekrönt. – Er wurde nie Kaiser von Deutschland.
   - ✗ Nein, denn das Reich bestand weiter und wurde nur anders benannt. – Es endete am 6. August 1806.
-- Lösung: Nein, Rheinbund, Österreich und Preußen standen nebeneinander. Ein deutscher Staat kam 1871.
-- Erklärung: 1806 zerfiel das Reich in neue Teile. Ein deutscher Staat folgte erst später.
+- Lösung: Nein, Rheinbund, Österreich und Preußen standen nebeneinander.
+- Erklärung: 1806 zerfiel das Reich in neue Teile. Ein deutscher Staat entstand erst 1871.
 - Link: [../?via=tutor#reich-1806-tf](../?via=tutor#reich-1806-tf)

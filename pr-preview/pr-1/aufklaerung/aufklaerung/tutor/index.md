@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,19 +47,25 @@ Vernunft, Freiheit, Gleichheit: die Ideen der Aufklärung und Kants Satz.
 
 **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die Macht der Könige in Frage, und was wollten sie stattdessen?
 
-Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Es liegt zwischen dem Absolutismus und den Revolutionen.
+Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Damals herrschten in vielen Ländern Könige allein. Diese Herrschaft heißt **Absolutismus**. Am Ende des Jahrhunderts kam es zu Revolutionen: Menschen stürzten die alte Ordnung.
+
+Wann war das? Der Zeitstrahl zeigt es.
 
 Interaktiv: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
 
 ### Mut zum eigenen Denken
 
-Die **Aufklärung** war eine Bewegung von Denkern in Europa. Sie sagten: Jeder Mensch hat **Vernunft**, also die Fähigkeit, selbst nachzudenken. Man soll nicht einfach glauben, was König oder Kirche sagen, sondern prüfen. Aus dieser Idee folgte mehr: Alle Menschen sind **frei** und von Geburt an **gleich**. Sie haben **Menschenrechte**. Und ein König darf nicht tun, was er will.
+Die **Aufklärung** war eine Bewegung von Denkern in Europa. Sie sagten: Jeder Mensch hat **Vernunft**. Das heißt, er kann selbst nachdenken. Deshalb soll niemand etwas nur glauben, weil der König oder die Kirche es sagt. Er soll es selbst prüfen.
 
-Der Philosoph Immanuel Kant schrieb 1784 den berühmten Satz:
+Damit stellten die Denker die alte Ordnung in Frage. Die Könige wollten allein entscheiden, und die Kirche wollte vorgeben, was die Menschen glauben. Die Denker hielten dagegen: Alle Menschen sind von Geburt an **frei** und **gleich**. Sie haben **Menschenrechte**, also Rechte, die ihnen niemand nehmen darf. Deshalb darf auch ein König nicht tun, was er will.
+
+Der Philosoph Immanuel Kant wollte, dass die Menschen sich trauen, selbst zu denken. Ein Philosoph denkt gründlich über große Fragen nach. 1784 schrieb Kant den berühmten Satz:
 
 > Habe Mut, dich deines eigenen Verstandes zu bedienen!
 >
 > – Immanuel Kant, Beantwortung der Frage: Was ist Aufklärung?, 1784
+
+Wer schrieb diesen Satz, für wen und warum? Das zeigt das Quellenkärtchen.
 
 Quellenkärtchen zu Kants Satz:
 - Frage | Antwort
@@ -65,18 +73,23 @@ Quellenkärtchen zu Kants Satz:
 - Wer? | Immanuel Kant, Philosoph aus Königsberg
 - Wann? | 1784
 - Für wen? | Für gebildete Leserinnen und Leser in der Berlinischen Monatsschrift
-- Warum? | Kant wollte Menschen ermutigen, selbst zu denken.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben, um zu überzeugen
+- Warum? | Kant wollte den Menschen Mut machen, selbst zu denken.
+- Überrest oder Tradition? | Tradition: Der Text sollte andere überzeugen. Ein „Überrest“, etwa ein Einkaufszettel, will das nicht.
 
-Vier Denker prägten die Aufklärung besonders. **John Locke** (England) sagte: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum. **Voltaire** (Frankreich) kämpfte für Toleranz und freie Meinung. **Jean-Jacques Rousseau** (Frankreich) sagte: Die Macht gehört dem Volk. Und **Montesquieu** (Frankreich) wollte die Macht teilen. Das ist das Thema der nächsten Seite.
+Vier Denker waren besonders wichtig. Jeder von ihnen wollte die Menschen vor zu viel Macht oder Zwang schützen.
 
-- **Aufklärung**: Eine Bewegung des 18. Jahrhunderts: Menschen sollen mit ihrer Vernunft selbst denken. Sie sind frei und gleich.
+- **John Locke** (England) sagte: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum. Eigentum ist das, was einem gehört.
+- **Voltaire** (Frankreich) kämpfte für Toleranz und freie Meinung. Niemand sollte wegen seines Glaubens oder seiner Meinung leiden.
+- **Jean-Jacques Rousseau** (Frankreich) sagte: Die Macht gehört dem Volk, nicht einem König.
+- **Montesquieu** (Frankreich) wollte die Macht teilen, damit keiner sie missbraucht. Darum geht es auf der nächsten Seite.
+
+- **Aufklärung**: Eine Bewegung von Denkern im 18. Jahrhundert. Sie wollten, dass Menschen mit ihrer Vernunft selbst denken, und sagten: Alle Menschen sind frei und gleich.
 
 - **Vernunft**: Die Fähigkeit, selbst nachzudenken und Dinge zu prüfen.
 
 - **Menschenrechte**: Rechte, die jeder Mensch von Geburt an hat, zum Beispiel auf Leben und Freiheit.
 
-- **Toleranz**: Andere Meinungen und Glauben gelten lassen, auch wenn man sie nicht teilt.
+- **Toleranz**: Andere Meinungen und einen anderen Glauben gelten lassen, auch wenn man selbst anders denkt.
 
 - **Quellenkärtchen: Tradition**: „Tradition“ heißt hier: Der Text wurde absichtlich gemacht, damit man sich erinnert oder überzeugt wird. Ein „Überrest“ entstand ohne diese Absicht, zum Beispiel ein Einkaufszettel.
 
@@ -90,15 +103,15 @@ Vier Denker prägten die Aufklärung besonders. **John Locke** (England) sagte: 
 
 ### Aufgabe kant-eigene-worte
 
-- Aufgabe: Ein Lehrer sagt in der Klasse: „Schreibt auf, was im Buch steht, und denkt nicht darüber nach.“ Mit welchem Satz würde Kant (1784, „Habe Mut, dich deines eigenen Verstandes zu bedienen!“) ihm am ehesten antworten?
+- Aufgabe: Eine Schülerin liest ein Buch. Sie will so damit umgehen, wie Kant es wollte. Welcher Rat passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Prüfe selbst, ob das stimmt, auch wenn ein Buch es sagt. – Das ist Kants Kern: Autoritäten prüfen statt sie nachzuplappern.
-  - ✗ Du schreibst gut mit, so wirst du bald viel wissen. – Wissen sammeln allein ist nicht Aufklärung. Kant will das eigene Urteil.
-  - ✗ Bücher sind unwichtig, vertraue nur deinem Gefühl. – Kant spricht von Vernunft, nicht von Gefühl, und nicht gegen Bücher.
-  - ✗ Frage zuerst den Lehrer, denn er weiß es besser. – Das ist das Gegenteil: sich von einem anderen leiten lassen.
-- Lösung: Prüfe selbst, ob das stimmt, auch wenn ein Buch es sagt.
-- Erklärung: Aufklärung heißt: den eigenen Verstand benutzen und Behauptungen prüfen, auch die von Autoritäten.
+  - ✗ Glaube nur, was du selbst gesehen hast, und lege das Buch weg. – Kant ist nicht gegen Bücher. Man soll über das Gelesene selbst nachdenken.
+  - ✗ Folge dem Buch, denn gelehrte Menschen haben alles schon geprüft. – Dann denkt jemand anderes für sie. Genau davon wollte Kant die Menschen abbringen.
+  - ✓ Lies das Buch und prüfe dann selbst, ob seine Gründe dich überzeugen. – Darum geht es Kant: selbst prüfen, statt anderen nur nachzusprechen.
+  - ✗ Denk dir zu dem Buch, was du willst, Gründe brauchst du dafür nicht. – Kant spricht vom Verstand. Wer selbst denkt, braucht Gründe.
+- Lösung: Lies das Buch und prüfe dann selbst, ob seine Gründe dich überzeugen.
+- Erklärung: Aufklärung heißt: den eigenen Verstand benutzen. Man prüft, was andere behaupten, auch Lehrer, Könige und Kirche.
 - Link: [../?via=tutor#kant-eigene-worte](../?via=tutor#kant-eigene-worte)
 
 ### Aufgabe denker-ideen
@@ -106,18 +119,18 @@ Vier Denker prägten die Aufklärung besonders. **John Locke** (England) sagte: 
 - Aufgabe: Ordne den Denkern ihre Idee zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: John Locke – Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum.; Voltaire – Toleranz und freie Meinung; Rousseau – Die Macht gehört dem Volk.; Kant – Habe Mut, selbst zu denken.
-- Erklärung: Die vier teilen den Gedanken, dass Menschen frei sind und selbst denken dürfen. Jeder setzte einen eigenen Schwerpunkt.
+- Erklärung: Alle vier wollten, dass Menschen frei sind und selbst denken dürfen. Jedem war dabei etwas anderes besonders wichtig.
 - Link: [../?via=tutor#denker-ideen](../?via=tutor#denker-ideen)
 
 ### Aufgabe aufklaerung-tf
 
-- Aufgabe: Ein König erlässt: „Meine Untertanen dürfen keine Schriften lesen, die meine Entscheidungen kritisieren.“ Welcher Gedanke der Aufklärung wird damit am meisten verletzt?
+- Aufgabe: Ein König lässt ein Buch verbieten, das ihn kritisiert. Er sagt: „Meine Untertanen sind nicht klug genug dafür.“ Welche Antwort passt zur Aufklärung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Freie Meinung: Jeder soll prüfen und seine Meinung sagen dürfen. – Voltaire und Kant forderten genau das: Kritik ist erlaubt.
-  - ✗ Gewaltenteilung: Das Parlament muss die Gesetze machen. – Das ist auch aufklärerisch, aber hier geht es um Lesen und Kritik.
-  - ✗ Eigentum: Jeder hat ein Recht auf seinen Besitz. – Das ist ein Gedanke Lockes, aber hier geht es nicht um Besitz.
-  - ✗ Volkssouveränität: Das Volk wählt die Regierung. – Das passt zu Rousseau, hier geht es um das Denken.
-- Lösung: Freie Meinung: Jeder soll prüfen und seine Meinung sagen dürfen.
-- Erklärung: Das Verbot trifft das Prüfen und Meinungäußern, den Kern der Aufklärung.
+  - ✓ Jeder Mensch hat Vernunft und kann deshalb selbst über Kritik urteilen. – Die Aufklärer trauten allen Menschen Vernunft zu, nicht nur den Herrschern.
+  - ✗ Nur gelehrte Menschen haben Vernunft und dürfen deshalb Kritik lesen. – Die Aufklärer sagten: Jeder Mensch hat Vernunft, nicht nur Gelehrte.
+  - ✗ Ein kluger König darf Bücher verbieten, damit es im Land keinen Streit gibt. – Die Aufklärer wollten, dass man Meinungen sagen und prüfen darf, auch wenn es Streit gibt.
+  - ✗ Jeder darf alles glauben, aber Gründe muss dabei niemand prüfen. – Freiheit allein reicht nicht: Die Aufklärung wollte, dass man Gründe prüft.
+- Lösung: Jeder Mensch hat Vernunft und kann deshalb selbst über Kritik urteilen.
+- Erklärung: Die Aufklärung wollte das Gegenteil eines Verbots: Jeder soll Kritik lesen und selbst darüber urteilen dürfen.
 - Link: [../?via=tutor#aufklaerung-tf](../?via=tutor#aufklaerung-tf)

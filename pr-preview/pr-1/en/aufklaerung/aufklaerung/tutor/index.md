@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,19 +47,25 @@ Reason, freedom, equality: the ideas of the Enlightenment and Kant's sentence.
 
 **Key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
 
-The 18th century is also called the **age of the Enlightenment**. It lies between absolutism and the revolutions.
+The 18th century is also called the **age of the Enlightenment**. At that time kings ruled alone in many countries. This kind of rule is called **absolutism**. At the end of the century there were revolutions: people overthrew the old order.
+
+When was this? The timeline shows it.
 
 Interactive: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
 
 ### The courage to think for yourself
 
-The **Enlightenment** was a movement of thinkers in Europe. They said: every person has **reason**, the ability to think for themselves. One should not simply believe what king or church say, but test it. More followed from this idea: all people are **free** and **equal** from birth. They have **human rights**. And a king may not do whatever he wants.
+The **Enlightenment** was a movement of thinkers in Europe. They said: every person has **reason**. This means they can think for themselves. So no one should believe something just because the king or the church says it. They should test it themselves.
 
-The philosopher Immanuel Kant wrote the famous sentence in 1784:
+In this way the thinkers questioned the old order. The kings wanted to decide alone, and the church wanted to set what people believed. The thinkers answered: all people are **free** and **equal** from birth. They have **human rights**, that is, rights no one may take from them. So even a king may not do whatever he wants.
+
+The philosopher Immanuel Kant wanted people to dare to think for themselves. A philosopher thinks deeply about big questions. In 1784 Kant wrote the famous sentence:
 
 > Have the courage to use your own reason!
 >
 > – Immanuel Kant, Answering the question: What is Enlightenment?, 1784
+
+Who wrote this sentence, for whom and why? The source card shows it.
 
 Source card for Kant's sentence:
 - Question | Answer
@@ -66,17 +74,22 @@ Source card for Kant's sentence:
 - When? | 1784
 - For whom? | For educated readers of the Berlinische Monatsschrift
 - Why? | Kant wanted to encourage people to think for themselves.
-- Unintentional or intentional? | Intentional: written on purpose to convince
+- Unintentional or intentional? | Intentional: the text was meant to convince others. An unintentional source, such as a shopping list, was not.
 
-Four thinkers shaped the Enlightenment in particular. **John Locke** (England) said: every person has rights to life, freedom and property by nature. **Voltaire** (France) fought for tolerance and free opinion. **Jean-Jacques Rousseau** (France) said: power belongs to the people. And **Montesquieu** (France) wanted to divide power. That is the topic of the next page.
+Four thinkers were especially important. Each of them wanted to protect people from too much power or force.
 
-- **Enlightenment**: A movement of the 18th century: people should think for themselves with their reason. They are free and equal.
+- **John Locke** (England) said: every person has rights to life, freedom and property by nature. Property is what belongs to you.
+- **Voltaire** (France) fought for tolerance and free opinion. No one should suffer because of their faith or opinion.
+- **Jean-Jacques Rousseau** (France) said: power belongs to the people, not to a king.
+- **Montesquieu** (France) wanted to divide power so that no one could misuse it. The next page is about this.
+
+- **Enlightenment**: A movement of thinkers in the 18th century. They wanted people to think for themselves with their reason, and said: all people are free and equal.
 
 - **Reason**: The ability to think for yourself and to test things.
 
 - **Human rights**: Rights that every person has from birth, for example to life and freedom.
 
-- **Tolerance**: Letting other opinions and beliefs stand, even if you do not share them.
+- **Tolerance**: Accepting other opinions and another faith, even if you think differently.
 
 - **Source card: intentional**: "Intentional" means here: the text was made on purpose so that it is remembered or convinces. An "unintentional" source arose without this aim, for example a shopping list.
 
@@ -90,15 +103,15 @@ Four thinkers shaped the Enlightenment in particular. **John Locke** (England) s
 
 ### Exercise kant-eigene-worte
 
-- Task: A teacher says in class: "Write down what is in the book and do not think about it." Which sentence would Kant (1784, "Have the courage to use your own reason!") most likely answer with?
+- Task: A pupil is reading a book. She wants to deal with it the way Kant wanted. Which advice fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Test for yourself whether it is true, even if a book says so. – That is Kant's core: test authorities instead of parroting them.
-  - ✗ You take good notes, so you will soon know a lot. – Collecting knowledge alone is not Enlightenment. Kant wants one's own judgement.
-  - ✗ Books are unimportant, trust only your feeling. – Kant speaks of reason, not feeling, and not against books.
-  - ✗ First ask the teacher, because he knows better. – That is the opposite: letting someone else guide you.
-- Solution: Test for yourself whether it is true, even if a book says so.
-- Explanation: Enlightenment means: using your own reason and testing claims, also those of authorities.
+  - ✗ Believe only what you have seen yourself, and put the book away. – Kant is not against books. You should think for yourself about what you read.
+  - ✗ Follow the book, because learned people have already tested it all. – Then someone else does her thinking. This is just what Kant wanted people to stop.
+  - ✓ Read the book and then test for yourself whether its reasons convince you. – This is Kant's point: test things yourself instead of just repeating what others say.
+  - ✗ Think whatever you like about the book; you do not need any reasons. – Kant speaks of reason. Thinking for yourself means having reasons.
+- Solution: Read the book and then test for yourself whether its reasons convince you.
+- Explanation: Enlightenment means: using your own reason. You test what others claim, including teachers, kings and the church.
 - Link: [../?via=tutor#kant-eigene-worte](../?via=tutor#kant-eigene-worte)
 
 ### Exercise denker-ideen
@@ -106,18 +119,18 @@ Four thinkers shaped the Enlightenment in particular. **John Locke** (England) s
 - Task: Match the thinkers to their idea.
 - Answer format: match each item on the left with one on the right
 - Solution: John Locke – Every person has rights to life, freedom and property by nature.; Voltaire – Tolerance and free opinion; Rousseau – Power belongs to the people.; Kant – Have the courage to think for yourself.
-- Explanation: The four share the thought that people are free and may think for themselves. Each set his own focus.
+- Explanation: All four wanted people to be free and to think for themselves. Each of them cared most about a different thing.
 - Link: [../?via=tutor#denker-ideen](../?via=tutor#denker-ideen)
 
 ### Exercise aufklaerung-tf
 
-- Task: A king decrees: "My subjects may not read writings that criticise my decisions." Which idea of the Enlightenment is violated most by this?
+- Task: A king bans a book that criticises him. He says: "My subjects are not clever enough for it." Which answer fits the Enlightenment?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Free opinion: everyone should be allowed to test and say their opinion. – Voltaire and Kant demanded exactly this: criticism is allowed.
-  - ✗ Separation of powers: parliament must make the laws. – That is also Enlightenment, but here it is about reading and criticism.
-  - ✗ Property: everyone has a right to their possessions. – That is a thought of Locke, but here it is not about possessions.
-  - ✗ Popular sovereignty: the people choose the government. – That fits Rousseau; here it is about thinking.
-- Solution: Free opinion: everyone should be allowed to test and say their opinion.
-- Explanation: The ban hits testing and voicing opinions, the core of the Enlightenment.
+  - ✓ Every person has reason and can therefore judge criticism for themselves. – The Enlightenment thinkers believed all people have reason, not only rulers.
+  - ✗ Only learned people have reason and may therefore read criticism. – The Enlightenment thinkers said every person has reason, not only scholars.
+  - ✗ A wise king may ban books so that there is no quarrel in the country. – The thinkers wanted opinions to be voiced and tested, even if this causes quarrels.
+  - ✗ Everyone may believe anything, but no one has to test the reasons. – Freedom alone is not enough: the Enlightenment wanted people to test reasons.
+- Solution: Every person has reason and can therefore judge criticism for themselves.
+- Explanation: The Enlightenment wanted the opposite of a ban: everyone should be allowed to read criticism and judge it for themselves.
 - Link: [../?via=tutor#aufklaerung-tf](../?via=tutor#aufklaerung-tf)

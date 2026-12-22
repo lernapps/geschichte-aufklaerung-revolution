@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Aufklärung un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,15 +45,17 @@ Revolution und Reform unterscheiden; Ursachen, Anlass und Folgen am Beispiel 178
 
 ### Reform oder Revolution?
 
-Eine Stadt baut einen neuen Radweg. Eine andere schafft ihre Regierung ab und setzt eine neue ein. Das eine ist eine kleine Änderung, das andere ein Umsturz. Wo ist die Grenze? Das Wort für den Umsturz heißt **Revolution**.
+Du hast gesehen, wie in Frankreich 1789 die alte Ordnung ins Wanken geriet. War das eine **Revolution** oder nur eine Änderung?
+
+Ein Vergleich hilft: Eine Stadt baut einen neuen Radweg. Eine andere schafft ihre Regierung ab und setzt eine neue ein. Das eine ist eine kleine Änderung, das andere ein Umsturz. Für einen solchen Umsturz steht das Wort Revolution.
 
 ### Merkmale einer Revolution
 
-Eine **Revolution** ist ein tiefer und meist schneller Umbruch von Staat und Gesellschaft. Die alte Ordnung wird abgelöst, oft von unten und oft mit Gewalt. Eine **Reform** dagegen verändert Schritt für Schritt, meist von oben und auf dem Boden der alten Ordnung.
+Eine **Revolution** ist ein tiefer und meist schneller Umbruch: Staat und Zusammenleben werden ganz anders. Die alte Ordnung wird abgelöst, oft von unten, also durch das Volk, und oft mit Gewalt. Eine **Reform** dagegen verändert Schritt für Schritt, meist von oben, also durch die Herrschenden. Die alte Ordnung bleibt dabei bestehen.
 
-Wie bei 1789 fragt man bei jeder Revolution:
+Bei jeder Revolution kannst du drei Fragen stellen, so wie bei 1789:
 
-- **Ursachen:** Was war schon lange schlecht? Zum Beispiel Schulden, Ungerechtigkeit, neue Ideen.
+- **Ursachen:** Was war schon lange schlecht? Zum Beispiel Schulden, Ungerechtigkeit und der Wunsch nach neuen Rechten.
 - **Anlass:** Was löste sie aus? Zum Beispiel ein hoher Brotpreis.
 - **Folgen:** Was wurde anders? Zum Beispiel neue Rechte und eine neue Verfassung.
 
@@ -73,16 +77,18 @@ Die **Leitfrage** dieses Kapitels war: Warum wurde aus der Unzufriedenheit in Fr
 
 - Aufgabe `urteil-kapitel-2` (unten)
 
+- Aufgabe `lage-1789-erklaeren` (unten)
+
 ### Aufgabe reform-oder-revolution
 
-- Aufgabe: Ein König senkt per Gesetz die Abgaben der Bauern. Ein Jahr später stürzt das Volk den König und gründet eine Republik. Welche Aussage ordnet beides richtig ein?
+- Aufgabe: Ein König senkt per Gesetz die Abgaben der Bauern. Ein Jahr später stürzt das Volk den König und gründet eine Republik, also einen Staat ohne König. Welche Aussage ordnet beides richtig ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Erste ist eine Reform von oben, das Zweite eine Revolution, die die Ordnung ablöst. – Reform bessert die Ordnung, Revolution löst sie ab.
-  - ✗ Das Erste ist eine Revolution von oben, das Zweite eine Reform von unten. – Eine Reform ändert in Schritten, hier bleibt die Ordnung im ersten Fall.
+  - ✗ Erst eine Revolution von oben, dann eine Reform. – Eine Reform ändert in Schritten, hier bleibt die Ordnung im ersten Fall.
   - ✗ Beides sind Revolutionen, weil sich etwas ändert. – Änderung allein macht noch keine Revolution.
   - ✗ Beides sind Reformen, weil niemand gestorben ist. – Ob Menschen starben, entscheidet das nicht. Entscheidend ist, ob die Ordnung abgelöst wird.
-- Lösung: Das Erste ist eine Reform von oben, das Zweite eine Revolution, die die Ordnung ablöst.
+  - ✓ Erst eine Reform von oben, dann eine Revolution. – Reform bessert die Ordnung, Revolution löst sie ab.
+- Lösung: Erst eine Reform von oben, dann eine Revolution.
 - Erklärung: Eine Revolution ersetzt die Ordnung. Eine Reform bessert sie.
 - Link: [../?via=tutor#reform-oder-revolution](../?via=tutor#reform-oder-revolution)
 
@@ -90,7 +96,7 @@ Die **Leitfrage** dieses Kapitels war: Warum wurde aus der Unzufriedenheit in Fr
 
 - Aufgabe: Ordne drei Dinge der Revolution von 1789 zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Schulden des Staates über viele Jahre – Ursache; Der hohe Brotpreis nach der schlechten Ernte – Anlass; Die Erklärung der Menschenrechte – Folge
+- Lösung: Die Schulden des Staates über viele Jahre – Ursache; Der hohe Brotpreis nach der schlechten Ernte – Anlass; Die Erklärung der Menschen- und Bürgerrechte – Folge
 - Erklärung: Ursachen wirken lange, der Anlass löst aus, Folgen kommen danach.
 - Link: [../?via=tutor#ursache-anlass-folge](../?via=tutor#ursache-anlass-folge)
 
@@ -99,11 +105,11 @@ Die **Leitfrage** dieses Kapitels war: Warum wurde aus der Unzufriedenheit in Fr
 - Aufgabe: Ein Land wechselt ohne einen einzigen Toten seine Ordnung: Die Bürger setzen die Regierung ab und beschließen eine neue Verfassung. Ist das eine Revolution?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, denn der Kern ist der tiefe Umbruch der Ordnung, auch ohne Gewalt. – Gewalt gehört oft dazu, ist aber nicht das Merkmal.
+  - ✓ Ja, denn die ganze Ordnung wird umgewälzt. – Gewalt gehört oft dazu, ist aber nicht das Merkmal.
   - ✗ Nein, denn ohne Tote ist es nur eine Reform. – Hier wird die ganze Ordnung abgelöst. Das ist mehr als eine Reform.
   - ✗ Nein, denn eine Revolution braucht einen König, der gestürzt wird. – Es kann auch eine andere Regierung sein.
   - ✗ Ja, aber nur, wenn es länger als ein Jahr dauert. – Die Dauer ist kein Merkmal.
-- Lösung: Ja, denn der Kern ist der tiefe Umbruch der Ordnung, auch ohne Gewalt.
+- Lösung: Ja, denn die ganze Ordnung wird umgewälzt.
 - Erklärung: Entscheidend ist der Umbruch der Ordnung, nicht die Gewalt.
 - Link: [../?via=tutor#revolution-immer-gewalt](../?via=tutor#revolution-immer-gewalt)
 
@@ -112,10 +118,24 @@ Die **Leitfrage** dieses Kapitels war: Warum wurde aus der Unzufriedenheit in Fr
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lange Ursachen und ein Anlass führten dazu. Sie nützte dem Dritten Stand, Frauen blieben außen vor. – Sie trennt Ursachen und Anlass und fragt, wem es nützte.
-  - ✗ Der Hunger allein führte zur Revolution, und sie nützte nur Bauern und Frauen gleich. – Hunger war der Anlass, und Frauen hatten kaum Rechte.
-  - ✗ Die Ideen der Aufklärung führten dazu. Sie nützte dem ganzen Volk gleichermaßen. – Ideen waren eine Ursache, doch Frauen und Sklaven blieben ausgeschlossen.
-  - ✗ Der König wollte sie, und sie nützte vor allem dem Adel und dem Klerus. – Adel und Klerus verloren Vorrechte.
-- Lösung: Lange Ursachen und ein Anlass führten dazu. Sie nützte dem Dritten Stand, Frauen blieben außen vor.
+  - ✗ Teures Brot allein führte dazu. Sie nützte allen Menschen in gleicher Weise. – Es gab auch alte Ursachen, und Frauen hatten weniger Rechte.
+  - ✓ Alte Ursachen und teures Brot. Sie nützte vor allem Männern des Dritten Standes. – Sie trennt Ursachen und Anlass und fragt, wem es nützte.
+  - ✗ Alte Ursachen und teures Brot. Sie nützte Frauen und Männern in gleicher Weise. – Frauen durften nicht wählen.
+  - ✗ Die Pläne des Königs führten dazu. Sie nützte vor allem Adel und Klerus. – Adel und Klerus verloren Vorrechte.
+- Lösung: Alte Ursachen und teures Brot. Sie nützte vor allem Männern des Dritten Standes.
 - Erklärung: Eine begründete Antwort trennt Ursache und Anlass und fragt, wem es nützte.
 - Link: [../?via=tutor#urteil-kapitel-2](../?via=tutor#urteil-kapitel-2)
+
+### Aufgabe lage-1789-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Frankreich 1789 war und was die Menschen dazu brachte, sich gegen die alte Ordnung zu wehren.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich erkläre, dass Klerus und Adel Vorrechte hatten und der Dritte Stand die Last trug und kaum mitbestimmen durfte. Quelle: [/revolution/ursachen/#erklaerung](../../../revolution/ursachen/#erklaerung)
+  - P2 (Inhalt) Ich erkläre, dass der Staat Schulden hatte, der König Geld brauchte und das Brot nach einer schlechten Ernte teuer war. Quelle: [/revolution/ursachen/#erklaerung](../../../revolution/ursachen/#erklaerung)
+  - P3 (Inhalt) Ich erkläre, dass die Ideen der Aufklärung die Ordnung der Stände ungerecht erscheinen ließen. Quelle: [/revolution/ursachen/#erklaerung](../../../revolution/ursachen/#erklaerung)
+  - P4 (Inhalt) Ich erkläre, was der Dritte Stand und die Menschen in Paris wollten und warum sie handelten. Quelle: [/revolution/revolution-1789/#erklaerung](../../../revolution/revolution-1789/#erklaerung)
+  - P5 (Form) Ich verbinde die Gründe in ganzen Sätzen, zum Beispiel mit „weil“ und „deshalb“.
+- Musterantwort: In Frankreich galt 1789 noch die Ordnung der Stände. Klerus und Adel hatten Vorrechte und wollten sie behalten. Der Dritte Stand, also Bürgertum, Bauern und alle anderen, zahlte fast alle Steuern und durfte kaum mitbestimmen. Die Ideen der Aufklärung sagten aber, dass alle Menschen frei und gleich sind. Der Staat hatte hohe Schulden. Deshalb rief der König die Generalstände zusammen. Der Dritte Stand wollte mehr mitbestimmen. Weil der König das ablehnte, erklärte sich der Dritte Stand zur Nationalversammlung und schwor, bis zu einer Verfassung zusammenzubleiben. Die Menschen in Paris hungerten, weil das Brot teuer war, und hatten Angst vor den Soldaten des Königs. Deshalb holten sie sich Waffen und stürmten die Bastille.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-1789-erklaeren](../?via=tutor#lage-1789-erklaeren)

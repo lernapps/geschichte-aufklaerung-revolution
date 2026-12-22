@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,11 +45,13 @@ How Prussia and Bavaria were modernised after 1800, and what remains of it today
 
 ### After the defeat
 
-In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many said: the old state is too weak. We must renew it. Here is a sentence from the law with which the freeing of the peasants began in 1807. Everyone was free only from 1810:
+In 1806 Napoleon defeated Prussia. In the peace of 1807 Prussia lost about half of its territory. Many people in charge saw: the old state was too weak and had to be renewed. Part of this was freeing the peasants. The law for it was called the October Edict. With it the freeing began in 1807, but all peasants were free only from 1810. One sentence from it reads (Martinmas is 11 November):
 
 > After Martinmas 1810 there will be only free people.
 >
 > – König Friedrich Wilhelm III. von Preußen, October Edict (edict on easier possession and free use of landed property), 9 October 1807
+
+Who issued this law, and why? The source card answers this.
 
 Source card for the October Edict:
 - Question | Answer
@@ -55,21 +59,22 @@ Source card for the October Edict:
 - Who? | The king of Prussia, drafted with the minister Stein
 - When? | 9 October 1807
 - For whom? | For all subjects in Prussia
-- Why? | The state wanted free farmers and more economic strength after the defeat.
+- Why? | After the defeat the state wanted free peasants who would produce more.
 - Unintentional or intentional? | Intentional: issued on purpose to make law
 
 ### Reforms from above
 
-The ministers **Stein** and **Hardenberg** renewed Prussia:
+**Prussia renews itself.** The ministers **Stein** and **Hardenberg** wanted to make Prussia strong again. People were to be freer and to work for the state.
 
-- **Freeing the peasants** (1807): peasants were no longer personally bound to the landlord. Land could be bought and sold. But they had to buy their land free.
+- **Personal freedom** (from 1807): peasants were no longer personally bound to the landlord who owned the large estate. They could now move away and choose a trade. This freedom cost nothing.
+- **Land of their own:** land could now be bought and sold. Many peasants did services for their land, that is, they worked in the landlord's fields. Anyone who wanted land of their own without services had to compensate the landlord, often with part of the land. Both together are called **freeing the peasants**.
 - **Towns ordinance** (1808): towns governed themselves. Citizens elected town councils.
-- **Army** (Scharnhorst and Gneisenau): no longer mercenaries, but soon **general conscription**.
-- **Schools and university** (Humboldt): the University of Berlin was founded in 1810.
+- **Army** (Scharnhorst and Gneisenau): in the past hired mercenaries, that is, fighters for money, and only some of the subjects served. Soon all men were to serve. This is called **general conscription**.
+- **Schools and university** (Humboldt): more education was to give the state able people. The University of Berlin was founded in 1810.
 
-In **Bavaria**, too, the minister Montgelas renewed the state on the French model. In 1808 there was a constitution, serfdom was abolished and the administration was organised into ministries.
+**Bavaria follows.** Bavaria had grown larger under Napoleon. The new areas were to grow together into one state. So the minister Montgelas renewed Bavaria on the French model. In 1808 there was a constitution, that is, the highest rules of the state. Serfdom was abolished, and ministries, offices for particular tasks, ran the administration.
 
-These were **reforms**, not a revolution. They came from above, from ministers and kings, and were meant to strengthen the state. The French had shown how strong a state with free citizens can be.
+**Reform instead of revolution.** These were **reforms**, not a revolution. The changes came from above, from kings and ministers. They wanted to strengthen the state. France had shown how strong a state with free citizens can be.
 
 - **Conscription**: The duty to serve in the army. It applies to all men of a state.
 
@@ -87,31 +92,37 @@ The **key question** of this chapter was: Did Napoleon complete the revolution o
 
 - Exercise `urteil-kapitel-4` (below)
 
+- Exercise `offen-kapitel-4` (below)
+
 ### The present: what remains?
 
-You still find many ideas of this time today. The **Basic Law** of the Federal Republic of Germany contains human rights such as dignity and equality. It divides power after Montesquieu: the **Bundestag** makes the laws, the **federal government** carries them out, and **independent courts** give judgement. The ideas of 1789 were the model. But you also saw: rights have to be defended. Even today people ask who belongs.
+What from that time still counts today? The **Basic Law** of the Federal Republic of Germany protects human rights such as dignity and equality. The ideas of 1789 were a model for this.
+
+The Basic Law also divides power, as Montesquieu proposed. The **Bundestag** makes the laws, the **federal government** carries them out, and **independent courts** give judgement.
+
+But you also saw: rights do not apply by themselves. Napoleon restricted freedoms again, and women and enslaved people remained at a disadvantage. Today, too, people have to defend rights and ask who they apply to.
 
 - Exercise `gegenwart-gewalten` (below)
 
 ### Exercise reformen-folge
 
-- Task: Match the reform to its effect.
+- Task: Prussia reformed after 1806. Which change belongs to which reform?
 - Answer format: match each item on the left with one on the right
-- Solution: Freeing the peasants – Peasants are no longer personally bound to the landlord.; Towns ordinance – Towns govern themselves.; University of Berlin – Education is expanded.
-- Explanation: Each reform changed one area of the state.
+- Solution: Freeing the peasants – Someone born on an estate may now move away without permission.; Towns ordinance – Citizens elect men who decide in the town hall.; Conscription – Not only hired men fight for the king.; University of Berlin – More people are to do research and study.
+- Explanation: Each reform was meant to make the state stronger.
 - Link: [../?via=tutor#reformen-folge](../?via=tutor#reformen-folge)
 
 ### Exercise reformen-grund
 
-- Task: How can one explain that Prussia freed its peasants after 1806 although the king remained a ruler?
+- Task: Why did Prussia free its peasants after 1806, although the king still ruled alone?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ After the defeat the state wanted to strengthen itself, and free peasants made it economically more capable. – Reforms from above were meant to prevent revolution and strengthen the state.
-  - ✗ The peasants had forced the king by an uprising. – There was no uprising. The reforms came from above.
-  - ✗ Napoleon had ordered that peasants be freed all over Europe. – The reformers acted themselves. France was only a model.
-  - ✗ The king was convinced that all people are equal and wanted to apply this at once everywhere. – The reforms stayed limited: peasants had to buy their land free.
-- Solution: After the defeat the state wanted to strengthen itself, and free peasants made it economically more capable.
-- Explanation: Reformers acted after the defeat to strengthen the state.
+  - ✗ The peasants had forced the king to do it through a large uprising. – There was no uprising. The reforms came from above.
+  - ✗ Napoleon had ordered that peasants be freed everywhere in all of Europe. – The reformers acted themselves. France was only a model.
+  - ✓ After the defeat the state was to grow stronger, partly through free peasants. – Reforms from above were meant to strengthen the state. This also headed off a revolution.
+  - ✗ The king thought all people were equal and wanted to act on it at once. – The reforms had limits: for land of their own peasants had to compensate the landlord.
+- Solution: After the defeat the state was to grow stronger, partly through free peasants.
+- Explanation: The reformers acted because they wanted to strengthen the state after the defeat.
 - Link: [../?via=tutor#reformen-grund](../?via=tutor#reformen-grund)
 
 ### Exercise urteil-kapitel-4
@@ -119,18 +130,30 @@ You still find many ideas of this time today. The **Basic Law** of the Federal R
 - Task: Which statements show that Napoleon carried on ideas of the revolution? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Code civil introduced equal rights before the law. – That is an idea of 1789.
-  - ✓ German states reformed themselves on the French model. – That too shows an effect beyond France.
   - ✗ In 1802 Napoleon reintroduced slavery in the colonies. – That contradicts equality, so it is no evidence for it.
+  - ✓ The Code civil gave free men equal rights before the law. – That is an idea of 1789.
   - ✗ Napoleon had himself confirmed by the people in votes. – The votes were steered. They rather show that he restricted freedom.
-- Solution: The Code civil introduced equal rights before the law.; German states reformed themselves on the French model.
-- Explanation: Both are true at once: Napoleon carried ideas on and ended freedom.
+  - ✓ German states reformed themselves on the French model. – So his ideas also had an effect outside France.
+- Solution: The Code civil gave free men equal rights before the law.; German states reformed themselves on the French model.
+- Explanation: Both are true at once: Napoleon carried ideas of the revolution on and took freedoms away from people.
 - Link: [../?via=tutor#urteil-kapitel-4](../?via=tutor#urteil-kapitel-4)
+
+### Exercise offen-kapitel-4
+
+- Task: Explain what the princes, Emperor Francis II and the reformers in Prussia each wanted and why.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Princes: they wanted more land, subjects and titles. So they placed themselves under Napoleon's protection. Source: [/napoleon/ende-des-reiches/#erklaerung](../../../napoleon/ende-des-reiches/#erklaerung)
+  - P2 (content) Emperor Francis II: Napoleon put pressure on him, and Napoleon was not to get the crown. Source: [/napoleon/ende-des-reiches/#erklaerung](../../../napoleon/ende-des-reiches/#erklaerung)
+  - P3 (content) Reformers in Prussia: after the defeat they wanted to strengthen the state, for example through free peasants. Source: [/napoleon/reformen/#erklaerung](../../../napoleon/reformen/#erklaerung)
+- Model answer: The German princes wanted to become bigger and more powerful: more land, more subjects, higher titles. Napoleon helped them to this. So 16 of them founded the Confederation of the Rhine under his protection and left the Old Empire. Emperor Francis II was under pressure, because Napoleon demanded that he lay down the crown. Francis also wanted to stop Napoleon from claiming it. So he gave up his office. The reformers in Prussia wanted to make the state strong again, because Prussia had lost against Napoleon. So they freed the peasants and renewed towns, army and schools.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#offen-kapitel-4](../?via=tutor#offen-kapitel-4)
 
 ### Exercise gegenwart-gewalten
 
-- Task: Who does what in Germany today? Match.
+- Task: The Basic Law divides power in Germany. Who is responsible in these examples?
 - Answer format: match each item on the left with one on the right
-- Solution: The Bundestag – passes the laws; The federal government – carries out the laws; The courts – give judgement according to the laws
+- Solution: The Bundestag – The elected members vote on a new rule to protect the climate.; The federal government – A ministry makes sure that families receive their new money.; The courts – A woman argues with an office, and someone independent decides.
 - Explanation: That is Montesquieu's separation of powers in the present.
 - Link: [../?via=tutor#gegenwart-gewalten](../?via=tutor#gegenwart-gewalten)

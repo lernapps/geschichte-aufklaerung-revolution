@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Enlightenment and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,17 +45,25 @@ From the Tennis Court Oath to the storming of the Bastille: the start of the rev
 
 ### What do you think?
 
-A revolution is rarely a single day. You enter the revolution step by step into a **revolution curve**. It has five levels: 1 moderate (calm), 2 reform-minded (wants to improve things), 3 determined (pushes things through), 4 harsh (acts sharply), 5 radical (wants to overturn everything). It shows how **radical** the revolution is at the moment: whether it only wants to change something (bottom) or to overturn everything (top). First you estimate, then you say why.
+A **revolution** is a great overthrow. It rarely happens on a single day. That is why a **revolution curve** shows it step by step.
 
-Interactive: Curve of the revolution with 1 points: 1789 Tennis Court Oath: reform-minded (2). Next comes: 1789 Storming of the Bastille.
+The curve answers the question: how **radical** is the revolution at the moment? The level says how strongly and how violently someone overturns the old order. There are five levels: Level 1: moderate, Level 2: reform-minded, Level 3: determined, Level 4: harsh, Level 5: radical.
+
+The Tennis Court Oath is at Level 2: reform-minded, because the deputies wanted to change the order but used no violence. In the exercises you think about where the storming of the Bastille belongs.
+
+Interactive: Curve of the revolution with 1 points: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille.
 
 ### What happened in 1789?
 
-In May 1789 the **Estates-General** met in Versailles. This is the assembly of the representatives of the three estates. The representatives of the Third Estate wanted to vote by heads, not by estates. That would have given them more weight. The king refused. On 17 June the Third Estate declared itself the **National Assembly**: it now spoke for the whole people. The king had their hall closed. On 20 June the deputies met in a tennis court and swore the **Tennis Court Oath**.
+**Quarrel about voting.** In May 1789 the **Estates-General** met in Versailles, where the king lived. The king mainly wanted money. The representatives of the Third Estate wanted more say. So far each estate had one vote. So clergy and nobility could outvote the Third Estate. That is why it demanded to vote by heads: each representative should have one vote. The king refused because he wanted to keep the old order.
+
+**The oath.** So on 17 June the Third Estate declared itself the **National Assembly**. By this it said: we speak for the whole people. The king had their hall closed. Still the deputies (the elected representatives) did not give up. On 20 June they met in a tennis court, a hall for a ball game. There they swore the **Tennis Court Oath**: they would stay together until France had a **constitution**, that is, fixed rules for the state.
 
 > The National Assembly decides that all members swear never to separate and to meet wherever necessary, until the constitution of the kingdom stands on firm foundations.
 >
 > – Abgeordnete der Nationalversammlung, Decision in the tennis court, Versailles, 20 June 1789
+
+Who decided on the oath, when and why? The source card answers this.
 
 Source card for the Tennis Court Oath:
 - Question | Answer
@@ -66,7 +76,9 @@ Source card for the Tennis Court Oath:
 
 Picture: A black-and-white engraving of a large hall: below, many deputies crowd round a table with raised arms; above, on the gallery, spectators look on. Caption: Account (engraving, original): the Tennis Court Oath, engraving by Pierre-Gabriel Berthault after Jean-Louis Prieur, 1804. It was made 15 years after the event and shows how it was seen in hindsight.
 
-The king moved soldiers towards Paris. People in Paris were afraid and hungry. On 14 July 1789 they stormed the state prison, the **Bastille**. They were looking for weapons and powder. Only seven prisoners were inside. But the Bastille stood for the king's arbitrary rule. The storming became a sign: the people take action themselves.
+**The storming of the Bastille.** The king wanted to stay in control and moved soldiers towards Paris. The people of Paris feared that the soldiers would act against them. Besides, many were hungry because bread was expensive.
+
+To defend themselves they looked for weapons and powder. So on 14 July 1789 they stormed the state prison, the **Bastille**. Only seven prisoners were inside. But the Bastille stood for the king's arbitrary rule: he could lock people up without a court's judgement. So the storming showed: the people take action themselves.
 
 Picture: A watercolour: in front of the fortress Bastille men fight, soldiers and citizens, smoke rises. In the middle the governor is arrested. Caption: Original: "Storming of the Bastille", watercolour by Jean-Pierre Houël, 1789. The painter shows 14 July from his point of view.
 
@@ -86,9 +98,9 @@ Picture: A watercolour: in front of the fortress Bastille men fight, soldiers an
 
 ### The curve goes on
 
-Now there are two points on the curve. Next comes the Declaration of the Rights of Man. How high does it stand? You decide on the next page.
+What happened after the Bastille? The curve now shows two points. The storming of the Bastille is at Level 3: determined, because the people took up weapons but the king stayed king. Next comes the Declaration of the Rights of Man and of the Citizen. How radical was it? You think about that on the next page.
 
-Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3). Next comes: 1789 Declaration of Rights.
+Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined. Next comes: 1789 Declaration of Rights.
 
 ### Exercise reihenfolge-1789
 
@@ -100,7 +112,7 @@ Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: refo
 
 ### Exercise hoehe-bastille
 
-- Task: On the curve the Tennis Court Oath is at "reform-minded". Then the people of Paris stormed the Bastille, with violence but without overthrowing the king. The scale goes from 1 (very calm) to 5 (very radical). Which levels fit the storming of the Bastille? Choose all you can justify well.
+- Task: On the curve the Tennis Court Oath is at Level 2: reform-minded. Then the people of Paris stormed the Bastille, with violence but without overthrowing the king. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the storming of the Bastille? Choose all you can justify well.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Level 1: moderate – Storming a prison with weapons is not moderate.
@@ -117,10 +129,10 @@ Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: refo
 - Task: Why does the storming of the Bastille stand higher on the curve than the Tennis Court Oath?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ For the first time the people intervened with weapons, not only with decisions. – The oath was a decision in a hall, the storming a deed in the street.
   - ✗ The king was deposed and a republic proclaimed. – That only happened in 1792.
+  - ✓ The people now fought with weapons, not just with decisions. – The oath was a decision in a hall, the storming a deed in the street.
   - ✗ The Bastille was full of prisoners who were freed. – There were only seven prisoners. The sign was what mattered.
   - ✗ The nobility then abolished all its privileges itself. – The privileges fell in August 1789, after the Bastille, through the Assembly.
-- Solution: For the first time the people intervened with weapons, not only with decisions.
+- Solution: The people now fought with weapons, not just with decisions.
 - Explanation: Violence from below made the revolution harder, yet the king stayed in office.
 - Link: [../?via=tutor#grund-bastille](../?via=tutor#grund-bastille)
