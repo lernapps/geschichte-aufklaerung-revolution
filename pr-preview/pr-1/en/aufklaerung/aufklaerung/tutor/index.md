@@ -49,7 +49,7 @@ Reason, freedom, equality: the ideas of the Enlightenment and Kant's sentence.
 
 The 18th century is also called the **age of the Enlightenment**. At that time kings ruled alone in many countries. This kind of rule is called **absolutism**. At the end of the century there were revolutions: people overthrew the old order.
 
-When was this? The timeline shows it.
+When was this? The timeline shows it. At the top you see all of history as a bar with four ages; the dark mark below it shows the time of this page. The "close-up" has the events of that time with numbers, and the list below names them and also what came before. There is nothing to click: you just read it.
 
 Interactive: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
 

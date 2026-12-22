@@ -84,7 +84,7 @@ Aber die Rechte für „alle Menschen“ galten damals nicht für alle. Die meis
 
 - **Kolonie**: Ein Gebiet in Übersee, das zu einem fremden Staat gehört und von ihm regiert wird.
 
-- **Parlament**: Eine Versammlung gewählter Vertreter, die Gesetze beschließt.
+- **Verfassung**: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
 
 ### Üben
 

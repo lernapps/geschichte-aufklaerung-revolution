@@ -49,7 +49,7 @@ Why the revolution came in France in 1789: causes and trigger.
 
 At the end of this chapter you answer it with reasons.
 
-When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of the Sun King Louis XIV. At that time King Louis XVI rules France.
+When does this happen? The timeline shows it: the revolution begins in 1789, almost 75 years after the death of King Louis XIV. At that time King Louis XVI rules France.
 
 Interactive: Timeline: the revolution begins in 1789. Before it come absolutism (about 1661) and the Enlightenment (about 1748).
 

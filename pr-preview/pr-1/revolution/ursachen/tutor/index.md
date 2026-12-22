@@ -49,7 +49,7 @@ Warum es 1789 in Frankreich zur Revolution kam: Ursachen und Anlass.
 
 Am Ende dieses Kapitels antwortest du darauf mit Gründen.
 
-Wann spielt das? Der Zeitstrahl zeigt es: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod des Sonnenkönigs Ludwig XIV. Damals regiert in Frankreich König Ludwig XVI.
+Wann spielt das? Der Zeitstrahl zeigt es: Die Revolution beginnt 1789, knapp 75 Jahre nach dem Tod von König Ludwig XIV. Damals regiert in Frankreich König Ludwig XVI.
 
 Interaktiv: Zeitstrahl: Die Revolution beginnt 1789. Davor liegen Absolutismus (um 1661) und Aufklärung (um 1748).
 

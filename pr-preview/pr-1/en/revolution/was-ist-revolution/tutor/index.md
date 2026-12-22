@@ -51,7 +51,7 @@ A comparison helps: one town builds a new cycle path. Another town abolishes its
 
 ### Features of a revolution
 
-A **revolution** is a deep and usually quick upheaval: the state and the way people live together become quite different. The old order is replaced, often from below, that is, by the people, and often with violence. A **reform**, in contrast, changes step by step, mostly from above, that is, by the rulers. The old order stays in place.
+A **revolution** is a deep and usually quick upheaval: the state and the way people live together become quite different. The old order is replaced, often from below, that is, by the people, and often with violence. But violence or a certain length are not fixed features: what counts is that the order is replaced. A **reform**, in contrast, changes step by step, mostly from above, that is, by the rulers. The old order stays in place.
 
 With every revolution you can ask three questions, as with 1789:
 

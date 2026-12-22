@@ -53,9 +53,7 @@ Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1791 bis 1794 mit der Verfassung von 1791 und der Schreckensherrschaft 1793. Davor liegt der Beginn der Revolution 1789.
 
-Die Kurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird. Die Verfassung von 1791 schätzt du gleich selbst ein.
-
-Auf der Kurve siehst du auch vier erfundene Menschen mit ihren Zeichen: Armand de Valcourt, ein Adliger (A), Étienne Lenoir, ein Bürger aus Paris (P), Marie Thibault, eine Marktfrau (M), und Jacques Moreau, ein Bauer (B). Die Zeichen zeigen, welche Stufe sich jede Figur wünscht.
+Die Verfassung von 1791 schätzt du gleich selbst ein. Vergleiche vorher auf der Kurve, welche Stufe sich jede Figur wünscht.
 
 Interaktiv: Kurve der Revolution mit 3 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2). Als Nächstes folgt: 1791 Verfassung.
 
@@ -99,8 +97,6 @@ Interaktiv: Schaubild der Verfassung von 1791. Die Aktivbürger wählen die Gese
 - **Aktivbürger**: 1791 die Männer, die genug Steuern zahlten und deshalb wählen durften.
 
 - **Veto**: Das Recht, einen Beschluss aufzuhalten. Der König konnte 1791 Gesetze eine Zeit lang aufhalten.
-
-- **Verfassung**: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
 
 ### Üben
 
@@ -147,7 +143,7 @@ Interaktiv: Kurve der Revolution mit 4 Punkten: 1789 Ballhausschwur: reformfreud
   - ✓ Stufe 1: gemäßigt – Passt: Der König bleibt, und die Versammlung will Ruhe und Ordnung.
   - ✓ Stufe 2: reformfreudig – Passt: Die Änderungen sind groß, sollen aber eine feste Ordnung schaffen.
   - ✗ Stufe 3: entschlossen – Zu hoch: Die Versammlung wollte nun nicht weiter umstürzen, sondern ordnen.
-  - ✗ Stufe 4: hart, mit Zwang – Zu hoch: Die Verfassung legt Regeln fest und setzt nicht auf Gewalt.
+  - ✗ Stufe 4: hart – Zu hoch: Die Verfassung legt Regeln fest und setzt nicht auf Gewalt.
   - ✗ Stufe 5: radikal – Zu hoch: Man wollte die Revolution gerade beenden.
 - Lösung: Stufe 1: gemäßigt; Stufe 2: reformfreudig
 - Erklärung: Mit der Verfassung erreicht die Revolution ihren bisher ruhigsten Punkt.

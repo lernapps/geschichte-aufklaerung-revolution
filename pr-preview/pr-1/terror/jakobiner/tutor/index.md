@@ -45,9 +45,7 @@ Warum die Revolution radikaler wurde und die Jakobiner in eine Schreckensherrsch
 
 ### Die Wende zur Gewalt
 
-Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Trotzdem schickte zwei Jahre später ein Gericht Tausende Menschen in den Tod. Wie konnte das geschehen? Die Kurve misst, wie stark und wie gewaltsam die alte Ordnung umgeworfen wird. Sie zeigt, wie weit du die Revolution schon kennst.
-
-Auf der Kurve siehst du auch vier erfundene Menschen mit ihren Zeichen: Armand de Valcourt, ein Adliger (A), Étienne Lenoir, ein Bürger aus Paris (P), Marie Thibault, eine Marktfrau (M), und Jacques Moreau, ein Bauer (B). Die Zeichen zeigen, welche Stufe sich jede Figur wünscht.
+Nach der Verfassung von 1791 schien die Revolution zur Ruhe zu kommen. Trotzdem schickte zwei Jahre später ein Gericht Tausende Menschen in den Tod. Wie konnte das geschehen? Sieh auf der Kurve nach, wie weit du die Revolution schon kennst.
 
 Interaktiv: Kurve der Revolution mit 4 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1). Als Nächstes folgt: 1792 Sturz des Königs.
 
@@ -59,7 +57,7 @@ Interaktiv: Kurve der Revolution mit 4 Punkten: 1789 Ballhausschwur: reformfreud
 
 **Der Sturz des Königs.** Viele Pariser glaubten, dass der König heimlich zu den Feinden hielt. Deshalb stürmten sie im August 1792 die Tuilerien, seinen Palast. Der König wurde abgesetzt. Im September wurde Frankreich eine **Republik**, ein Staat ohne König. Im Januar 1793 wurde Ludwig XVI. als Verräter hingerichtet.
 
-**Not und Aufstand.** Das Brot blieb teuer. Die Sansculotten, Handwerker und kleine Leute aus Paris, hungerten. Deshalb verlangten sie feste Höchstpreise und harte Strafen für Verräter. 1793 führte der Konvent Höchstpreise ein, auch für Brot. Die Revolution hatte auch die Kirche dem Staat unterstellt, und Priester sollten einen Eid auf die neue Ordnung schwören. So wollte man verhindern, dass die Kirche gegen die Revolution arbeitet. Viele Priester weigerten sich, und viele Bauern hielten zu ihnen. Im Westen erhoben sich Bauern gegen Paris, weil sie ihre Priester behalten und ihre Söhne nicht in den Krieg schicken wollten. Nun fürchtete man überall Verrat.
+**Not und Aufstand.** Das Brot blieb teuer. Die Sansculotten, Handwerker und kleine Leute aus Paris, hungerten. Deshalb verlangten sie feste Höchstpreise, also Preise, die niemand überschreiten darf, und harte Strafen für Verräter. 1793 führte der Konvent Höchstpreise ein, auch für Brot. Die Revolution hatte auch die Kirche dem Staat unterstellt, und Priester sollten einen Eid auf die neue Ordnung schwören. So wollte man verhindern, dass die Kirche gegen die Revolution arbeitet. Viele Priester weigerten sich, und viele Bauern hielten zu ihnen. Im Westen erhoben sich Bauern gegen Paris, weil sie ihre Priester behalten und ihre Söhne nicht in den Krieg schicken wollten. Nun fürchtete man überall Verrat.
 
 **Wer regierte?** Die neu gewählte Versammlung der Republik hieß **Nationalkonvent**. Dort setzten sich die **Jakobiner** durch, ein politischer Club um Maximilien Robespierre. Sie wollten die Republik retten und hielten Härte dafür für nötig. Im März 1793 schuf der Konvent das **Revolutionstribunal**, ein Gericht für Menschen, die als Feinde galten. Kurz danach setzte er eine kleine Gruppe ein, den **Wohlfahrtsausschuss**. Er bekam mit der Zeit fast alle Macht. Hingerichtet wurde mit der **Guillotine**, einem Fallbeil. Wie begründete Robespierre das? Er sagte:
 
@@ -80,7 +78,7 @@ Quellenkärtchen zu Robespierres Rede:
 
 Wer hatte 1793 und 1794 die Macht? Das zeigt das Schaubild.
 
-Interaktiv: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss und das Revolutionstribunal ein. Der Ausschuss kontrolliert den Konvent. Das Tribunal verurteilt die Verdächtigen.
+Interaktiv: Schaubild der Jakobinerherrschaft. Der Konvent setzt den Wohlfahrtsausschuss und das Revolutionstribunal ein. Der Ausschuss lenkt den Konvent. Das Tribunal verurteilt die Verdächtigen.
 
 **Keine geteilte Macht mehr.** Vergleiche mit 1791: Jetzt lenkt ein kleiner Ausschuss den Konvent, und das Gericht urteilt in seinem Sinn. Deshalb konnte kaum jemand die Verfolgten schützen.
 

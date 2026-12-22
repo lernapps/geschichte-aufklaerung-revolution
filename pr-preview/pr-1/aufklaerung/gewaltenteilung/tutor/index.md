@@ -74,15 +74,17 @@ Montesquieus Lösung heißt **Gewaltenteilung**. „Gewalt“ bedeutet hier: Mac
 
 So kann keiner allein alles bestimmen. Zwei Beispiele: Will die Regierung eine neue Steuer, muss das Parlament zuerst ein Gesetz dafür beschließen. Sperrt die Regierung jemanden gegen das Gesetz ein, kann ein Gericht ihn freilassen.
 
-Wer wählt wen, und wer kontrolliert wen? Das zeigt das Schaubild.
+Wer wählt wen, und wer kontrolliert wen? Das zeigt das Schaubild. Jeder Kasten ist eine Gruppe oder eine Stelle im Staat. Farbe und Rand zeigen die Art: **Volk**, **Amt** (eine Stelle mit einer Aufgabe) oder **Versammlung** (viele, die gemeinsam entscheiden). Wer etwas mit wem tut, steht in den Sätzen darunter und auf breiten Bildschirmen auch an Pfeilen. Anklicken musst du nichts: Du liest nur ab.
 
 Interaktiv: Schaubild der Gewaltenteilung. Die Bürger wählen das Parlament. Das Parlament kontrolliert die Regierung. Die Gerichte kontrollieren Regierung und Parlament.
 
-Und wie war die Macht im Absolutismus verteilt? Das zeigt das nächste Schaubild zum Vergleich. Alle Linien führen zum König in der Mitte, denn er hat die ganze Macht: Er macht die Gesetze, lässt sie ausführen und ist der oberste Richter. Adel und Untertanen, also alle, über die der König herrscht, müssen ihm gehorchen. Bei der Gewaltenteilung dagegen kontrollieren sich mehrere Stellen.
+Und wie war die Macht im Absolutismus verteilt? Das zeigt das nächste Schaubild zum Vergleich. Neu ist der **Herrscher**, der König: Bei ihm liegt die ganze Macht. Er macht die Gesetze, lässt sie ausführen und ist der oberste Richter. Adel und Untertanen, also alle, über die der König herrscht, müssen ihm gehorchen. Bei der Gewaltenteilung dagegen kontrollieren sich mehrere Stellen.
 
 Interaktiv: Schaubild des Absolutismus in Sonnenform. Der König ernennt die Minister. Die Minister beraten den König. Adel und Untertanen gehorchen dem König. Die Untertanen zahlen Steuern an den König.
 
 - **Gewaltenteilung**: Die Macht im Staat ist auf Gesetzgebung, Regierung und Gerichte verteilt. Sie kontrollieren sich gegenseitig, damit niemand die Macht missbraucht.
+
+- **Parlament**: Eine Versammlung gewählter Vertreter, die Gesetze beschließt.
 
 ### Üben
 

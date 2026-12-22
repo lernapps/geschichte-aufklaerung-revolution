@@ -51,7 +51,7 @@ Ein Vergleich hilft: Eine Stadt baut einen neuen Radweg. Eine andere schafft ihr
 
 ### Merkmale einer Revolution
 
-Eine **Revolution** ist ein tiefer und meist schneller Umbruch: Staat und Zusammenleben werden ganz anders. Die alte Ordnung wird abgelöst, oft von unten, also durch das Volk, und oft mit Gewalt. Eine **Reform** dagegen verändert Schritt für Schritt, meist von oben, also durch die Herrschenden. Die alte Ordnung bleibt dabei bestehen.
+Eine **Revolution** ist ein tiefer und meist schneller Umbruch: Staat und Zusammenleben werden ganz anders. Die alte Ordnung wird abgelöst, oft von unten, also durch das Volk, und oft mit Gewalt. Gewalt und eine bestimmte Dauer sind aber keine festen Merkmale: Entscheidend ist, dass die Ordnung abgelöst wird. Eine **Reform** dagegen verändert Schritt für Schritt, meist von oben, also durch die Herrschenden. Die alte Ordnung bleibt dabei bestehen.
 
 Bei jeder Revolution kannst du drei Fragen stellen, so wie bei 1789:
 

@@ -49,7 +49,7 @@ Vernunft, Freiheit, Gleichheit: die Ideen der Aufklärung und Kants Satz.
 
 Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Damals herrschten in vielen Ländern Könige allein. Diese Herrschaft heißt **Absolutismus**. Am Ende des Jahrhunderts kam es zu Revolutionen: Menschen stürzten die alte Ordnung.
 
-Wann war das? Der Zeitstrahl zeigt es.
+Wann war das? Der Zeitstrahl zeigt es. Oben siehst du die ganze Geschichte als Balken mit vier Epochen; der dunkle Strich darunter markiert die Zeit dieser Seite. Im „Ausschnitt“ stehen die Ereignisse dieser Zeit mit Nummern, die Liste darunter nennt sie und auch das, was schon davor war. Anklicken musst du nichts: Du liest nur ab.
 
 Interaktiv: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
 

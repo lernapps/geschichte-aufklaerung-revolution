@@ -74,15 +74,17 @@ Montesquieu's solution is called **separation of powers**. "Power" here means po
 
 So no one can decide everything alone. Two examples: if the government wants a new tax, parliament must first pass a law for it. If the government locks someone up against the law, a court can set this person free.
 
-Who elects whom, and who checks whom? The diagram shows it.
+Who elects whom, and who checks whom? The diagram shows it. Each box is a group or a body in the state. Colour and border show the kind: **people**, **office** (a body with a task) or **assembly** (many who decide together). Who does what to whom is said in the sentences below, and on wide screens also on arrows. There is nothing to click: you just read it.
 
 Interactive: Diagram of the separation of powers. The citizens elect parliament. Parliament checks the government. The courts check government and parliament.
 
-And how was power spread in absolutism? The next diagram shows it for comparison. All lines lead to the king in the middle, because he has all the power. He makes the laws, has them carried out and is the highest judge. Nobility and subjects, that is, all the people the king rules over, have to obey him. With separation of powers, by contrast, several bodies check one another.
+And how was power spread in absolutism? The next diagram shows it for comparison. New here is the **ruler**, the king: all power lies with him. He makes the laws, has them carried out and is the highest judge. Nobility and subjects, that is, all the people the king rules over, have to obey him. With separation of powers, by contrast, several bodies check one another.
 
 Interactive: Diagram of absolutism in sun form. The king appoints the ministers. The ministers advise the king. Nobility and subjects obey the king. The subjects pay taxes to the king.
 
 - **Separation of powers**: Power in the state is divided between legislature, government and courts. They check one another so that no one misuses power.
+
+- **Parliament**: An assembly of elected representatives that passes laws.
 
 ### Practise
 

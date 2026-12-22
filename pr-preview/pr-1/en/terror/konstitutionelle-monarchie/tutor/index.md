@@ -53,9 +53,7 @@ When does this chapter take place? The timeline shows it.
 
 Interactive: Timeline of modern times. Marked are the years 1791 to 1794 with the constitution of 1791 and the Reign of Terror in 1793. Before it comes the start of the revolution in 1789.
 
-The curve measures how strongly and how violently the old order is overthrown. You will soon judge the constitution of 1791 yourself.
-
-On the curve you also see four invented people with their marks: Armand de Valcourt, a nobleman (A), Étienne Lenoir, a townsman from Paris (P), Marie Thibault, a market woman (M), and Jacques Moreau, a farmer (F). The marks show which level each of them wishes for.
+You will soon judge the constitution of 1791 yourself. First compare on the curve which level each character wishes for.
 
 Interactive: Curve of the revolution with 3 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2). Next comes: 1791 Constitution.
 
@@ -99,8 +97,6 @@ Interactive: Diagram of the constitution of 1791. The active citizens elect the 
 - **Active citizens**: In 1791 the men who paid enough taxes and therefore were allowed to vote.
 
 - **Veto**: The right to hold up a decision. In 1791 the king could hold up laws for a time.
-
-- **Constitution**: The most important law of a state. It lays down who may decide what.
 
 ### Practise
 
@@ -147,7 +143,7 @@ Interactive: Curve of the revolution with 4 points: 1789 Tennis Court Oath: refo
   - ✓ Level 1: moderate – This fits: the king stays, and the Assembly wants calm and order.
   - ✓ Level 2: reform-minded – This fits: the changes are big, but meant to create a firm order.
   - ✗ Level 3: determined – Too high: the Assembly now wanted to put things in order, not overthrow more.
-  - ✗ Level 4: harsh, by force – Too high: the constitution sets rules and does not rely on violence.
+  - ✗ Level 4: harsh – Too high: the constitution sets rules and does not rely on violence.
   - ✗ Level 5: radical – Too high: people wanted to end the revolution.
 - Solution: Level 1: moderate; Level 2: reform-minded
 - Explanation: With the constitution the revolution reaches its calmest point so far.

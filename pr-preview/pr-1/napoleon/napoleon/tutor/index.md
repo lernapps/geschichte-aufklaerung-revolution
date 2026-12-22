@@ -89,7 +89,7 @@ Bild: Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte
 
 **Kriege in Europa.** Als Kaiser führte Napoleon viele Kriege, vor allem, weil er seine Macht ausdehnen wollte. Manchmal begannen auch seine Gegner den Krieg. 1805 besiegte er bei Austerlitz Österreich und Russland, danach Preußen. Bis 1810 beherrschte er große Teile Europas. Manche Länder gehörten nun zu Frankreich. Andere blieben Staaten, mussten aber tun, was Napoleon verlangte. In Spanien setzte er seinen Bruder Joseph als König ein.
 
-Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Du kannst zwischen den Jahren umschalten. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
+Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Mit den drei Knöpfen darüber wechselst du das Jahr. Jedes Gebiet hat eine Farbe und ein Muster, die Liste darunter nennt die Namen; die Punkte sind Städte. Auf schmalen Bildschirmen stehen in der Karte Buchstaben statt Namen. Dick umrandet und mit „neu“ ist, was sich gegenüber der Karte davor geändert hat. 1810 hingen auch Italien, Spanien und das Herzogtum Warschau, im heutigen Polen, von Napoleon ab. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
 
 Interaktiv: Karte von Europa in drei Ständen. 1789 stehen Frankreich und das Heilige Römische Reich nebeneinander. 1799 ist Frankreich größer und von abhängigen Republiken umgeben. 1810 reicht Napoleons Einfluss von Spanien bis Polen: Kaiserreich, Rheinbund, abhängige Staaten.
 
@@ -113,7 +113,7 @@ Interaktiv: Karte von Europa in drei Ständen. 1789 stehen Frankreich und das He
 
 ### Die Kurve ist komplett
 
-Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder bei „gemäßigt“, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
+Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder auf Stufe 1: gemäßigt, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
 
 Interaktiv: Kurve der Revolution mit 9 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1); 1792 Sturz des Königs: hart (4); 1793 Schreckensherrschaft: radikal (5); 1794 Sturz Robespierres: entschlossen (3); 1799 Napoleon übernimmt die Macht: reformfreudig (2); 1804 Kaiser Napoleon: gemäßigt (1).
 
@@ -145,14 +145,14 @@ Interaktiv: Kurve der Revolution mit 9 Punkten: 1789 Ballhausschwur: reformfreud
 
 ### Aufgabe hoehe-napoleon
 
-- Aufgabe: Auf der Kurve steht der Staatsstreich von 1799 bei „reformfreudig“. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von 1 (gemäßigt) bis 5 (radikal). Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
+- Aufgabe: Auf der Kurve steht „Napoleon übernimmt die Macht“ (1799) auf Stufe 2: reformfreudig. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von Stufe 1: gemäßigt bis Stufe 5: radikal. Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Auf Stufe 1: gemäßigt – Der Kaiser sorgt für Ordnung und beendet den Umbruch.
-  - ✓ Auf Stufe 2: reformfreudig – Er führt auch Neues ein, zum Beispiel das Gesetzbuch.
-  - ✗ Auf Stufe 4: hart – Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen.
-  - ✗ Auf Stufe 5: radikal – Nein: Die Revolution wird beendet, nicht weitergetrieben.
-- Lösung: Auf Stufe 1: gemäßigt; Auf Stufe 2: reformfreudig
+  - ✓ Stufe 1: gemäßigt – Der Kaiser sorgt für Ordnung und beendet den Umbruch.
+  - ✓ Stufe 2: reformfreudig – Er führt auch Neues ein, zum Beispiel das Gesetzbuch.
+  - ✗ Stufe 4: hart – Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen.
+  - ✗ Stufe 5: radikal – Nein: Die Revolution wird beendet, nicht weitergetrieben.
+- Lösung: Stufe 1: gemäßigt; Stufe 2: reformfreudig
 - Erklärung: Die Kurve endet unten: Nach der Schreckensherrschaft herrscht wieder ein einzelner Mann.
 - Link: [../?via=tutor#hoehe-napoleon](../?via=tutor#hoehe-napoleon)
 

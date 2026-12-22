@@ -89,7 +89,7 @@ Picture: A large painting of a coronation in Notre-Dame: in the middle Napoleon 
 
 **Wars in Europe.** As emperor Napoleon fought many wars, mainly because he wanted to extend his power. Sometimes his enemies started the war too. In 1805 he defeated Austria and Russia at Austerlitz, then Prussia. By 1810 he ruled large parts of Europe. Some countries now belonged to France. Others remained states but had to do what Napoleon demanded. In Spain he made his brother Joseph king.
 
-How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. You can switch between the years. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
+How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. The three buttons above it switch the year. Each area has a colour and a pattern, and the list below gives the names; the dots are towns. On narrow screens the map shows letters instead of names. A thick border and "new" mark what has changed since the map before. In 1810 Italy, Spain and the Duchy of Warsaw, in today's Poland, also depended on Napoleon. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
 
 Interactive: Map of Europe in three stages. In 1789 France and the Holy Roman Empire stand side by side. In 1799 France is larger and surrounded by dependent republics. In 1810 Napoleon's influence reaches from Spain to Poland: Empire, Confederation of the Rhine, dependent states.
 
@@ -113,7 +113,7 @@ Interactive: Map of Europe in three stages. In 1789 France and the Holy Roman Em
 
 ### The curve is complete
 
-How does the revolution end? The complete curve shows all events. At the end it is back at "moderate", because Napoleon created order. In return people had less say.
+How does the revolution end? The complete curve shows all events. At the end it is back at Level 1: moderate, because Napoleon created order. In return people had less say.
 
 Interactive: Curve of the revolution with 9 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2); 1791 Constitution: moderate (1); 1792 Fall of the king: harsh (4); 1793 Reign of Terror: radical (5); 1794 Fall of Robespierre: determined (3); 1799 Napoleon takes power: reform-minded (2); 1804 Emperor Napoleon: moderate (1).
 
@@ -145,14 +145,14 @@ Interactive: Curve of the revolution with 9 points: 1789 Tennis Court Oath: refo
 
 ### Exercise hoehe-napoleon
 
-- Task: On the curve the coup of 1799 stands at "reform-minded". In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from 1 (moderate) to 5 (radical). Which levels fit the Empire? Choose all you can justify.
+- Task: On the curve "Napoleon takes power" (1799) stands at Level 2: reform-minded. In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the Empire? Choose all you can justify.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ At level 1: moderate – The emperor keeps order and ends the upheaval.
-  - ✓ At level 2: reform-minded – He also brings in new things, for example the law book.
-  - ✗ At level 4: harsh – The Reign of Terror is over. Napoleon is harsh mainly towards other countries, with wars.
-  - ✗ At level 5: radical – No: the revolution is ended, not driven further.
-- Solution: At level 1: moderate; At level 2: reform-minded
+  - ✓ Level 1: moderate – The emperor keeps order and ends the upheaval.
+  - ✓ Level 2: reform-minded – He also brings in new things, for example the law book.
+  - ✗ Level 4: harsh – The Reign of Terror is over. Napoleon is harsh mainly towards other countries, with wars.
+  - ✗ Level 5: radical – No: the revolution is ended, not driven further.
+- Solution: Level 1: moderate; Level 2: reform-minded
 - Explanation: The curve ends low: after the Reign of Terror one man rules again.
 - Link: [../?via=tutor#hoehe-napoleon](../?via=tutor#hoehe-napoleon)
 

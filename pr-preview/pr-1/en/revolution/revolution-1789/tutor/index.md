@@ -51,7 +51,9 @@ The curve answers the question: how **radical** is the revolution at the moment?
 
 The Tennis Court Oath is at Level 2: reform-minded, because the deputies wanted to change the order but used no violence. In the exercises you think about where the storming of the Bastille belongs.
 
-Interactive: Curve of the revolution with 1 points: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille.
+How to read the curve: the events run from left to right, the five levels from bottom to top. Each point has a number, and the list below names it. The "?" is the next event. There is nothing to click in the curve: you answer in the exercises.
+
+Interactive: Curve of the revolution with 1 point: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille.
 
 ### What happened in 1789?
 
@@ -132,7 +134,7 @@ Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: Leve
   - ✗ The king was deposed and a republic proclaimed. – That only happened in 1792.
   - ✓ The people now fought with weapons, not just with decisions. – The oath was a decision in a hall, the storming a deed in the street.
   - ✗ The Bastille was full of prisoners who were freed. – There were only seven prisoners. The sign was what mattered.
-  - ✗ The nobility then abolished all its privileges itself. – The privileges fell in August 1789, after the Bastille, through the Assembly.
+  - ✗ The Tennis Court Oath was not yet about a new order. – It was: the deputies wanted a constitution, that is, new rules for the state.
 - Solution: The people now fought with weapons, not just with decisions.
 - Explanation: Violence from below made the revolution harder, yet the king stayed in office.
 - Link: [../?via=tutor#grund-bastille](../?via=tutor#grund-bastille)

@@ -45,9 +45,7 @@ Why the revolution became more radical and the Jacobins led it into a Reign of T
 
 ### The turn to violence
 
-After the constitution of 1791 the revolution seemed to be calming down. Yet two years later a court was sending thousands of people to their deaths. How could this happen? The curve measures how strongly and how violently the old order is overthrown. It shows how far you already know the revolution.
-
-On the curve you also see four invented people with their marks: Armand de Valcourt, a nobleman (A), Étienne Lenoir, a townsman from Paris (P), Marie Thibault, a market woman (M), and Jacques Moreau, a farmer (F). The marks show which level each of them wishes for.
+After the constitution of 1791 the revolution seemed to be calming down. Yet two years later a court was sending thousands of people to their deaths. How could this happen? Check on the curve how far you already know the revolution.
 
 Interactive: Curve of the revolution with 4 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2); 1791 Constitution: moderate (1). Next comes: 1792 Fall of the king.
 
@@ -59,7 +57,7 @@ Interactive: Curve of the revolution with 4 points: 1789 Tennis Court Oath: refo
 
 **The fall of the king.** Many Parisians believed that the king was secretly siding with the enemy. That is why they stormed the Tuileries, his palace, in August 1792. The king was removed. In September France became a **republic**, a state without a king. In January 1793 Louis XVI was executed as a traitor.
 
-**Hardship and rising.** Bread stayed expensive. The sans-culottes, craftsmen and ordinary people from Paris, were hungry. That is why they demanded fixed maximum prices and harsh punishment for traitors. In 1793 the Convention introduced maximum prices, also for bread. The revolution had also put the church under the state, and priests were to swear an oath to the new order. This was meant to stop the church from working against the revolution. Many priests refused, and many farmers stood by them. In the west farmers rose against Paris, because they wanted to keep their priests and did not want to send their sons to war. Now people feared treason everywhere.
+**Hardship and rising.** Bread stayed expensive. The sans-culottes, craftsmen and ordinary people from Paris, were hungry. That is why they demanded fixed maximum prices, that is, prices no one may go above, and harsh punishment for traitors. In 1793 the Convention introduced maximum prices, also for bread. The revolution had also put the church under the state, and priests were to swear an oath to the new order. This was meant to stop the church from working against the revolution. Many priests refused, and many farmers stood by them. In the west farmers rose against Paris, because they wanted to keep their priests and did not want to send their sons to war. Now people feared treason everywhere.
 
 **Who ruled?** The newly elected assembly of the republic was called the **National Convention**. There the **Jacobins**, a political club around Maximilien Robespierre, gained the upper hand. They wanted to save the republic and thought harshness was needed for this. In March 1793 the Convention set up the **Revolutionary Tribunal**, a court for people who were seen as enemies. Soon afterwards it appointed a small group, the **Committee of Public Safety**. In time this group gained almost all power. Executions were carried out with the **guillotine**, a falling blade. How did Robespierre justify this? He said:
 
@@ -80,7 +78,7 @@ Source card for Robespierre's speech:
 
 Who held power in 1793 and 1794? The diagram shows it.
 
-Interactive: Diagram of Jacobin rule. The Convention appoints the Committee of Public Safety and the Revolutionary Tribunal. The Committee controls the Convention. The Tribunal condemns the suspects.
+Interactive: Diagram of Jacobin rule. The Convention sets up the Committee of Public Safety and the Revolutionary Tribunal. The Committee steers the Convention. The Tribunal condemns the suspects.
 
 **Power no longer divided.** Compare with 1791: now a small committee steers the Convention, and the court judges as the committee wants. That is why hardly anyone could protect the persecuted.
 

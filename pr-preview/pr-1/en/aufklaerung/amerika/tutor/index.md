@@ -84,7 +84,7 @@ But the rights of "all men" did not apply to everyone then. Most enslaved people
 
 - **Colony**: A territory overseas that belongs to a foreign state and is governed by it.
 
-- **Parliament**: An assembly of elected representatives that passes laws.
+- **Constitution**: The most important law of a state. It lays down who may decide what.
 
 ### Practise
 

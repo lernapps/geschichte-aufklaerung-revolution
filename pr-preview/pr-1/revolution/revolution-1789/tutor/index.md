@@ -51,7 +51,9 @@ Die Kurve beantwortet die Frage: Wie **radikal** ist die Revolution gerade? Die 
 
 Der Ballhausschwur steht auf Stufe 2: reformfreudig, weil die Abgeordneten die Ordnung ändern wollten, aber keine Gewalt nutzten. Bei den Übungen überlegst du, wo der Sturm auf die Bastille steht.
 
-Interaktiv: Kurve der Revolution mit 1 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig. Als Nächstes folgt: 1789 Sturm auf die Bastille.
+So liest du die Kurve: Von links nach rechts stehen die Ereignisse, von unten nach oben die fünf Stufen. Jeder Punkt hat eine Nummer, die Liste darunter nennt ihn. Das „?“ ist das nächste Ereignis. In der Kurve klickst du nichts an: Du antwortest in den Übungen.
+
+Interaktiv: Kurve der Revolution mit 1 Punkt: 1789 Ballhausschwur: Stufe 2: reformfreudig. Als Nächstes folgt: 1789 Sturm auf die Bastille.
 
 ### Was geschah 1789?
 
@@ -132,7 +134,7 @@ Interaktiv: Kurve der Revolution mit 2 Punkten: 1789 Ballhausschwur: Stufe 2: re
   - ✗ Der König wurde dabei abgesetzt und eine Republik ausgerufen. – Das geschah erst 1792.
   - ✓ Zum ersten Mal griff das Volk mit Waffen ein, nicht nur mit Beschlüssen. – Der Schwur war eine Entscheidung im Saal, der Sturm eine Tat auf der Straße.
   - ✗ Die Bastille war voll von Gefangenen, die befreit wurden. – Es waren nur sieben Gefangene. Wichtig war das Zeichen.
-  - ✗ Der Adel schaffte danach alle seine Vorrechte selbst ab. – Die Vorrechte fielen im August 1789, nach der Bastille, durch die Versammlung.
+  - ✗ Beim Ballhausschwur ging es noch nicht um eine neue Ordnung. – Doch: Die Abgeordneten wollten eine Verfassung, also neue Regeln für den Staat.
 - Lösung: Zum ersten Mal griff das Volk mit Waffen ein, nicht nur mit Beschlüssen.
 - Erklärung: Gewalt von unten machte die Revolution härter, doch der König blieb im Amt.
 - Link: [../?via=tutor#grund-bastille](../?via=tutor#grund-bastille)

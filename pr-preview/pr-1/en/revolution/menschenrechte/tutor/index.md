@@ -70,7 +70,7 @@ Source card for article 1:
 
 Four invented characters go with you: Armand de Valcourt, a nobleman (sign A, as in aristocrat), Étienne Lenoir, a townsman from Paris (P, as in Paris), Marie Thibault, a market woman (M, as in Marie), and Jacques Moreau, a farmer (F, as in farmer).
 
-How radical do they want the revolution to be? The curve shows it.
+How radical do they want the revolution to be? The curve shows it. Each character has a mark there with its own shape and letter. It stands at the level the character wishes for at each event.
 
 Interactive: Curve of the revolution with 2 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined. Next comes: 1789 Declaration of Rights.
 
@@ -92,7 +92,7 @@ What did people think of the declaration? That depended on their situation. Here
 
 **Jacques Moreau** (farmer, invented): "If the dues to the lord fall away, every word counts for me. But first the land must be mine."
 
-On the curve above, the letters A, P, M and F show which level each character wishes for (A = Armand, P = Étienne, M = Marie, F = Jacques). That is their opinion, not proof.
+The marks on the curve above are the opinion of the characters, not proof.
 
 What is left of the declaration? **Today** its most important idea, the protection of every person, stands in the **Basic Law** of the Federal Republic of Germany of 1949:
 

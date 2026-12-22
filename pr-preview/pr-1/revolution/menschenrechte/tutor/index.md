@@ -70,7 +70,7 @@ Quellenkärtchen zu Artikel 1:
 
 Vier erfundene Figuren begleiten dich: Armand de Valcourt, ein Adliger (Zeichen A, wie Adel), Étienne Lenoir, ein Bürger aus Paris (P, wie Paris), Marie Thibault, eine Marktfrau (M, wie Marie), und Jacques Moreau, ein Bauer (B, wie Bauer).
 
-Wie radikal wünschen sie sich die Revolution? Das zeigt die Kurve.
+Wie radikal wünschen sie sich die Revolution? Das zeigt die Kurve. Jede Figur hat dort ein Zeichen mit eigener Form und ihrem Buchstaben. Es steht auf der Stufe, die sie sich beim jeweiligen Ereignis wünscht.
 
 Interaktiv: Kurve der Revolution mit 2 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig; 1789 Sturm auf die Bastille: Stufe 3: entschlossen. Als Nächstes folgt: 1789 Menschenrechte.
 
@@ -92,7 +92,7 @@ Was hielten die Menschen von der Erklärung? Das hing von ihrer Lage ab. Hier sp
 
 **Jacques Moreau** (Bauer, erfunden): „Wenn die Abgaben an den Grundherrn wegfallen, zählt für mich jedes Wort. Aber erst muss das Land mir gehören.“
 
-Auf der Kurve oben zeigen die Buchstaben A, P, M und B, welche Stufe sich jede Figur wünscht (A = Armand, P = Étienne, M = Marie, B = Jacques). Das ist ihre Meinung, kein Beweis.
+Die Zeichen auf der Kurve oben sind die Meinung der Figuren, kein Beweis.
 
 Was ist von der Erklärung geblieben? **Heute** steht ihr wichtigster Gedanke, der Schutz jedes Menschen, im **Grundgesetz** der Bundesrepublik Deutschland von 1949:
 
