@@ -45,9 +45,11 @@ Recap: the Empire and the imperial coronation.
 
 Can you do this already?
 
-- **The Holy Roman Empire:** I can explain what the Holy Roman Empire was.
+- **Origin of the Holy Roman Empire:** I can explain how the Holy Roman Empire arose and what it was.
 
-The **Holy Roman Empire** was not a single state. Many towns and principalities belonged to it, that is, areas ruled by a prince. An emperor stood above them all. In short it is also called the Old Empire.
+It began with King Otto the Great: he ruled the German lands and conquered parts of Italy, and in 962 the pope crowned him emperor in Rome. His rule grew into the **Holy Roman Empire**, in short the Old Empire.
+
+It was not a single state. Many towns and principalities belonged to it, that is, areas ruled by a prince. The emperor stood above them all.
 
 - **Imperial coronation in the year 800:** I can say who crowned Charlemagne emperor in the year 800. At the coronation the pope put the crown on Charlemagne.
 

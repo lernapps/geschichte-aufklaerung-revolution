@@ -45,9 +45,11 @@ Wiederholung: Reich und Kaiserkrönung.
 
 Kannst du das schon?
 
-- **Das Heilige Römische Reich:** Ich kann erklären, was das Heilige Römische Reich war.
+- **Entstehung des Heiligen Römischen Reiches:** Ich kann erklären, wie das Heilige Römische Reich entstand und was es war.
 
-Das **Heilige Römische Reich** war kein einheitlicher Staat. Zu ihm gehörten viele Städte und Fürstentümer, also Gebiete, in denen ein Fürst regierte. Über allen stand ein Kaiser. Man nennt es auch kurz das Alte Reich.
+Es begann mit König Otto dem Großen: Er herrschte über die deutschen Gebiete und eroberte Teile Italiens, und 962 krönte ihn der Papst in Rom zum Kaiser. Aus seiner Herrschaft wurde das **Heilige Römische Reich**, kurz das Alte Reich.
+
+Es war kein einheitlicher Staat. Zu ihm gehörten viele Städte und Fürstentümer, also Gebiete, in denen ein Fürst regierte. Über allen stand der Kaiser.
 
 - **Kaiserkrönung im Jahr 800:** Ich kann sagen, wer Karl den Großen im Jahr 800 zum Kaiser krönte. Bei der Krönung setzte der Papst Karl die Krone auf.
 
