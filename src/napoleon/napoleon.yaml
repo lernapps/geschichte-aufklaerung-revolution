@@ -1,0 +1,874 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Napoleon: Herrscher über Europa"
+  en: "Napoleon: ruler of Europe"
+description:
+  de: Wie Napoleon an die Macht kam, sich zum Kaiser krönte und große Teile Europas beherrschte.
+  en: How Napoleon came to power, crowned himself emperor and ruled large parts of Europe.
+competencies:
+  - napoleon
+scope:
+  de: |
+    Nach der Schreckensherrschaft regierte in Frankreich das schwache Direktorium (fünf Männer). General Napoleon Bonaparte, 1769 auf Korsika geboren, stürzte es am 9. November 1799 durch einen Staatsstreich; viele waren der Unruhe müde. Er wurde Erster Konsul, 1802 Konsul auf Lebenszeit und krönte sich im Dezember 1804 selbst zum Kaiser der Franzosen (der Papst salbte ihn, krönte ihn aber nicht; im Jahr 800 hatte der Papst Karl den Großen gekrönt). Der Code civil gab allen freien Männern in Frankreich gleiche Rechte vor dem Gesetz und schützte das Eigentum; Ehefrauen mussten ihrem Mann gehorchen und durften ohne seine Erlaubnis nichts verkaufen. 1802 führte er die Sklaverei in den Kolonien wieder ein, weil die Zuckerplantagen viel Geld brachten. Er ließ abstimmen, aber nicht geheim, und zensierte die Zeitungen. Durch Kriege, die er vor allem für mehr Macht führte (manchmal begannen die Gegner), beherrschte er bis 1810 große Teile Europas; in Spanien wurde sein Bruder Joseph König. Leitfrage: Er vollendete die Revolution teils und beendete sie teils.
+  en: |
+    After the Reign of Terror the weak Directory (five men) governed France. General Napoleon Bonaparte, born on Corsica in 1769, overthrew it on 9 November 1799 in a coup; many were tired of unrest. He became First Consul, consul for life in 1802 and crowned himself Emperor of the French in December 1804 (the pope anointed him but did not crown him; in 800 the pope had crowned Charlemagne). The Code civil gave all free men in France equal rights before the law and protected property; wives had to obey their husbands and could not sell anything without permission. In 1802 he reintroduced slavery in the colonies because the sugar plantations brought in much money. He held votes, but not secret ones, and censored the newspapers. Through wars, fought mainly for more power (sometimes his enemies started them), he ruled large parts of Europe by 1810; in Spain his brother Joseph became king. Key question: he partly completed and partly ended the revolution.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage
+      en: Key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage:** Hat Napoleon die Revolution vollendet oder beendet?
+
+            Nach dem Ende der Schreckensherrschaft regierte in Frankreich das **Direktorium**. Das war eine Regierung aus fünf Männern. Sie war schwach und konnte die Unruhe im Land nicht beenden. Das nutzte ein junger General aus: Napoleon Bonaparte.
+
+            Wann regierte Napoleon? Das zeigt der Zeitstrahl.
+          en: |
+            **Key question:** Did Napoleon complete the revolution or end it?
+
+            After the end of the Reign of Terror the **Directory** governed France. This was a government of five men. It was weak and could not end the unrest in the country. A young general took advantage of this: Napoleon Bonaparte.
+
+            When did Napoleon rule? The timeline shows it.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1799
+            bis: 1815
+            name:
+              de: Napoleon
+              en: Napoleon
+          frueher:
+            - name:
+                de: Revolution beginnt
+                en: Revolution begins
+              jahr: 1789
+          ereignisse:
+            - name:
+                de: Napoleon übernimmt die Macht
+                en: Napoleon takes power
+              jahr: 1799
+            - name:
+                de: Kaiser Napoleon
+                en: Emperor Napoleon
+              jahr: 1804
+          texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: large timeline"
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
+            satz:
+              de: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1799 bis 1815 mit Napoleons Machtübernahme 1799 und seiner Kaiserkrönung 1804. Davor liegt der Beginn der Revolution 1789.
+              en: Timeline of modern times. Marked are the years 1799 to 1815 with Napoleon taking power in 1799 and his coronation in 1804. Before it comes the start of the revolution in 1789.
+        nojs:
+          de: Zeitstrahl der Neuzeit. Markiert sind die Jahre 1799 bis 1815 mit Napoleons Machtübernahme 1799 und seiner Kaiserkrönung 1804. Davor liegt der Beginn der Revolution 1789.
+          en: Timeline of modern times. Marked are the years 1799 to 1815 with Napoleon taking power in 1799 and his coronation in 1804. Before it comes the start of the revolution in 1789.
+      - type: text
+        text:
+          de: |
+            Wie verlief die Revolution bisher? Die Kurve zeigt, wie gemäßigt oder radikal jedes Ereignis war. Als Nächstes folgt 1799: Napoleon übernimmt die Macht.
+          en: |
+            How has the revolution gone so far? The curve shows how moderate or radical each event was. Next comes 1799: Napoleon takes power.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+            - jahr: 1789
+              name:
+                de: Menschenrechte
+                en: Declaration of Rights
+              stufe: 2
+            - jahr: 1791
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 1
+            - jahr: 1792
+              name:
+                de: Sturz des Königs
+                en: Fall of the king
+              stufe: 4
+            - jahr: 1793
+              name:
+                de: Schreckensherrschaft
+                en: Reign of Terror
+              stufe: 5
+            - jahr: 1794
+              name:
+                de: Sturz Robespierres
+                en: Fall of Robespierre
+              stufe: 3
+          offen:
+            jahr: 1799
+            name:
+              de: Napoleon übernimmt die Macht
+              en: Napoleon takes power
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+                - 2
+                - 1
+                - 1
+                - 2
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+                - 2
+                - 3
+                - 2
+                - 2
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+                - 3
+                - 4
+                - 4
+                - 2
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
+                - 3
+                - 3
+                - 2
+                - 2
+          texte:
+            titel: &id001
+              de: Revolutionskurve
+              en: Revolution curve
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 7 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 7 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 7 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1); 1792 Sturz des Königs: hart (4); 1793 Schreckensherrschaft: radikal (5); 1794 Sturz Robespierres: entschlossen (3). Als Nächstes folgt: 1799 Napoleon übernimmt die Macht."
+          en: "Curve of the revolution with 7 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2); 1791 Constitution: moderate (1); 1792 Fall of the king: harsh (4); 1793 Reign of Terror: radical (5); 1794 Fall of Robespierre: determined (3). Next comes: 1799 Napoleon takes power."
+  - type: section
+    id: erklaerung
+    title:
+      de: Vom General zum Kaiser
+      en: From general to emperor
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Aufstieg eines Generals.** Napoleon wurde 1769 auf der Insel Korsika geboren. Er wurde Offizier und gewann als General viele Schlachten. Dadurch wurde er berühmt, und die Armee stand hinter ihm.
+
+            **Griff nach der Macht.** Am 9. November 1799 stürzte Napoleon das Direktorium durch einen **Staatsstreich**. Er setzte also die Regierung mit Gewalt ab. Viele Menschen waren der Unruhe müde und wünschten sich Ordnung. Auch deshalb konnte sich Napoleon durchsetzen.
+
+            **Herrscher auf Lebenszeit.** Napoleon wurde **Erster Konsul**, also Chef der Regierung. Bald lag fast alle Macht bei ihm. Er wollte sie nicht mehr abgeben. Deshalb ließ er sich 1802 zum Konsul auf Lebenszeit wählen.
+
+            Wer hatte unter Napoleon die Macht? Das Schaubild zeigt es für die Zeit, als er Kaiser war.
+          en: |
+            **Rise of a general.** Napoleon was born in 1769 on the island of Corsica. He became an officer and as a general won many battles. This made him famous, and the army stood behind him.
+
+            **Grab for power.** On 9 November 1799 Napoleon overthrew the Directory in a **coup**. That means he removed the government by force. Many people were tired of unrest and wished for order. This is one reason why Napoleon could win through.
+
+            **Ruler for life.** Napoleon became **First Consul**, that is, head of the government. Soon almost all power lay with him. He did not want to give it up. So in 1802 he had himself elected consul for life.
+
+            Who held power under Napoleon? The diagram shows it for the time when he was emperor.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            - id: buerger
+              art: volk
+              platz: unten
+              name:
+                de: Bürger
+                en: Citizens
+              zeile:
+                de: stimmen nur ab
+                en: may only vote
+              satzVon:
+                de: Die Bürger
+                en: The citizens
+              satzNach:
+                de: die Bürger
+                en: the citizens
+              mehrzahl: true
+            - id: senat
+              art: versammlung
+              platz: links
+              name:
+                de: Senat
+                en: Senate
+              zeile:
+                de: von Napoleon ausgesucht
+                en: chosen by Napoleon
+              satzVon:
+                de: Der Senat
+                en: The Senate
+              satzNach:
+                de: den Senat
+                en: the Senate
+            - id: napoleon
+              art: herrscher
+              platz: oben
+              name:
+                de: Kaiser Napoleon
+                en: Emperor Napoleon
+              zeile:
+                de: hat fast alle Macht
+                en: has almost all power
+              satzVon:
+                de: Napoleon
+                en: Napoleon
+              satzNach:
+                de: Napoleon
+                en: Napoleon
+              satzDat:
+                de: Napoleon
+                en: Napoleon
+            - id: praefekten
+              art: amt
+              platz: rechts
+              name:
+                de: Präfekten
+                en: Prefects
+              zeile:
+                de: leiten die Bezirke
+                en: run the districts
+              satzVon:
+                de: Die Präfekten
+                en: The prefects
+              satzNach:
+                de: die Präfekten
+                en: the prefects
+              mehrzahl: true
+          pfeile:
+            - von: napoleon
+              nach: senat
+              verb: ernennt
+            - von: napoleon
+              nach: praefekten
+              verb: ernennt
+            - von: buerger
+              nach: napoleon
+              verb: bestaetigt
+            - von: praefekten
+              nach: napoleon
+              verb: gehorcht
+          verben:
+            - id: ernennt
+              text:
+                de: ernennt
+                en: appoints
+              mehr:
+                de: ernennen
+                en: appoint
+            - id: bestaetigt
+              text:
+                de: bestätigt
+                en: confirms
+              mehr:
+                de: bestätigen
+                en: confirm
+            - id: gehorcht
+              text:
+                de: gehorcht
+                en: obeys
+              mehr:
+                de: gehorchen
+                en: obey
+              dativ: true
+          texte:
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+            weg:
+              de: bis
+              en: until
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            volk:
+              de: Volk
+              en: People
+            amt:
+              de: Amt
+              en: Office
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            herrscher:
+              de: Herrscher
+              en: Ruler
+            titel:
+              de: "Schaubild: Napoleons Kaiserreich"
+              en: "Diagram: Napoleon's Empire"
+        nojs:
+          de: Schaubild von Napoleons Kaiserreich. Napoleon ernennt den Senat und die Präfekten. Die Bürger bestätigen Napoleon in Abstimmungen. Die Präfekten gehorchen Napoleon.
+          en: Diagram of Napoleon's Empire. Napoleon appoints the Senate and the prefects. The citizens confirm Napoleon in votes. The prefects obey Napoleon.
+      - type: text
+        text:
+          de: |
+            **Wieder ein Mann an der Spitze.** 1791 musste der König die Macht mit einer gewählten Versammlung teilen. 1793 herrschte ein kleiner Ausschuss mit Robespierre. Nun entschied fast allein Napoleon. Der Senat, eine Versammlung, und die Präfekten, seine Beamten in den Bezirken, hingen von ihm ab. Im Dezember 1804 krönte er sich in Paris zum **Kaiser der Franzosen**.
+
+            **Was von der Revolution blieb.** Viele Menschen wollten die Gleichheit von 1789 nicht wieder verlieren. Napoleon behielt sie zum Teil. Er ließ ein Gesetzbuch schreiben, den **Code civil**. Danach hatten alle freien Männer in Frankreich die gleichen Rechte vor dem Gesetz, und das Eigentum war geschützt. Das war besonders dem Bürgertum wichtig.
+
+            **Frauen.** Der Code civil stellte Frauen schlechter als Männer. Eine verheiratete Frau musste zum Beispiel ihrem Mann gehorchen. Ohne seine Erlaubnis durfte sie nichts verkaufen und keinen Vertrag schließen.
+
+            **Sklaverei.** In den Kolonien, also in Gebieten in Übersee, die Frankreich beherrschte, führte Napoleon 1802 die Sklaverei wieder ein. Dort arbeiteten versklavte Menschen auf Zuckerplantagen, also großen Feldern. Der Zucker brachte Frankreich viel Geld, und die Besitzer wollten Arbeiter, die sie nicht bezahlen mussten. Die betroffenen Menschen verloren ihre Freiheit.
+
+            **Abstimmen ohne freie Wahl.** Napoleon ließ die Männer abstimmen, zum Beispiel über sein Kaisertum. So konnte er sagen, seine Macht komme vom Volk. Frei war das aber nicht: Die Stimmen waren nicht geheim, jeder trug sich mit Namen ein. Außerdem ließ Napoleon die Zeitungen zensieren. Sie durften also nur drucken, was er erlaubte.
+
+            **Zwei Krönungen.** Die Krönung von 1804 kannst du mit der Krönung Karls des Großen im Jahr 800 vergleichen. Die erste Abbildung zeigt Karl, die zweite Napoleon. Napoleon ließ sein Gemälde selbst malen, um sich als mächtigen Herrscher zu zeigen. Es ist also ein Bild mit Absicht.
+          en: |
+            **One man at the top again.** In 1791 the king had to share power with an elected assembly. In 1793 a small committee with Robespierre ruled. Now Napoleon decided almost alone. The Senate, an assembly, and the prefects, his officials in the districts, depended on him. In December 1804 he crowned himself in Paris **Emperor of the French**.
+
+            **What remained of the revolution.** Many people did not want to lose the equality of 1789 again. Napoleon kept part of it. He had a law book written, the **Code civil**. Under it all free men in France had equal rights before the law, and property was protected. This mattered especially to the middle class.
+
+            **Women.** The Code civil put women at a disadvantage compared with men. A married woman, for example, had to obey her husband. Without his permission she could not sell anything or sign a contract.
+
+            **Slavery.** In the colonies, that is, areas overseas that France ruled, Napoleon reintroduced slavery in 1802. There, enslaved people worked on sugar plantations, which are large fields. Sugar brought France much money, and the owners wanted workers they did not have to pay. The people concerned lost their freedom.
+
+            **Votes without free choice.** Napoleon let the men vote, for example on his emperorship. So he could say that his power came from the people. But this was not free: the votes were not secret, everyone signed with their name. Napoleon also had the newspapers censored. So they could only print what he allowed.
+
+            **Two coronations.** You can compare the coronation of 1804 with that of Charlemagne in the year 800. The first picture shows Charlemagne, the second Napoleon. Napoleon had his painting made to show himself as a mighty ruler. So it is a picture with a purpose.
+      - type: figure
+        image: images/karl-kaiserkroenung-800.jpg
+        alt:
+          de: "Eine mittelalterliche Buchmalerei: In einer Kirche setzt der Papst einem knienden Kaiser die Krone auf. Viele Geistliche und Ritter schauen zu."
+          en: "A medieval book illumination: in a church the pope puts the crown on a kneeling emperor. Many clergy and knights look on."
+        caption:
+          de: "Darstellung (Buchmalerei, Original): Die Krönung Karls des Großen im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, also lange danach. Kleidung und Kirche stammen aus der Zeit des Malers."
+          en: "Account (book illumination, original): the coronation of Charlemagne in the year 800, painted about 1455 to 1460 in France, that is, long afterwards. Clothes and church come from the painter's time."
+        source:
+          de: Wikimedia Commons (Bibliothèque nationale de France), verkleinert
+          en: Wikimedia Commons (Bibliothèque nationale de France), reduced
+        author: Jean Fouquet (Umkreis)
+        licence: gemeinfrei
+      - type: figure
+        image: images/david-sacre-napoleon.jpg
+        alt:
+          de: "Ein großes Gemälde einer Krönung in der Kirche Notre-Dame: In der Mitte steht Napoleon und hält eine Krone über Josephine, die vor ihm kniet. Hinter ihm sitzt der Papst. Viele Gäste schauen zu."
+          en: "A large painting of a coronation in Notre-Dame: in the middle Napoleon stands and holds a crown above Josephine, who kneels before him. Behind him sits the pope. Many guests look on."
+        caption:
+          de: "Darstellung (Gemälde, Original): „Die Krönung Napoleons“ von Jacques-Louis David, 1805 bis 1807, Louvre. Napoleon krönt Josephine, die Kaiserkrone hatte er sich vorher selbst aufgesetzt."
+          en: 'Account (painting, original): "The Coronation of Napoleon" by Jacques-Louis David, 1805 to 1807, Louvre. Napoleon crowns Josephine; he had first put the imperial crown on himself.'
+        source:
+          de: Wikimedia Commons, Reproduktion, verkleinert
+          en: Wikimedia Commons, reproduction, reduced
+        author: Jacques-Louis David
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Woher kommt die Macht?** Im Jahr **800** setzte der Papst Karl die Krone auf. Karl empfing sein Kaisertum also von der Kirche. **1804** setzte sich Napoleon die Krone selbst auf. Der Papst salbte ihn, also bestrich ihn mit geweihtem Öl, krönte ihn aber nicht. So zeigte Napoleon: Meine Macht kommt nicht von der Kirche.
+
+            **Kriege in Europa.** Als Kaiser führte Napoleon viele Kriege, vor allem, weil er seine Macht ausdehnen wollte. Manchmal begannen auch seine Gegner den Krieg. 1805 besiegte er bei Austerlitz Österreich und Russland, danach Preußen. Bis 1810 beherrschte er große Teile Europas. Manche Länder gehörten nun zu Frankreich. Andere blieben Staaten, mussten aber tun, was Napoleon verlangte. In Spanien setzte er seinen Bruder Joseph als König ein.
+
+            Wie weit reichte Napoleons Macht? Die Karte zeigt Europa 1789, 1799 und 1810. Mit den drei Knöpfen darüber wechselst du das Jahr. Jedes Gebiet hat eine Farbe und ein Muster, die Liste darunter nennt die Namen; die Punkte sind Städte. Auf schmalen Bildschirmen stehen in der Karte Buchstaben statt Namen. Dick umrandet und mit „neu“ ist, was sich gegenüber der Karte davor geändert hat. 1810 hingen auch Italien, Spanien und das Herzogtum Warschau, im heutigen Polen, von Napoleon ab. Das **Heilige Römische Reich** (kurz: das Alte Reich) war ein Verbund vieler deutscher Fürstentümer und Städte unter einem Kaiser. Den **Rheinbund** bildeten deutsche Fürsten, die auf Napoleons Seite standen.
+          en: |
+            **Where does power come from?** In the year **800** the pope put the crown on Charlemagne. So Charlemagne received his emperorship from the church. In **1804** Napoleon put the crown on himself. The pope anointed him, that is, marked him with holy oil, but did not crown him. In this way Napoleon showed: my power does not come from the church.
+
+            **Wars in Europe.** As emperor Napoleon fought many wars, mainly because he wanted to extend his power. Sometimes his enemies started the war too. In 1805 he defeated Austria and Russia at Austerlitz, then Prussia. By 1810 he ruled large parts of Europe. Some countries now belonged to France. Others remained states but had to do what Napoleon demanded. In Spain he made his brother Joseph king.
+
+            How far did Napoleon's power reach? The map shows Europe in 1789, 1799 and 1810. The three buttons above it switch the year. Each area has a colour and a pattern, and the list below gives the names; the dots are towns. On narrow screens the map shows letters instead of names. A thick border and "new" mark what has changed since the map before. In 1810 Italy, Spain and the Duchy of Warsaw, in today's Poland, also depended on Napoleon. The **Holy Roman Empire** (in short: the Old Empire) was an association of many German principalities and towns under one emperor. The **Confederation of the Rhine** was formed by German princes who stood on Napoleon's side.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: europa-gebiete
+          orte:
+            data: europa-orte
+          start: "1810"
+          staende:
+            - id: "1789"
+              name:
+                de: "1789"
+                en: "1789"
+              gebiete:
+                - frankreich-1789
+                - reich-1789
+              orte:
+                - paris
+                - wien
+              satz:
+                de: "1789: Das Königreich Frankreich und das Heilige Römische Reich."
+                en: "1789: the Kingdom of France and the Holy Roman Empire."
+            - id: "1799"
+              name:
+                de: "1799"
+                en: "1799"
+              gebiete:
+                - frankreich-1799
+                - schwestern-1799
+                - reich-1799
+              orte:
+                - paris
+                - wien
+              satz:
+                de: "1799: Frankreich ist Republik und größer. Dazu kommen von Frankreich abhängige Republiken. Das Reich ist kleiner."
+                en: "1799: France is a republic and larger. Dependent republics are added. The Empire is smaller."
+            - id: "1810"
+              name:
+                de: "1810"
+                en: "1810"
+              gebiete:
+                - kaiserreich-1810
+                - rheinbund
+                - italien-1810
+                - spanien-1810
+                - oesterreich-1810
+                - preussen-1810
+                - warschau-1810
+              orte:
+                - paris
+                - wien
+                - berlin
+                - austerlitz
+                - madrid
+              satz:
+                de: "1810: Napoleons Kaiserreich, der Rheinbund und abhängige Staaten. Österreich und Preußen sind kleiner."
+                en: "1810: Napoleon's Empire, the Confederation of the Rhine and dependent states. Austria and Prussia are smaller."
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "neu"
+              en: "new"
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte von Europa zur Zeit Napoleons. Grobe Zeichnung, nicht maßstabsgetreu.
+              en: Map of Europe in Napoleon's time. Rough drawing, not to scale.
+        nojs:
+          de: "Karte von Europa in drei Ständen. 1789 stehen Frankreich und das Heilige Römische Reich nebeneinander. 1799 ist Frankreich größer und von abhängigen Republiken umgeben. 1810 reicht Napoleons Einfluss von Spanien bis Polen: Kaiserreich, Rheinbund, abhängige Staaten."
+          en: "Map of Europe in three stages. In 1789 France and the Holy Roman Empire stand side by side. In 1799 France is larger and surrounded by dependent republics. In 1810 Napoleon's influence reaches from Spain to Poland: Empire, Confederation of the Rhine, dependent states."
+      - type: definition
+        term:
+          de: Staatsstreich
+          en: Coup
+        explanation:
+          de: "Wenn eine Gruppe im Staat die Regierung heimlich oder mit Gewalt absetzt."
+          en: "When a group inside the state removes the government secretly or by force."
+      - type: definition
+        term:
+          de: Code civil
+          en: Code civil
+        explanation:
+          de: "Das Gesetzbuch Napoleons von 1804: gleiche Rechte vor dem Gesetz für alle freien Männer, Schutz des Eigentums. Es wurde ein Vorbild in Europa."
+          en: "Napoleon's law book of 1804: equal rights before the law for all free men, protection of property. It became a model in Europe."
+      - type: definition
+        term:
+          de: Direktorium
+          en: Directory
+        explanation:
+          de: Die schwache Regierung aus fünf Männern in Frankreich von 1795 bis 1799.
+          en: The weak government of five men in France from 1795 to 1799.
+      - type: definition
+        term:
+          de: Erster Konsul
+          en: First Consul
+        explanation:
+          de: "Der Titel Napoleons nach 1799: der Chef der Regierung Frankreichs."
+          en: "Napoleon's title after 1799: the head of the government of France."
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: kroenung-vergleich
+        type: single-choice
+        text:
+          de: "Im Jahr 800 setzte der Papst Karl dem Großen die Krone auf. 1804 war bei Napoleons Krönung wieder ein Papst dabei. Wer setzte Napoleon die Krone auf, und was zeigte das?"
+          en: "In 800 the pope put the crown on Charlemagne. In 1804 a pope was again present at Napoleon's coronation. Who put the crown on Napoleon, and what did that show?"
+        options:
+          - text:
+              de: "Der Papst: Napoleons Macht sollte wie bei Karl von der Kirche kommen."
+              en: "The pope: Napoleon's power was to come from the church, as Charlemagne's did."
+            correct: false
+            info:
+              de: "Der Papst salbte Napoleon nur, er krönte ihn nicht."
+              en: "The pope only anointed Napoleon; he did not crown him."
+          - text:
+              de: "Napoleon selbst: Seine Macht sollte nicht von der Kirche abhängen."
+              en: "Napoleon himself: his power was not to depend on the church."
+            correct: true
+            info:
+              de: "Er setzte sich die Krone selbst auf."
+              en: "He put the crown on himself."
+          - text:
+              de: "Napoleon selbst: Er wollte die Kirche in Frankreich ganz abschaffen."
+              en: "Napoleon himself: he wanted to abolish the church in France completely."
+            correct: false
+            info:
+              de: "Er schaffte die Kirche nicht ab. Der Papst salbte ihn sogar."
+              en: "He did not abolish the church. The pope even anointed him."
+          - text:
+              de: "Ein Abgeordneter: Eine gewählte Versammlung sollte über Napoleon stehen."
+              en: "A deputy: an elected assembly was to stand above Napoleon."
+            correct: false
+            info:
+              de: "Napoleon ließ niemanden über sich stehen."
+              en: "Napoleon let nobody stand above him."
+        explanation:
+          de: "Eine Krönung ist ein Zeichen. Wer die Krone aufsetzt, zeigt, woher die Macht kommt."
+          en: "A coronation is a sign. Whoever places the crown shows where the power comes from."
+      - id: karte-dazu
+        type: multiple-choice
+        text:
+          de: "Was veränderte sich durch Napoleon in Europa zwischen 1799 und 1810? Wähle alle."
+          en: "What changed in Europe through Napoleon between 1799 and 1810? Choose all."
+        options:
+          - text:
+              de: "Deutsche Fürsten bildeten unter seinem Schutz den Rheinbund."
+              en: "German princes formed the Confederation of the Rhine under his protection."
+            correct: true
+            info:
+              de: "Diese Fürsten standen auf Napoleons Seite."
+              en: "These princes stood on Napoleon's side."
+          - text:
+              de: "Österreich und Preußen wurden größer und mächtiger als vorher."
+              en: "Austria and Prussia became larger and more powerful than before."
+            correct: false
+            info:
+              de: "Napoleon besiegte beide. Sie wurden kleiner."
+              en: "Napoleon defeated both. They became smaller."
+          - text:
+              de: "In Spanien wurde Napoleons Bruder Joseph als König eingesetzt."
+              en: "In Spain Napoleon's brother Joseph was made king."
+            correct: true
+            info:
+              de: "So bestimmte Napoleon auch über Spanien."
+              en: "In this way Napoleon also controlled Spain."
+          - text:
+              de: "Alle Länder Europas wurden zu Republiken ohne Könige."
+              en: "All countries of Europe became republics without kings."
+            correct: false
+            info:
+              de: "Frankreich selbst wurde 1804 zum Kaiserreich."
+              en: "France itself became an empire in 1804."
+        explanation:
+          de: "Napoleon vergrößerte seine Macht durch Kriege und durch abhängige Staaten."
+          en: "Napoleon enlarged his power through wars and through dependent states."
+      - id: hoehe-napoleon
+        type: multiple-choice
+        text:
+          de: "Auf der Kurve steht „Napoleon übernimmt die Macht“ (1799) auf Stufe 2: reformfreudig. 1804 krönt sich Napoleon zum Kaiser, behält aber den Code civil. Die Skala geht von Stufe 1: gemäßigt bis Stufe 5: radikal. Welche Stufen passen für das Kaisertum? Wähle alle, die du begründen kannst."
+          en: 'On the curve "Napoleon takes power" (1799) stands at Level 2: reform-minded. In 1804 Napoleon crowns himself emperor but keeps the Code civil. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the Empire? Choose all you can justify.'
+        options:
+          - text:
+              de: "Stufe 1: gemäßigt"
+              en: "Level 1: moderate"
+            correct: true
+            info:
+              de: "Der Kaiser sorgt für Ordnung und beendet den Umbruch."
+              en: "The emperor keeps order and ends the upheaval."
+          - text:
+              de: "Stufe 2: reformfreudig"
+              en: "Level 2: reform-minded"
+            correct: true
+            info:
+              de: "Er führt auch Neues ein, zum Beispiel das Gesetzbuch."
+              en: "He also brings in new things, for example the law book."
+          - text:
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
+            correct: false
+            info:
+              de: "Die Schreckensherrschaft ist vorbei. Hart ist Napoleon vor allem gegen andere Länder, mit Kriegen."
+              en: "The Reign of Terror is over. Napoleon is harsh mainly towards other countries, with wars."
+          - text:
+              de: "Stufe 5: radikal"
+              en: "Level 5: radical"
+            correct: false
+            info:
+              de: "Nein: Die Revolution wird beendet, nicht weitergetrieben."
+              en: "No: the revolution is ended, not driven further."
+        explanation:
+          de: "Die Kurve endet unten: Nach der Schreckensherrschaft herrscht wieder ein einzelner Mann."
+          en: "The curve ends low: after the Reign of Terror one man rules again."
+      - id: urteil-napoleon
+        type: single-choice
+        text:
+          de: "Leitfrage: Hat Napoleon die Revolution vollendet oder beendet? Welche Antwort stützt sich auf richtige Belege?"
+          en: "Key question: Did Napoleon complete the revolution or end it? Which answer rests on correct evidence?"
+        options:
+          - text:
+              de: "Beides: Er ließ die Presse frei, aber er schaffte die Gleichheit ab."
+              en: "Both: he left the press free, but he abolished equality."
+            correct: false
+            info:
+              de: "Es war umgekehrt: Die Presse wurde zensiert, gleiche Rechte für freie Männer blieben."
+              en: "It was the other way round: the press was censored, equal rights for free men remained."
+          - text:
+              de: "Vollendet: Er gab Frauen und Versklavten dieselben Rechte wie Männern."
+              en: "Completed: he gave women and enslaved people the same rights as men."
+            correct: false
+            info:
+              de: "Frauen wurden benachteiligt, und die Sklaverei kehrte zurück."
+              en: "Women were put at a disadvantage, and slavery returned."
+          - text:
+              de: "Beides: Er sicherte gleiche Rechte, aber freie Wahlen gab es nicht."
+              en: "Both: he secured equal rights, but there were no free elections."
+            correct: true
+            info:
+              de: "Code civil und gelenkte Abstimmungen belegen beide Seiten."
+              en: "The Code civil and steered votes are evidence for both sides."
+          - text:
+              de: "Beendet: Er gab Adel und Klerus alle alten Vorrechte zurück."
+              en: "Ended: he gave the nobility and clergy back all their old privileges."
+            correct: false
+            info:
+              de: "Vor dem Gesetz blieben freie Männer gleich."
+              en: "Before the law free men remained equal."
+        explanation:
+          de: "Eine gute Antwort wägt ab: Was blieb, was ging verloren?"
+          en: "A good answer weighs up: what stayed, what was lost?"
+  - type: section
+    id: ausblick
+    title:
+      de: Die Kurve ist komplett
+      en: The curve is complete
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie endet die Revolution? Die vollständige Kurve zeigt alle Ereignisse. Am Ende steht sie wieder auf Stufe 1: gemäßigt, weil Napoleon für Ordnung sorgte. Dafür durften die Menschen weniger mitbestimmen.
+          en: |
+            How does the revolution end? The complete curve shows all events. At the end it is back at Level 1: moderate, because Napoleon created order. In return people had less say.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+            - jahr: 1789
+              name:
+                de: Menschenrechte
+                en: Declaration of Rights
+              stufe: 2
+            - jahr: 1791
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 1
+            - jahr: 1792
+              name:
+                de: Sturz des Königs
+                en: Fall of the king
+              stufe: 4
+            - jahr: 1793
+              name:
+                de: Schreckensherrschaft
+                en: Reign of Terror
+              stufe: 5
+            - jahr: 1794
+              name:
+                de: Sturz Robespierres
+                en: Fall of Robespierre
+              stufe: 3
+            - jahr: 1799
+              name:
+                de: Napoleon übernimmt die Macht
+                en: Napoleon takes power
+              stufe: 2
+            - jahr: 1804
+              name:
+                de: Kaiser Napoleon
+                en: Emperor Napoleon
+              stufe: 1
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+                - 2
+                - 1
+                - 1
+                - 2
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+                - 2
+                - 3
+                - 2
+                - 2
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+                - 3
+                - 4
+                - 4
+                - 2
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
+                - 3
+                - 3
+                - 2
+                - 2
+          texte:
+            titel: *id001
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 9 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 9 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 9 Punkten: 1789 Ballhausschwur: reformfreudig (2); 1789 Sturm auf die Bastille: entschlossen (3); 1789 Menschenrechte: reformfreudig (2); 1791 Verfassung: gemäßigt (1); 1792 Sturz des Königs: hart (4); 1793 Schreckensherrschaft: radikal (5); 1794 Sturz Robespierres: entschlossen (3); 1799 Napoleon übernimmt die Macht: reformfreudig (2); 1804 Kaiser Napoleon: gemäßigt (1)."
+          en: "Curve of the revolution with 9 points: 1789 Tennis Court Oath: reform-minded (2); 1789 Storming of the Bastille: determined (3); 1789 Declaration of Rights: reform-minded (2); 1791 Constitution: moderate (1); 1792 Fall of the king: harsh (4); 1793 Reign of Terror: radical (5); 1794 Fall of Robespierre: determined (3); 1799 Napoleon takes power: reform-minded (2); 1804 Emperor Napoleon: moderate (1)."

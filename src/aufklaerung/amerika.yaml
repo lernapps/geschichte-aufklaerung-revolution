@@ -1,0 +1,312 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Amerikanische Unabhängigkeit
+  en: American independence
+description:
+  de: Warum sich die Kolonien von England lösten und was die Unabhängigkeitserklärung von 1776 sagte.
+  en: Why the colonies broke away from England and what the Declaration of Independence of 1776 said.
+competencies:
+  - amerikanische-unabhaengigkeit
+scope:
+  de: |
+    Die Seite erzählt, wie aus dreizehn englischen Kolonien in Nordamerika die Vereinigten Staaten wurden. England brauchte nach einem Krieg Geld und forderte neue Steuern. Die Kolonisten hatten im Londoner Parlament keine Vertreter und protestierten, 1773 mit der Boston Tea Party. 1775 begann der Krieg, 1776 folgte die Unabhängigkeitserklärung mit Gedanken der Aufklärung. Frankreich half, um England zu schwächen, 1783 erkannte England den neuen Staat an. Die Verfassung von 1787 teilte die Macht auf Kongress, Präsident und Oberstes Gericht. Versklavte, Frauen und Ureinwohner blieben von gleichen Rechten ausgeschlossen. Am Ende urteilt das Kind über die Leitfrage des Kapitels zur Macht der Könige.
+  en: |
+    The page tells how thirteen English colonies in North America became the United States. After a war England needed money and demanded new taxes. The colonists had no representatives in the London parliament and protested, in 1773 with the Boston Tea Party. War began in 1775, and the Declaration of Independence of 1776 used ideas of the Enlightenment. France helped in order to weaken England, and in 1783 England recognised the new state. The constitution of 1787 split power between Congress, president and Supreme Court. Enslaved people, women and native peoples did not get equal rights. At the end the child judges the chapter's key question about the power of kings.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Satz, der die Welt veränderte
+      en: A sentence that changed the world
+    blocks:
+      - type: text
+        text:
+          de: "An der Ostküste Nordamerikas lagen dreizehn Kolonien. Kolonien sind Gebiete in Übersee, die ein fremder Staat regiert. Diese dreizehn gehörten zum englischen Königreich. 1776 erklärten sie sich für unabhängig: Sie wollten nicht länger von England regiert werden. Hier ein Satz aus ihrer Erklärung:"
+          en: "On the east coast of North America there were thirteen colonies. Colonies are territories overseas ruled by a foreign state. These thirteen belonged to the English kingdom. In 1776 they declared their independence: they no longer wanted to be ruled by England. Here is a sentence from their declaration:"
+      - type: quote
+        text:
+          de: "Wir halten diese Wahrheiten für selbstverständlich: dass alle Menschen gleich geschaffen sind und dass sie unveräußerliche Rechte haben, darunter Leben, Freiheit und das Streben nach Glück."
+          en: "We hold these truths to be self-evident: that all men are created equal and that they have unalienable rights, among them life, liberty and the pursuit of happiness."
+        origin:
+          author: Thomas Jefferson und andere
+          work:
+            de: Unabhängigkeitserklärung der Vereinigten Staaten
+            en: Declaration of Independence of the United States
+          year:
+            de: 4. Juli 1776
+            en: 4 July 1776
+        source:
+          de: Gekürzt; deutsch in eigener Übersetzung, englisch nach dem gemeinfreien Original
+          en: Shortened; German in own translation, English after the public-domain original
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "„Unveräußerlich“ heißt: Niemand kann einem Menschen diese Rechte wegnehmen, und er kann sie auch nicht abgeben. Der Satz wirkte weit über Amerika hinaus: Auch in Frankreich beriefen sich Menschen später auf solche Rechte."
+          en: '"Unalienable" means: no one can take these rights away from a person, and the person cannot give them up either. The sentence had an effect far beyond America: later, people in France also appealed to such rights.'
+      - type: text
+        text:
+          de: Wer schrieb die Erklärung, für wen und warum? Das zeigt das Quellenkärtchen.
+          en: Who wrote the declaration, for whom and why? The source card shows it.
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Unabhängigkeitserklärung
+          en: Source card for the Declaration of Independence
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus der Erklärung der Kolonien
+              en: A sentence from the colonies' declaration
+          - - de: Wer?
+              en: Who?
+            - de: Thomas Jefferson schrieb den Text. Ein Ausschuss und der Kongress, die Versammlung der Kolonien, änderten ihn.
+              en: Thomas Jefferson wrote the text. A committee and Congress, the assembly of the colonies, changed it.
+          - - de: Wann?
+              en: When?
+            - de: 4. Juli 1776
+              en: 4 July 1776
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den englischen König, die Kolonisten und die Welt
+              en: For the English king, the colonists and the world
+          - - de: Warum?
+              en: Why?
+            - de: Die Kolonisten führten Krieg gegen England und wollten zeigen, dass sie das Recht dazu hatten.
+              en: The colonists were at war with England and wanted to show that they had a right to fight.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: Der Text sollte andere überzeugen. Ein „Überrest“, etwa ein Einkaufszettel, will das nicht."
+              en: "Intentional: the text was meant to convince others. An unintentional source, such as a shopping list, was not."
+  - type: section
+    id: erklaerung
+    title:
+      de: Vom Streit um Steuern zum Krieg
+      en: From a quarrel about taxes to war
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Warum wollte England mehr Geld?** England hatte nach einem großen Krieg hohe Schulden. Deshalb verlangte es neue Steuern von den Kolonisten, den Menschen in den Kolonien, zum Beispiel auf Papier und Tee.
+
+            **Warum wehrten sich die Kolonisten?** Sie durften im Parlament in London nicht mitbestimmen. Trotzdem sollten sie zahlen, was dieses Parlament beschloss. Deshalb riefen sie: „Keine Steuern ohne Vertretung!“
+
+            **Wie wurde daraus Krieg?** 1773 warfen Kolonisten in Boston aus Protest Tee ins Hafenbecken. Das ist die **Boston Tea Party**. England wollte zeigen, wer in den Kolonien bestimmt: Es sperrte den Hafen von Boston und schickte mehr Soldaten. England forderte Gehorsam und Geld für den Tee. Die Kolonisten forderten: Wer zahlen soll, muss mitbestimmen. Keine Seite gab nach, und 1775 begann der Krieg.
+
+            **Womit begründeten die Kolonisten die Trennung?** Mit den Ideen der **Aufklärung**: Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. Weil England ohne ihre Zustimmung über sie bestimmte, erklärten sie sich 1776 unabhängig.
+
+            **Wie ging der Krieg aus?** Frankreich half den Kolonisten, denn es wollte seinen alten Gegner England schwächen. 1783 erkannte England die **Vereinigten Staaten von Amerika** an.
+
+            **Wie wurde der neue Staat regiert?** 1787 gaben sich die Vereinigten Staaten eine Verfassung. Das sind die obersten Regeln eines Staates. Sie folgte Montesquieus Idee, damit niemand zu mächtig wird: Der **Kongress**, das Parlament der USA, macht die Gesetze. Der **Präsident** führt sie aus. Ein **Oberstes Gericht** wacht über das Recht.
+          en: |
+            **Why did England want more money?** After a big war England had large debts. So it demanded new taxes from the colonists, the people in the colonies, for example on paper and tea.
+
+            **Why did the colonists resist?** They had no say in the parliament in London. Still, they were supposed to pay what this parliament decided. So they shouted: "No taxation without representation!"
+
+            **How did this turn into war?** In 1773 colonists in Boston threw tea into the harbour in protest. This is the **Boston Tea Party**. England wanted to show who was in charge in the colonies: it closed the harbour of Boston and sent more soldiers. England demanded obedience and money for the tea. The colonists demanded: whoever is to pay must have a say. Neither side gave in, and in 1775 the war began.
+
+            **How did the colonists justify the break?** With the ideas of the **Enlightenment**: all people are free and equal, and a government needs the consent of the people. Because England ruled them without their consent, they declared themselves independent in 1776.
+
+            **How did the war end?** France helped the colonists because it wanted to weaken its old rival England. In 1783 England recognised the **United States of America**.
+
+            **How was the new state governed?** In 1787 the United States gave itself a constitution. These are the highest rules of a state. It followed Montesquieu's idea so that no one would become too powerful: **Congress**, the parliament of the USA, makes the laws. The **president** carries them out. A **Supreme Court** watches over the law.
+      - type: text
+        text:
+          de: "Aber die Rechte für „alle Menschen“ galten damals nicht für alle. Die meisten versklavten Menschen blieben unfrei, vor allem im Süden. Dort verdienten viele Weiße an ihrer Arbeit und wollten darauf nicht verzichten. Auch Frauen und die Ureinwohner bekamen nicht die gleichen Rechte. Das gehört zur ganzen Geschichte dazu."
+          en: 'But the rights of "all men" did not apply to everyone then. Most enslaved people stayed unfree, especially in the South. There many white people earned money from their work and did not want to give this up. Women and the native peoples did not get the same rights either. That belongs to the whole story.'
+      - type: definition
+        term:
+          de: Unabhängigkeitserklärung
+          en: Declaration of Independence
+        explanation:
+          de: Der Text von 1776, in dem die 13 Kolonien erklärten, dass sie nicht mehr zu England gehören. Er nennt auch Rechte aller Menschen.
+          en: The text of 1776 in which the 13 colonies declared that they no longer belonged to England. It also names rights of all people.
+      - type: definition
+        term:
+          de: Kolonie
+          en: Colony
+        explanation:
+          de: Ein Gebiet in Übersee, das zu einem fremden Staat gehört und von ihm regiert wird.
+          en: A territory overseas that belongs to a foreign state and is governed by it.
+      - type: definition
+        term:
+          de: Verfassung
+          en: Constitution
+        explanation:
+          de: Das wichtigste Gesetz eines Staates. Es legt fest, wer was entscheiden darf.
+          en: The most important law of a state. It lays down who may decide what.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: amerika-reihenfolge
+        type: ordering
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge. Das früheste kommt zuerst.
+          en: Put the events in the right order. The earliest comes first.
+        items:
+          - de: England verlangt neue Steuern von den Kolonien
+            en: England demands new taxes from the colonies
+          - de: Die Boston Tea Party
+            en: The Boston Tea Party
+          - de: Die Unabhängigkeitserklärung
+            en: The Declaration of Independence
+          - de: England erkennt die Vereinigten Staaten an
+            en: England recognises the United States
+          - de: Die Verfassung der Vereinigten Staaten
+            en: The constitution of the United States
+        explanation:
+          de: Zuerst kamen die neuen Steuern (ab 1765), dann aus Protest die Tea Party (1773). Im Krieg folgte die Erklärung (1776). Am Ende erkannte England die neuen Staaten an (1783), und diese gaben sich eine Verfassung (1787).
+          en: First came the new taxes (from 1765), then the Tea Party in protest (1773). During the war came the declaration (1776). In the end England recognised the new states (1783), and they gave themselves a constitution (1787).
+      - id: amerika-gruende
+        type: multiple-choice
+        text:
+          de: "Was trieb die Kolonisten in den Streit und schließlich in den Krieg mit England? Wähle alle."
+          en: "What drove the colonists into the quarrel and finally into war with England? Choose all."
+        options:
+          - text:
+              de: "Sie sollten Steuern zahlen, bei denen sie nicht mitbestimmen durften."
+              en: "They were to pay taxes on which they had no say."
+            correct: true
+            info:
+              de: "Genau das meint der Ruf „Keine Steuern ohne Vertretung“."
+              en: 'This is exactly what the cry "No taxation without representation" means.'
+          - text:
+              de: "Sie wollten überhaupt keine Steuern mehr zahlen, an keine Regierung."
+              en: "They wanted to pay no taxes at all any more, to any government."
+            correct: false
+            info:
+              de: "Es ging nicht gegen jede Steuer, sondern gegen Steuern ohne Mitbestimmung."
+              en: "They were not against every tax, but against taxes without a say."
+          - text:
+              de: "Sie durften das Londoner Parlament wählen, wurden dort aber überstimmt."
+              en: "They could elect the London parliament but were outvoted there."
+            correct: false
+            info:
+              de: "Die Kolonisten hatten im Londoner Parlament gar keine Vertreter."
+              en: "The colonists had no representatives in the London parliament at all."
+          - text:
+              de: "England antwortete auf ihren Protest mit Härte, statt nachzugeben."
+              en: "England answered their protest harshly instead of giving in."
+            correct: true
+            info:
+              de: "Nach der Boston Tea Party sperrte England den Hafen und schickte Soldaten."
+              en: "After the Boston Tea Party England closed the harbour and sent soldiers."
+        explanation:
+          de: Es ging nicht nur um Geld. Die Kolonisten wollten mitbestimmen, bevor sie zahlen mussten.
+          en: It was not only about money. The colonists wanted a say before they had to pay.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage
+      en: Judgement on the key question
+    blocks:
+      - type: text
+        text:
+          de: Am Anfang stand die **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die Macht der Könige in Frage, und was wollten sie stattdessen?
+          en: At the start stood the **key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
+      - id: urteil-kapitel-1
+        type: single-choice
+        text:
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best justified?
+        options:
+          - text:
+              de: "Sie hielten Könige für unnötig und wollten gar keine Regierung mehr."
+              en: "They thought kings were useless and wanted no government at all."
+            correct: false
+            info:
+              de: "Die Aufklärer wollten die Macht begrenzen, nicht jede Regierung abschaffen."
+              en: "The thinkers wanted to limit power, not to abolish all government."
+          - text:
+              de: "Sie hielten alle Menschen für frei und gleich und wollten Macht teilen."
+              en: "They saw all people as free and equal and wanted to divide power."
+            correct: true
+            info:
+              de: "Diese Antwort nennt den Grund (alle sind frei und gleich) und das Ziel (Macht teilen)."
+              en: "This answer names the reason (all are free and equal) and the aim (divide power)."
+          - text:
+              de: "Sie hielten nur Gelehrte für klug und wollten, dass diese allein regieren."
+              en: "They thought only scholars were clever and should rule alone."
+            correct: false
+            info:
+              de: "Nach der Aufklärung hat jeder Mensch Vernunft, nicht nur Gelehrte."
+              en: "For the Enlightenment every person has reason, not only scholars."
+          - text:
+              de: "Sie hielten Könige für zu schwach und wollten ihnen mehr Macht geben."
+              en: "They thought kings were too weak and wanted to give them more power."
+            correct: false
+            info:
+              de: "Das Gegenteil: Die Denker sahen die Gefahr in zu viel Macht."
+              en: "The opposite: the thinkers saw the danger in too much power."
+        explanation:
+          de: Die Aufklärer sagten, dass alle Menschen frei und gleich sind und Vernunft haben. Deshalb sollte kein Herrscher unbegrenzte Macht haben.
+          en: The Enlightenment thinkers said that all people are free and equal and have reason. So no ruler should have unlimited power.
+      - id: belege-kapitel-1
+        type: multiple-choice
+        text:
+          de: Welche Belege stützen die Antwort „Die Aufklärer wollten die Macht begrenzen“? Wähle alle.
+          en: Which pieces of evidence support the answer "The Enlightenment thinkers wanted to limit power"? Choose all.
+        options:
+          - text:
+              de: "Englands Parlament beschloss neue Steuern für die Kolonien in Amerika."
+              en: "England's parliament passed new taxes for the colonies in America."
+            correct: false
+            info:
+              de: "Die Steuern lösten den Streit in Amerika aus. Sie zeigen aber nicht, was die Aufklärer dachten."
+              en: "The taxes started the quarrel in America. But they do not show what the thinkers thought."
+          - text:
+              de: "Montesquieu schrieb, dass eine Macht der anderen Grenzen setzen muss."
+              en: "Montesquieu wrote that one power must set limits to another."
+            correct: true
+            info:
+              de: "Grenzen für die Macht: Genau davon spricht Montesquieu."
+              en: "Limits for power: this is exactly what Montesquieu speaks about."
+          - text:
+              de: "Die Verfassung der USA verteilte die Macht auf drei getrennte Stellen."
+              en: "The constitution of the USA spread power over three separate bodies."
+            correct: true
+            info:
+              de: "Hier wurde die Idee wirklich angewendet, damit niemand zu mächtig wird."
+              en: "Here the idea was really applied so that no one becomes too powerful."
+          - text:
+              de: "Kant forderte die Menschen auf, mutig selbst über alles nachzudenken."
+              en: "Kant called on people to have the courage to think for themselves."
+            correct: false
+            info:
+              de: "Das fordert Selbstdenken. Es sagt nicht unmittelbar, dass Macht begrenzt werden soll."
+              en: "This demands thinking for oneself. It does not directly say that power should be limited."
+        explanation:
+          de: "Ein Beleg muss zur Behauptung passen. Hier braucht man etwas, das zeigt: Die Macht sollte Grenzen bekommen."
+          en: "Evidence must fit the claim. Here you need something that shows: power was to be limited."
+      - id: offen-kolonisten
+        type: open-task
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage der Kolonisten in Amerika vor dem Krieg war und was die Menschen dazu brachte, sich von England für unabhängig zu erklären.
+          en: Describe in your own words what the situation of the colonists in America was before the war and what led these people to declare independence from England.
+        points:
+          - text:
+              de: Ich beschreibe die Lage. England hatte Schulden und verlangte neue Steuern von den Kolonien.
+              en: I describe the situation. England had debts and demanded new taxes from the colonies.
+            source: /aufklaerung/amerika/#erklaerung
+          - text:
+              de: Ich erkläre, dass die Kolonisten im Parlament in London nicht mitbestimmen durften.
+              en: I explain that the colonists had no say in the parliament in London.
+            source: /aufklaerung/amerika/#erklaerung
+          - text:
+              de: Ich erzähle, dass der Streit nach der Boston Tea Party schärfer wurde und zum Krieg führte.
+              en: I tell how the quarrel grew sharper after the Boston Tea Party and led to war.
+            source: /aufklaerung/amerika/#erklaerung
+          - text:
+              de: Ich nenne die Idee der Aufklärung, dass eine Regierung die Zustimmung des Volkes braucht.
+              en: I name the Enlightenment idea that a government needs the consent of the people.
+            source: /aufklaerung/amerika/#erklaerung
+        solution:
+          de: England hatte nach einem großen Krieg Schulden und verlangte deshalb neue Steuern von den Kolonien. Die Kolonisten durften aber im Parlament in London nicht mitbestimmen. Das fanden sie ungerecht. Nach der Boston Tea Party reagierte England hart, und es kam zum Krieg. Die Kolonisten beriefen sich auf die Aufklärung. Alle Menschen sind frei und gleich, und eine Regierung braucht die Zustimmung des Volkes. Weil England ohne ihre Zustimmung über sie bestimmte, erklärten sie sich 1776 unabhängig.
+          en: After a big war England had debts and therefore demanded new taxes from the colonies. But the colonists had no say in the parliament in London. They thought this was unfair. After the Boston Tea Party England reacted harshly, and war broke out. The colonists relied on the Enlightenment. All people are free and equal, and a government needs the consent of the people. Because England ruled them without their consent, they declared themselves independent in 1776.

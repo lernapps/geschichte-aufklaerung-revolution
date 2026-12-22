@@ -1,0 +1,368 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Revolution von 1789
+  en: The revolution of 1789
+description:
+  de: "Vom Ballhausschwur zum Sturm auf die Bastille: der Beginn der Revolution und der erste Teil der Revolutionskurve."
+  en: "From the Tennis Court Oath to the storming of the Bastille: the start of the revolution and the first part of the revolution curve."
+competencies:
+  - revolution-1789
+scope:
+  de: "Im Mai 1789 tagten die Generalstände in Versailles. Der König wollte Geld, der Dritte Stand wollte nach Köpfen abstimmen, um nicht von Klerus und Adel überstimmt zu werden. Der König lehnte ab. Am 17. Juni erklärte sich der Dritte Stand zur Nationalversammlung, am 20. Juni schwor sie im Ballhaus, bis zu einer Verfassung zusammenzubleiben. Der König zog Soldaten um Paris zusammen. Aus Angst und Hunger stürmten die Menschen am 14. Juli die Bastille, um Waffen und Pulver zu holen. Die Revolutionskurve hat fünf Stufen von gemäßigt bis radikal."
+  en: "In May 1789 the Estates-General met in Versailles. The king wanted money, the Third Estate wanted to vote by heads so that clergy and nobility could not outvote it. The king refused. On 17 June the Third Estate declared itself the National Assembly, on 20 June it swore in a tennis court to stay together until there was a constitution. The king moved soldiers towards Paris. Out of fear and hunger the people stormed the Bastille on 14 July to get weapons and powder. The revolution curve has five levels from moderate to radical."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Was meinst du?
+      en: What do you think?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eine **Revolution** ist ein großer Umsturz. Sie geschieht selten an einem einzigen Tag. Deshalb zeigt eine **Revolutionskurve** sie Schritt für Schritt.
+
+            Die Kurve beantwortet die Frage: Wie **radikal** ist die Revolution gerade? Die Stufe sagt, wie stark und wie gewaltsam jemand die alte Ordnung umwirft. Es gibt fünf Stufen: Stufe 1: gemäßigt, Stufe 2: reformfreudig, Stufe 3: entschlossen, Stufe 4: hart, Stufe 5: radikal.
+
+            Der Ballhausschwur steht auf Stufe 2: reformfreudig, weil die Abgeordneten die Ordnung ändern wollten, aber keine Gewalt nutzten. Bei den Übungen überlegst du, wo der Sturm auf die Bastille steht.
+
+            So liest du die Kurve: Von links nach rechts stehen die Ereignisse, von unten nach oben die fünf Stufen. Jeder Punkt hat eine Nummer, die Liste darunter nennt ihn. Das „?“ ist das nächste Ereignis. In der Kurve klickst du nichts an: Du antwortest in den Übungen.
+          en: |
+            A **revolution** is a great overthrow. It rarely happens on a single day. That is why a **revolution curve** shows it step by step.
+
+            The curve answers the question: how **radical** is the revolution at the moment? The level says how strongly and how violently someone overturns the old order. There are five levels: Level 1: moderate, Level 2: reform-minded, Level 3: determined, Level 4: harsh, Level 5: radical.
+
+            The Tennis Court Oath is at Level 2: reform-minded, because the deputies wanted to change the order but used no violence. In the exercises you think about where the storming of the Bastille belongs.
+
+            How to read the curve: the events run from left to right, the five levels from bottom to top. Each point has a number, and the list below names it. The "?" is the next event. There is nothing to click in the curve: you answer in the exercises.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+          offen:
+            jahr: 1789
+            name:
+              de: Sturm auf die Bastille
+              en: Storming of the Bastille
+          texte:
+            titel: &id001
+              de: Revolutionskurve
+              en: Revolution curve
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal ist 1 Ereignis eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 1 event is entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 1 Punkt: 1789 Ballhausschwur: Stufe 2: reformfreudig. Als Nächstes folgt: 1789 Sturm auf die Bastille."
+          en: "Curve of the revolution with 1 point: 1789 Tennis Court Oath: Level 2: reform-minded. Next comes: 1789 Storming of the Bastille."
+  - type: section
+    id: erklaerung
+    title:
+      de: Was geschah 1789?
+      en: What happened in 1789?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Streit ums Abstimmen.** Im Mai 1789 tagten die **Generalstände** in Versailles, wo der König lebte. Der König wollte vor allem Geld. Die Vertreter des Dritten Standes wollten mehr mitbestimmen. Bisher hatte jeder Stand eine Stimme. So konnten Klerus und Adel den Dritten Stand überstimmen. Deshalb forderte er, nach Köpfen abzustimmen: Jeder Vertreter sollte eine Stimme haben. Der König lehnte das ab, denn er wollte die alte Ordnung erhalten.
+
+            **Der Schwur.** Deshalb erklärte sich der Dritte Stand am 17. Juni zur **Nationalversammlung**. Er sagte damit: Wir sprechen für das ganze Volk. Der König ließ ihren Saal sperren. Trotzdem gaben die Abgeordneten (die gewählten Vertreter) nicht auf. Am 20. Juni trafen sie sich in einem Ballhaus, einer Halle für ein Ballspiel. Dort leisteten sie den **Ballhausschwur**: Sie wollten zusammenbleiben, bis Frankreich eine **Verfassung** hat, also feste Regeln für den Staat.
+          en: |
+            **Quarrel about voting.** In May 1789 the **Estates-General** met in Versailles, where the king lived. The king mainly wanted money. The representatives of the Third Estate wanted more say. So far each estate had one vote. So clergy and nobility could outvote the Third Estate. That is why it demanded to vote by heads: each representative should have one vote. The king refused because he wanted to keep the old order.
+
+            **The oath.** So on 17 June the Third Estate declared itself the **National Assembly**. By this it said: we speak for the whole people. The king had their hall closed. Still the deputies (the elected representatives) did not give up. On 20 June they met in a tennis court, a hall for a ball game. There they swore the **Tennis Court Oath**: they would stay together until France had a **constitution**, that is, fixed rules for the state.
+      - type: quote
+        text:
+          de: Die Nationalversammlung beschließt, dass alle Mitglieder schwören, sich niemals zu trennen und sich überall zu versammeln, bis die Verfassung des Königreichs auf festen Grundlagen steht.
+          en: The National Assembly decides that all members swear never to separate and to meet wherever necessary, until the constitution of the kingdom stands on firm foundations.
+        origin:
+          author: Abgeordnete der Nationalversammlung
+          work:
+            de: Beschluss im Ballhaus, Versailles
+            en: Decision in the tennis court, Versailles
+          year:
+            de: 20. Juni 1789
+            en: 20 June 1789
+        source:
+          de: Gekürzt und in eigener Übersetzung aus dem Französischen
+          en: Shortened and in own translation from the French
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer beschloss den Schwur, wann und wozu? Das beantwortet das Quellenkärtchen.
+          en: |
+            Who decided on the oath, when and why? The source card answers this.
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Ballhausschwur
+          en: Source card for the Tennis Court Oath
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Beschluss mit einem Schwur
+              en: A decision with an oath
+          - - de: Wer?
+              en: Who?
+            - de: Abgeordnete der Nationalversammlung, fast alle aus dem Dritten Stand
+              en: Deputies of the National Assembly, almost all from the Third Estate
+          - - de: Wann?
+              en: When?
+            - de: 20. Juni 1789
+              en: 20 June 1789
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den König und für alle im Land
+              en: For the king and for everyone in the country
+          - - de: Warum?
+              en: Why?
+            - de: "Sie wollten zeigen: Wir bleiben zusammen, bis es eine Verfassung gibt."
+              en: "They wanted to show: we stay together until there is a constitution."
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich beschlossen, damit man sich daran erinnert"
+              en: "Intentional: decided on purpose so that it is remembered"
+      - type: figure
+        image: images/ballhausschwur-prieur-berthault-1804.jpg
+        alt:
+          de: "Ein schwarz-weißer Stich einer großen Halle: Unten drängen sich viele Abgeordnete mit erhobenen Armen um einen Tisch, oben auf der Galerie schauen Zuschauer zu."
+          en: "A black-and-white engraving of a large hall: below, many deputies crowd round a table with raised arms; above, on the gallery, spectators look on."
+        caption:
+          de: "Darstellung (Stich, Original): Der Ballhausschwur, Stich von Pierre-Gabriel Berthault nach Jean-Louis Prieur, 1804. Er entstand 15 Jahre nach dem Ereignis und zeigt, wie man es im Rückblick sehen wollte."
+          en: "Account (engraving, original): the Tennis Court Oath, engraving by Pierre-Gabriel Berthault after Jean-Louis Prieur, 1804. It was made 15 years after the event and shows how it was seen in hindsight."
+        source:
+          de: Library of Congress (keine bekannten Beschränkungen), verkleinert
+          en: Library of Congress (no known restrictions), reduced
+        author: Pierre-Gabriel Berthault nach Jean-Louis Prieur
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Der Sturm auf die Bastille.** Der König wollte die Kontrolle behalten und ließ Soldaten um Paris ziehen. Die Menschen in Paris fürchteten, die Soldaten würden gegen sie vorgehen. Außerdem hungerten viele, weil das Brot teuer war.
+
+            Um sich zu wehren, suchten sie Waffen und Pulver. Deshalb stürmten sie am 14. Juli 1789 das Staatsgefängnis, die **Bastille**. Dort saßen nur sieben Gefangene. Die Bastille stand aber für die Willkür des Königs: Er konnte Menschen ohne Gerichtsurteil einsperren. So zeigte der Sturm: Das Volk greift selbst ein.
+          en: |
+            **The storming of the Bastille.** The king wanted to stay in control and moved soldiers towards Paris. The people of Paris feared that the soldiers would act against them. Besides, many were hungry because bread was expensive.
+
+            To defend themselves they looked for weapons and powder. So on 14 July 1789 they stormed the state prison, the **Bastille**. Only seven prisoners were inside. But the Bastille stood for the king's arbitrary rule: he could lock people up without a court's judgement. So the storming showed: the people take action themselves.
+      - type: figure
+        image: images/sturm-auf-die-bastille.jpg
+        alt:
+          de: "Ein Aquarell: Vor der Festung Bastille kämpfen Männer, Soldaten und Bürger, Rauch steigt auf. In der Mitte wird der Gouverneur festgenommen."
+          en: "A watercolour: in front of the fortress Bastille men fight, soldiers and citizens, smoke rises. In the middle the governor is arrested."
+        caption:
+          de: "Original: „Sturm auf die Bastille“, Aquarell von Jean-Pierre Houël, 1789. Der Maler zeigt den 14. Juli aus seiner Sicht."
+          en: 'Original: "Storming of the Bastille", watercolour by Jean-Pierre Houël, 1789. The painter shows 14 July from his point of view.'
+        source:
+          de: Wikimedia Commons (Gallica), verkleinert
+          en: Wikimedia Commons (Gallica), reduced
+        author: Jean-Pierre Houël
+        licence: gemeinfrei
+      - type: definition
+        term:
+          de: Nationalversammlung
+          en: National Assembly
+        explanation:
+          de: Die Versammlung, zu der sich der Dritte Stand 1789 erklärte. Sie wollte für das ganze Volk sprechen und eine Verfassung schreiben.
+          en: The assembly that the Third Estate declared itself to be in 1789. It wanted to speak for the whole people and to write a constitution.
+      - type: definition
+        term:
+          de: Bastille
+          en: Bastille
+        explanation:
+          de: Ein altes Staatsgefängnis in Paris. Ihr Sturm am 14. Juli 1789 gilt als Beginn der Revolution auf der Straße.
+          en: An old state prison in Paris. Its storming on 14 July 1789 counts as the start of the revolution on the street.
+      - type: definition
+        term:
+          de: radikal
+          en: radical
+        explanation:
+          de: Radikal ist, wer eine Sache bis an die Wurzel verändern will, notfalls mit Gewalt.
+          en: Someone is radical who wants to change a thing down to its roots, if need be by force.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: reihenfolge-1789
+        type: ordering
+        text:
+          de: Bringe die Ereignisse des Jahres 1789 in die richtige Reihenfolge. Das früheste kommt zuerst.
+          en: Put the events of the year 1789 in the right order. The earliest comes first.
+        items:
+          - de: Die Generalstände tagen in Versailles
+            en: The Estates-General meet in Versailles
+          - de: Der Dritte Stand erklärt sich zur Nationalversammlung
+            en: The Third Estate declares itself the National Assembly
+          - de: Der Ballhausschwur
+            en: The Tennis Court Oath
+          - de: Der Sturm auf die Bastille
+            en: The storming of the Bastille
+        explanation:
+          de: "Mai: Generalstände. 17. Juni: Nationalversammlung. 20. Juni: Ballhausschwur. 14. Juli: Bastille."
+          en: "May: Estates-General. 17 June: National Assembly. 20 June: Tennis Court Oath. 14 July: Bastille."
+      - id: hoehe-bastille
+        type: multiple-choice
+        text:
+          de: "Auf der Kurve steht der Ballhausschwur auf Stufe 2: reformfreudig. Die Menschen in Paris stürmten dann die Bastille, mit Gewalt, aber ohne den König zu stürzen. Die Skala geht von Stufe 1: gemäßigt bis Stufe 5: radikal. Welche Stufen passen für den Sturm auf die Bastille? Wähle alle, die du gut begründen kannst."
+          en: "On the curve the Tennis Court Oath is at Level 2: reform-minded. Then the people of Paris stormed the Bastille, with violence but without overthrowing the king. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the storming of the Bastille? Choose all you can justify well."
+        options:
+          - text:
+              de: "Stufe 1: gemäßigt"
+              en: "Level 1: moderate"
+            correct: false
+            info:
+              de: Mit Waffen ein Gefängnis zu stürmen ist nicht gemäßigt.
+              en: Storming a prison with weapons is not moderate.
+          - text:
+              de: "Stufe 2: reformfreudig"
+              en: "Level 2: reform-minded"
+            correct: false
+            info:
+              de: "Das passt eher zum Ballhausschwur: ein Schwur, aber noch keine Gewalt."
+              en: "That fits the Tennis Court Oath better: an oath, but no violence yet."
+          - text:
+              de: "Stufe 3: entschlossen"
+              en: "Level 3: determined"
+            correct: true
+            info:
+              de: Das Volk greift zu den Waffen, aber der König bleibt König.
+              en: The people take up weapons, but the king stays king.
+          - text:
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
+            correct: true
+            info:
+              de: "Das lässt sich begründen: Es gab Tote, und es war ein Bruch mit der Ordnung."
+              en: "This can be justified: there were deaths, and it was a break with the order."
+          - text:
+              de: "Stufe 5: radikal"
+              en: "Level 5: radical"
+            correct: false
+            info:
+              de: Das war noch nicht der Fall. Der König wurde nicht gestürzt, und Schlimmeres kam noch.
+              en: This was not yet the case. The king was not overthrown, and worse was still to come.
+        explanation:
+          de: Die Höhe ist ein Urteil. Mehrere Stufen sind erlaubt, wenn du sie begründest.
+          en: The level is a judgement. Several levels are allowed if you give a reason.
+      - id: grund-bastille
+        type: single-choice
+        text:
+          de: Warum steht der Sturm auf die Bastille höher auf der Kurve als der Ballhausschwur?
+          en: Why does the storming of the Bastille stand higher on the curve than the Tennis Court Oath?
+        options:
+          - text:
+              de: Der König wurde dabei abgesetzt und eine Republik ausgerufen.
+              en: The king was deposed and a republic proclaimed.
+            correct: false
+            info:
+              de: Das geschah erst 1792.
+              en: That only happened in 1792.
+          - text:
+              de: Zum ersten Mal griff das Volk mit Waffen ein, nicht nur mit Beschlüssen.
+              en: The people now fought with weapons, not just with decisions.
+            correct: true
+            info:
+              de: Der Schwur war eine Entscheidung im Saal, der Sturm eine Tat auf der Straße.
+              en: The oath was a decision in a hall, the storming a deed in the street.
+          - text:
+              de: Die Bastille war voll von Gefangenen, die befreit wurden.
+              en: The Bastille was full of prisoners who were freed.
+            correct: false
+            info:
+              de: Es waren nur sieben Gefangene. Wichtig war das Zeichen.
+              en: There were only seven prisoners. The sign was what mattered.
+          - text:
+              de: Beim Ballhausschwur ging es noch nicht um eine neue Ordnung.
+              en: The Tennis Court Oath was not yet about a new order.
+            correct: false
+            info:
+              de: "Doch: Die Abgeordneten wollten eine Verfassung, also neue Regeln für den Staat."
+              en: "It was: the deputies wanted a constitution, that is, new rules for the state."
+        explanation:
+          de: Gewalt von unten machte die Revolution härter, doch der König blieb im Amt.
+          en: Violence from below made the revolution harder, yet the king stayed in office.
+  - type: section
+    id: ausblick
+    title:
+      de: Die Kurve geht weiter
+      en: The curve goes on
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie ging es nach der Bastille weiter? Die Kurve zeigt jetzt zwei Punkte. Der Sturm auf die Bastille steht auf Stufe 3: entschlossen, weil das Volk zu den Waffen griff, der König aber König blieb. Als Nächstes folgt die Erklärung der Menschen- und Bürgerrechte. Wie radikal war sie? Darüber denkst du auf der nächsten Seite nach.
+          en: |
+            What happened after the Bastille? The curve now shows two points. The storming of the Bastille is at Level 3: determined, because the people took up weapons but the king stayed king. Next comes the Declaration of the Rights of Man and of the Citizen. How radical was it? You think about that on the next page.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+          offen:
+            jahr: 1789
+            name:
+              de: Menschenrechte
+              en: Declaration of Rights
+          texte:
+            titel: *id001
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 2 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 2 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 2 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig; 1789 Sturm auf die Bastille: Stufe 3: entschlossen. Als Nächstes folgt: 1789 Menschenrechte."
+          en: "Curve of the revolution with 2 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined. Next comes: 1789 Declaration of Rights."

@@ -1,0 +1,340 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Aufklärung
+  en: The Enlightenment
+description:
+  de: "Vernunft, Freiheit, Gleichheit: die Ideen der Aufklärung und Kants Satz."
+  en: "Reason, freedom, equality: the ideas of the Enlightenment and Kant's sentence."
+competencies:
+  - aufklaerung
+scope:
+  de: |
+    Die Seite erklärt die Aufklärung, eine Bewegung von Denkern im 18. Jahrhundert. Jeder Mensch hat Vernunft und soll selbst prüfen, statt König oder Kirche nur zu glauben. Alle Menschen sind frei und gleich und haben Menschenrechte, deshalb ist auch die Macht eines Königs begrenzt. Kant forderte 1784 Mut zum eigenen Verstand. Locke nannte Rechte auf Leben, Freiheit und Eigentum, Voltaire stritt für Toleranz und freie Meinung, Rousseau gab dem Volk die Macht, Montesquieu wollte sie teilen.
+  en: |
+    The page explains the Enlightenment, a movement of thinkers in the 18th century. Every person has reason and should test things instead of just believing king or church. All people are free and equal and have human rights, so even a king's power has limits. In 1784 Kant called for the courage to use one's own reason. Locke named rights to life, freedom and property, Voltaire fought for tolerance and free opinion, Rousseau gave power to the people, Montesquieu wanted to divide it.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage
+      en: Key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage:** Warum stellten Denker im 18. Jahrhundert die Macht der Könige in Frage, und was wollten sie stattdessen?
+
+            Das 18. Jahrhundert heißt auch das **Jahrhundert der Aufklärung**. Damals herrschten in vielen Ländern Könige allein. Diese Herrschaft heißt **Absolutismus**. Am Ende des Jahrhunderts kam es zu Revolutionen: Menschen stürzten die alte Ordnung.
+
+            Wann war das? Der Zeitstrahl zeigt es. Oben siehst du die ganze Geschichte als Balken mit vier Epochen; der dunkle Strich darunter markiert die Zeit dieser Seite. Im „Ausschnitt“ stehen die Ereignisse dieser Zeit mit Nummern, die Liste darunter nennt sie und auch das, was schon davor war. Anklicken musst du nichts: Du liest nur ab.
+          en: |
+            **Key question:** Why did thinkers in the 18th century question the power of kings, and what did they want instead?
+
+            The 18th century is also called the **age of the Enlightenment**. At that time kings ruled alone in many countries. This kind of rule is called **absolutism**. At the end of the century there were revolutions: people overthrew the old order.
+
+            When was this? The timeline shows it. At the top you see all of history as a bar with four ages; the dark mark below it shows the time of this page. The "close-up" has the events of that time with numbers, and the list below names them and also what came before. There is nothing to click: you just read it.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1700
+            bis: 1800
+            name:
+              de: Aufklärung
+              en: Enlightenment
+          frueher:
+            - name:
+                de: Absolutismus
+                en: Absolutism
+              jahr: 1661
+          ereignisse:
+            - name:
+                de: "Kant: Was ist Aufklärung?"
+                en: "Kant: What is Enlightenment?"
+              jahr: 1784
+          texte:
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: large timeline"
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
+            satz:
+              de: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
+              en: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
+        nojs:
+          de: Zeitstrahl der Neuzeit. Markiert ist das 18. Jahrhundert, die Zeit der Aufklärung, mit Kants Text von 1784. Davor liegt der Absolutismus.
+          en: Timeline of modern times. Marked is the 18th century, the time of the Enlightenment, with Kant's text of 1784. Before it lies absolutism.
+  - type: section
+    id: erklaerung
+    title:
+      de: Mut zum eigenen Denken
+      en: The courage to think for yourself
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Aufklärung** war eine Bewegung von Denkern in Europa. Sie sagten: Jeder Mensch hat **Vernunft**. Das heißt, er kann selbst nachdenken. Deshalb soll niemand etwas nur glauben, weil der König oder die Kirche es sagt. Er soll es selbst prüfen.
+
+            Damit stellten die Denker die alte Ordnung in Frage. Die Könige wollten allein entscheiden, und die Kirche wollte vorgeben, was die Menschen glauben. Die Denker hielten dagegen: Alle Menschen sind von Geburt an **frei** und **gleich**. Sie haben **Menschenrechte**, also Rechte, die ihnen niemand nehmen darf. Deshalb darf auch ein König nicht tun, was er will.
+
+            Der Philosoph Immanuel Kant wollte, dass die Menschen sich trauen, selbst zu denken. Ein Philosoph denkt gründlich über große Fragen nach. 1784 schrieb Kant den berühmten Satz:
+          en: |
+            The **Enlightenment** was a movement of thinkers in Europe. They said: every person has **reason**. This means they can think for themselves. So no one should believe something just because the king or the church says it. They should test it themselves.
+
+            In this way the thinkers questioned the old order. The kings wanted to decide alone, and the church wanted to set what people believed. The thinkers answered: all people are **free** and **equal** from birth. They have **human rights**, that is, rights no one may take from them. So even a king may not do whatever he wants.
+
+            The philosopher Immanuel Kant wanted people to dare to think for themselves. A philosopher thinks deeply about big questions. In 1784 Kant wrote the famous sentence:
+      - type: quote
+        text:
+          de: Habe Mut, dich deines eigenen Verstandes zu bedienen!
+          en: Have the courage to use your own reason!
+        origin:
+          author: Immanuel Kant
+          work:
+            de: "Beantwortung der Frage: Was ist Aufklärung?"
+            en: "Answering the question: What is Enlightenment?"
+          year:
+            de: "1784"
+            en: "1784"
+        source:
+          de: Originaltext von 1784 (gemeinfrei), englisch in eigener Übersetzung
+          en: Original text of 1784 (public domain), English in own translation
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: Wer schrieb diesen Satz, für wen und warum? Das zeigt das Quellenkärtchen.
+          en: Who wrote this sentence, for whom and why? The source card shows it.
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Kants Satz
+          en: Source card for Kant's sentence
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einem Zeitschriftenartikel
+              en: A sentence from a magazine article
+          - - de: Wer?
+              en: Who?
+            - de: Immanuel Kant, Philosoph aus Königsberg
+              en: Immanuel Kant, philosopher from Königsberg
+          - - de: Wann?
+              en: When?
+            - de: "1784"
+              en: "1784"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gebildete Leserinnen und Leser in der Berlinischen Monatsschrift
+              en: For educated readers of the Berlinische Monatsschrift
+          - - de: Warum?
+              en: Why?
+            - de: Kant wollte den Menschen Mut machen, selbst zu denken.
+              en: Kant wanted to encourage people to think for themselves.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: Der Text sollte andere überzeugen. Ein „Überrest“, etwa ein Einkaufszettel, will das nicht."
+              en: "Intentional: the text was meant to convince others. An unintentional source, such as a shopping list, was not."
+      - type: text
+        text:
+          de: |
+            Vier Denker waren besonders wichtig. Jeder von ihnen wollte die Menschen vor zu viel Macht oder Zwang schützen.
+
+            - **John Locke** (England) sagte: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum. Eigentum ist das, was einem gehört.
+            - **Voltaire** (Frankreich) kämpfte für Toleranz und freie Meinung. Niemand sollte wegen seines Glaubens oder seiner Meinung leiden.
+            - **Jean-Jacques Rousseau** (Frankreich) sagte: Die Macht gehört dem Volk, nicht einem König.
+            - **Montesquieu** (Frankreich) wollte die Macht teilen, damit keiner sie missbraucht. Darum geht es auf der nächsten Seite.
+          en: |
+            Four thinkers were especially important. Each of them wanted to protect people from too much power or force.
+
+            - **John Locke** (England) said: every person has rights to life, freedom and property by nature. Property is what belongs to you.
+            - **Voltaire** (France) fought for tolerance and free opinion. No one should suffer because of their faith or opinion.
+            - **Jean-Jacques Rousseau** (France) said: power belongs to the people, not to a king.
+            - **Montesquieu** (France) wanted to divide power so that no one could misuse it. The next page is about this.
+      - type: definition
+        term:
+          de: Aufklärung
+          en: Enlightenment
+        explanation:
+          de: "Eine Bewegung von Denkern im 18. Jahrhundert. Sie wollten, dass Menschen mit ihrer Vernunft selbst denken, und sagten: Alle Menschen sind frei und gleich."
+          en: "A movement of thinkers in the 18th century. They wanted people to think for themselves with their reason, and said: all people are free and equal."
+      - type: definition
+        term:
+          de: Vernunft
+          en: Reason
+        explanation:
+          de: Die Fähigkeit, selbst nachzudenken und Dinge zu prüfen.
+          en: The ability to think for yourself and to test things.
+      - type: definition
+        term:
+          de: Menschenrechte
+          en: Human rights
+        explanation:
+          de: Rechte, die jeder Mensch von Geburt an hat, zum Beispiel auf Leben und Freiheit.
+          en: Rights that every person has from birth, for example to life and freedom.
+      - type: definition
+        term:
+          de: Toleranz
+          en: Tolerance
+        explanation:
+          de: Andere Meinungen und einen anderen Glauben gelten lassen, auch wenn man selbst anders denkt.
+          en: Accepting other opinions and another faith, even if you think differently.
+      - type: definition
+        term:
+          de: "Quellenkärtchen: Tradition"
+          en: "Source card: intentional"
+        explanation:
+          de: "„Tradition“ heißt hier: Der Text wurde absichtlich gemacht, damit man sich erinnert oder überzeugt wird. Ein „Überrest“ entstand ohne diese Absicht, zum Beispiel ein Einkaufszettel."
+          en: '"Intentional" means here: the text was made on purpose so that it is remembered or convinces. An "unintentional" source arose without this aim, for example a shopping list.'
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: kant-eigene-worte
+        type: single-choice
+        text:
+          de: "Eine Schülerin liest ein Buch. Sie will so damit umgehen, wie Kant es wollte. Welcher Rat passt am besten?"
+          en: "A pupil is reading a book. She wants to deal with it the way Kant wanted. Which advice fits best?"
+        options:
+          - text:
+              de: "Glaube nur, was du selbst gesehen hast, und lege das Buch weg."
+              en: "Believe only what you have seen yourself, and put the book away."
+            correct: false
+            info:
+              de: "Kant ist nicht gegen Bücher. Man soll über das Gelesene selbst nachdenken."
+              en: "Kant is not against books. You should think for yourself about what you read."
+          - text:
+              de: "Folge dem Buch, denn gelehrte Menschen haben alles schon geprüft."
+              en: "Follow the book, because learned people have already tested it all."
+            correct: false
+            info:
+              de: "Dann denkt jemand anderes für sie. Genau davon wollte Kant die Menschen abbringen."
+              en: "Then someone else does her thinking. This is just what Kant wanted people to stop."
+          - text:
+              de: "Lies das Buch und prüfe dann selbst, ob seine Gründe dich überzeugen."
+              en: "Read the book and then test for yourself whether its reasons convince you."
+            correct: true
+            info:
+              de: "Darum geht es Kant: selbst prüfen, statt anderen nur nachzusprechen."
+              en: "This is Kant's point: test things yourself instead of just repeating what others say."
+          - text:
+              de: "Denk dir zu dem Buch, was du willst, Gründe brauchst du dafür nicht."
+              en: "Think whatever you like about the book; you do not need any reasons."
+            correct: false
+            info:
+              de: "Kant spricht vom Verstand. Wer selbst denkt, braucht Gründe."
+              en: "Kant speaks of reason. Thinking for yourself means having reasons."
+        explanation:
+          de: "Aufklärung heißt: den eigenen Verstand benutzen. Man prüft, was andere behaupten, auch Lehrer, Könige und Kirche."
+          en: "Enlightenment means: using your own reason. You test what others claim, including teachers, kings and the church."
+      - id: denker-ideen
+        type: matching
+        text:
+          de: Ordne den Denkern ihre Idee zu.
+          en: Match the thinkers to their idea.
+        pairs:
+          - left:
+              de: John Locke
+              en: John Locke
+            right:
+              de: Jeder Mensch hat von Natur aus Rechte auf Leben, Freiheit und Eigentum.
+              en: Every person has rights to life, freedom and property by nature.
+          - left:
+              de: Voltaire
+              en: Voltaire
+            right:
+              de: Toleranz und freie Meinung
+              en: Tolerance and free opinion
+          - left:
+              de: Rousseau
+              en: Rousseau
+            right:
+              de: Die Macht gehört dem Volk.
+              en: Power belongs to the people.
+          - left:
+              de: Kant
+              en: Kant
+            right:
+              de: Habe Mut, selbst zu denken.
+              en: Have the courage to think for yourself.
+        explanation:
+          de: Alle vier wollten, dass Menschen frei sind und selbst denken dürfen. Jedem war dabei etwas anderes besonders wichtig.
+          en: All four wanted people to be free and to think for themselves. Each of them cared most about a different thing.
+      - id: aufklaerung-tf
+        type: single-choice
+        text:
+          de: "Ein König lässt ein Buch verbieten, das ihn kritisiert. Er sagt: „Meine Untertanen sind nicht klug genug dafür.“ Welche Antwort passt zur Aufklärung?"
+          en: 'A king bans a book that criticises him. He says: "My subjects are not clever enough for it." Which answer fits the Enlightenment?'
+        options:
+          - text:
+              de: "Jeder Mensch hat Vernunft und kann deshalb selbst über Kritik urteilen."
+              en: "Every person has reason and can therefore judge criticism for themselves."
+            correct: true
+            info:
+              de: "Die Aufklärer trauten allen Menschen Vernunft zu, nicht nur den Herrschern."
+              en: "The Enlightenment thinkers believed all people have reason, not only rulers."
+          - text:
+              de: "Nur gelehrte Menschen haben Vernunft und dürfen deshalb Kritik lesen."
+              en: "Only learned people have reason and may therefore read criticism."
+            correct: false
+            info:
+              de: "Die Aufklärer sagten: Jeder Mensch hat Vernunft, nicht nur Gelehrte."
+              en: "The Enlightenment thinkers said every person has reason, not only scholars."
+          - text:
+              de: "Ein kluger König darf Bücher verbieten, damit es im Land keinen Streit gibt."
+              en: "A wise king may ban books so that there is no quarrel in the country."
+            correct: false
+            info:
+              de: "Die Aufklärer wollten, dass man Meinungen sagen und prüfen darf, auch wenn es Streit gibt."
+              en: "The thinkers wanted opinions to be voiced and tested, even if this causes quarrels."
+          - text:
+              de: "Jeder darf alles glauben, aber Gründe muss dabei niemand prüfen."
+              en: "Everyone may believe anything, but no one has to test the reasons."
+            correct: false
+            info:
+              de: "Freiheit allein reicht nicht: Die Aufklärung wollte, dass man Gründe prüft."
+              en: "Freedom alone is not enough: the Enlightenment wanted people to test reasons."
+        explanation:
+          de: "Die Aufklärung wollte das Gegenteil eines Verbots: Jeder soll Kritik lesen und selbst darüber urteilen dürfen."
+          en: "The Enlightenment wanted the opposite of a ban: everyone should be allowed to read criticism and judge it for themselves."

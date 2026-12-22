@@ -1,0 +1,37 @@
+# Orte der Europakarte (grobe Lage nach Längen- und Breitengraden)
+- id: paris
+  name:
+    de: Paris
+    en: Paris
+  x: 261.7
+  y: 323.1
+- id: wien
+  name:
+    de: Wien
+    en: Vienna
+  x: 536.5
+  y: 341.9
+- id: berlin
+  name:
+    de: Berlin
+    en: Berlin
+  x: 478.2
+  y: 216.9
+- id: austerlitz
+  name:
+    de: Austerlitz
+    en: Austerlitz
+  x: 546.8
+  y: 314.7
+- id: leipzig
+  name:
+    de: Leipzig
+    en: Leipzig
+  x: 458.1
+  y: 251.1
+- id: madrid
+  name:
+    de: Madrid
+    en: Madrid
+  x: 143.1
+  y: 568.4

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Von der Verfassung zum Terror
+  en: From the constitution to the terror
+summary:
+  de: Konstitutionelle Monarchie, Republik und Schreckensherrschaft.
+  en: Constitutional monarchy, republic and Reign of Terror.
+pages:
+  - konstitutionelle-monarchie
+  - jakobiner

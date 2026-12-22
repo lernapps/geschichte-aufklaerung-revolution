@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>G-04 Verlaufskurve – Mockup</title>
+    <link rel="stylesheet" href="mockup.css" />
+    <style>
+      svg.kurve {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .achse {
+        stroke: var(--page-text);
+        stroke-width: 2;
+      }
+      .gitter {
+        stroke: var(--page-border-soft);
+        stroke-width: 1;
+      }
+      .linie {
+        fill: none;
+        stroke: var(--rolle-5);
+        stroke-width: 3.5;
+      }
+      .punkt {
+        fill: var(--page-background);
+        stroke: var(--rolle-5);
+        stroke-width: 3;
+      }
+      .neu {
+        fill: var(--page-accent);
+        stroke: var(--page-text);
+      }
+      svg text {
+        font:
+          15px system-ui,
+          sans-serif;
+        fill: var(--page-text);
+      }
+      svg .stufe-text {
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .wahl-senkrecht {
+        display: grid;
+        gap: 0.25rem;
+      }
+      .wahl-senkrecht button {
+        text-align: left;
+      }
+      .zwei {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 0.75rem;
+      }
+      @media (max-width: 30rem) {
+        .zwei {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="blatt">
+        <p class="kennung">
+          Mockup · G-04 · Komponente <code>VerlaufskurveAnzeige</code> (nur Anzeige) · baut zuerst #515
+          (Revolutionskurve), nutzen #520 (Fieberkurve), #525 (Krisenbarometer)
+        </p>
+        <h1>Verlaufskurve</h1>
+        <p class="hinweis">
+          Waagrecht die Ereignisse in ihrer Reihenfolge (keine Zeitskala), senkrecht eine Skala mit fünf
+          <b>benannten</b> Stufen. Das Kind schätzt jedes neue Ereignis ein und begründet die Höhe; die Anzeige zeigt
+          danach den Punkt. Es gibt kein „genau richtig“: Die Übung nimmt einen Bereich an (zum Beispiel Stufe 4 oder 5)
+          und prüft die Begründung. Die Skala heißt in jedem Explainer anders:
+        </p>
+        <ul class="mini">
+          <li>#515 Revolutionskurve: von „gemäßigt“ bis „radikal“</li>
+          <li>#520 Fieberkurve der Republik: von „stabil“ bis „schwere Krise“</li>
+          <li>#525 Krisenbarometer: von „Entspannung“ bis „am Rand eines Atomkriegs“</li>
+        </ul>
+
+        <h2>Anzeige: Fieberkurve der Republik (#520), drei Ereignisse eingetragen</h2>
+        <figure style="margin: 0">
+          <svg class="kurve" viewBox="0 0 560 250" role="img" aria-labelledby="fk-text">
+            <g class="gitter">
+              <line x1="130" y1="30" x2="550" y2="30" />
+              <line x1="130" y1="70" x2="550" y2="70" />
+              <line x1="130" y1="110" x2="550" y2="110" />
+              <line x1="130" y1="150" x2="550" y2="150" />
+              <line x1="130" y1="190" x2="550" y2="190" />
+            </g>
+            <text class="stufe-text" x="4" y="34">5 schwere Krise</text>
+            <text class="stufe-text" x="4" y="74">4 Krise</text>
+            <text class="stufe-text" x="4" y="114">3 unruhig</text>
+            <text class="stufe-text" x="4" y="154">2 ruhiger</text>
+            <text class="stufe-text" x="4" y="194">1 stabil</text>
+            <line class="achse" x1="130" y1="20" x2="130" y2="200" />
+            <line class="achse" x1="130" y1="200" x2="550" y2="200" />
+            <polyline class="linie" points="150,70 240,70 330,30" />
+            <circle class="punkt" cx="150" cy="70" r="7" />
+            <circle class="punkt" cx="240" cy="70" r="7" />
+            <circle class="punkt" cx="330" cy="30" r="7" />
+            <text x="150" y="220" text-anchor="middle">1919</text>
+            <text x="150" y="240" text-anchor="middle">Versailles</text>
+            <text x="240" y="220" text-anchor="middle">1920</text>
+            <text x="240" y="240" text-anchor="middle">Kapp-Putsch</text>
+            <text x="330" y="220" text-anchor="middle">1923</text>
+            <text x="330" y="240" text-anchor="middle">Inflation</text>
+            <text x="420" y="220" text-anchor="middle">1924–29</text>
+            <text x="420" y="240" text-anchor="middle">?</text>
+            <circle
+              cx="420"
+              cy="110"
+              r="8"
+              fill="none"
+              stroke="var(--page-muted)"
+              stroke-dasharray="3 3"
+              stroke-width="2"
+            />
+          </svg>
+          <figcaption id="fk-text" class="mini">
+            1919 Versailles: Krise (4). 1920 Kapp-Putsch: Krise (4). 1923 Inflation und Hitler-Putsch: schwere Krise
+            (5). Als Nächstes: die Jahre 1924 bis 1929.
+          </figcaption>
+        </figure>
+
+        <h2>Üben mit den Blöcken der Plattform</h2>
+        <p class="mini">Die Komponente zeigt nur. Geübt wird mit den Blöcken, die es schon gibt:</p>
+        <ul class="mini">
+          <li>
+            Zwei <code>single-choice</code>: erst die Höhe (fünf benannte Stufen), dann der Grund. Mehrere Stufen dürfen
+            richtig sein (Urteil, kein Punkt).
+          </li>
+          <li>Danach zeigt die Anzeige auf der nächsten Seite den neuen Punkt.</li>
+        </ul>
+
+        <h2>Offene Punkte</h2>
+        <ul class="offen">
+          <li>
+            <b>Urteil oder Wissen?</b> Die Höhe ist ein Urteil. Darum Bereich statt Punkt, und die Begründung zählt mehr
+            als die Stufe. Mit <code>single-choice</code> geht nur eine richtige Stufe; für einen Bereich braucht es
+            <code>multiple-choice</code> („Welche Höhen passen?“) oder zwei richtige Optionen. Zu klären.
+          </li>
+          <li>
+            <b>Figuren urteilen mit (#515):</b> Ein Adliger, ein Pariser Bürger, eine Marktfrau und ein Bauer setzen je
+            eine eigene Markierung. Als Erweiterung der Anzeige (Markierung je Figur), nicht im Kern.
+          </li>
+        </ul>
+      </div>
+    </main>
+    <script src="mockup.js"></script>
+  </body>
+</html>

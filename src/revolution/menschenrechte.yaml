@@ -1,0 +1,513 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Erklärung der Menschenrechte 1789
+  en: Declaration of the Rights of Man 1789
+description:
+  de: Was die Erklärung von 1789 versprach, für wen sie galt, und was das Grundgesetz daraus macht.
+  en: What the declaration of 1789 promised, for whom it held, and what the Basic Law makes of it.
+competencies:
+  - menschenrechte-1789
+scope:
+  de: "Nach dem Sturm auf die Bastille griffen Bauern Herrenhäuser an; um Ruhe zu schaffen, schaffte die Nationalversammlung im August 1789 die Vorrechte ab. Am 26. August 1789 beschloss die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte, um die alte Ordnung der Vorrechte zu beenden und Rechte festzuschreiben. Artikel 1: Die Menschen sind von Geburt frei und gleich an Rechten. Sie nennt Freiheit, Eigentum, Sicherheit und Widerstand gegen Unterdrückung; die Macht geht von der Nation aus, das Gesetz gilt für alle gleich. In der Wirklichkeit galt sie vor allem für Männer: Frauen durften nicht wählen (Olympe de Gouges antwortete 1791), Sklaverei bestand bis 1794, das Wahlrecht hing bald vom Besitz ab. Vier erfundene Figuren urteilen nach ihrer Lage: Armand fürchtet um Vorrechte, Étienne freut sich über Rechte, Marie fragt nach Brot und Frauenrechten, Jacques will eigenes Land. Das Grundgesetz von 1949 schützt die Würde des Menschen."
+  en: "After the storming of the Bastille farmers attacked the houses of their lords; to restore calm the National Assembly abolished the privileges in August 1789. On 26 August 1789 the National Assembly passed the Declaration of the Rights of Man and of the Citizen to end the old order of privileges and to write down rights. Article 1: men are born free and equal in rights. It names freedom, property, security and resistance to oppression; power comes from the nation, the law is the same for all. In reality it held mainly for men: women could not vote (Olympe de Gouges replied in 1791), slavery lasted until 1794, voting soon depended on property. Four invented characters judge it from their situation: Armand fears for privileges, Étienne welcomes rights, Marie asks about bread and women's rights, Jacques wants his own land. The Basic Law of 1949 protects human dignity."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Versprechen
+      en: A promise
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dem Sturm auf die Bastille griffen auch auf dem Land viele Bauern die Herrenhäuser an. Sie verbrannten Listen ihrer Abgaben, also der Zahlungen an den **Grundherrn**, dem das Land gehörte.
+
+            Um Ruhe zu schaffen, schaffte die Nationalversammlung im August 1789 die Vorrechte ab. Auch Adlige und Geistliche machten mit: Viele fürchteten die Gewalt, manche hielten die alte Ordnung selbst für ungerecht. Dann wollte die Versammlung festschreiben, welche Rechte jeder Mensch hat.
+
+            Deshalb beschloss sie am 26. August 1789 die **Erklärung der Menschen- und Bürgerrechte**. Sie ist ein kurzer Text mit 17 Artikeln, also Abschnitten. Hier der erste:
+          en: |
+            After the storming of the Bastille many farmers in the countryside also attacked the houses of their lords. They burned lists of their dues, that is, of the payments to the **lord** who owned the land.
+
+            To restore calm, the National Assembly abolished the privileges in August 1789. Nobles and clergy joined in: many feared the violence, some found the old order unfair themselves. Then the Assembly wanted to write down which rights every person has.
+
+            So on 26 August 1789 it passed the **Declaration of the Rights of Man and of the Citizen**. It is a short text with 17 articles, that is, sections. Here is the first:
+      - type: quote
+        text:
+          de: Die Menschen sind und bleiben von Geburt frei und gleich an Rechten. Gesellschaftliche Unterschiede dürfen nur im allgemeinen Nutzen begründet sein.
+          en: Men are born and remain free and equal in rights. Social distinctions may only be founded on the common good.
+        origin:
+          author: Nationalversammlung
+          work:
+            de: Erklärung der Menschen- und Bürgerrechte, Artikel 1
+            en: Declaration of the Rights of Man and of the Citizen, article 1
+          year:
+            de: 26. August 1789
+            en: 26 August 1789
+        source:
+          de: Eigene Übersetzung aus dem Französischen
+          en: Own translation from the French
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Einfach gesagt: Alle Menschen haben dieselben Rechte, mit „die Menschen“ sollen alle gemeint sein. Unterschiede zwischen ihnen, etwa ein Amt mit mehr Ansehen, darf es nur geben, wenn sie allen nützen.
+
+            Wer schrieb diesen Artikel, für wen und wozu? Das beantwortet das Quellenkärtchen.
+          en: |
+            In simple words: all people have the same rights; "men" here is meant to mean all people. Differences between them, for example an office with more respect, are only allowed if they are useful for everyone.
+
+            Who wrote this article, for whom and why? The source card answers this.
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Artikel 1
+          en: Source card for article 1
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Artikel einer Erklärung
+              en: An article of a declaration
+          - - de: Wer?
+              en: Who?
+            - de: "Die Nationalversammlung: nur Männer, aus Drittem Stand, Adel und Klerus"
+              en: "The National Assembly: only men, from the Third Estate, nobility and clergy"
+          - - de: Wann?
+              en: When?
+            - de: 26. August 1789
+              en: 26 August 1789
+          - - de: Für wen?
+              en: For whom?
+            - de: Für ganz Frankreich und für die Welt
+              en: For all France and for the world
+          - - de: Warum?
+              en: Why?
+            - de: Sie wollten die alte Ordnung der Vorrechte beenden.
+              en: They wanted to end the old order of privileges.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, um Rechte festzuhalten"
+              en: "Intentional: written on purpose to fix rights"
+      - type: text
+        text:
+          de: |
+            Vier erfundene Figuren begleiten dich: Armand de Valcourt, ein Adliger (Zeichen A, wie Adel), Étienne Lenoir, ein Bürger aus Paris (P, wie Paris), Marie Thibault, eine Marktfrau (M, wie Marie), und Jacques Moreau, ein Bauer (B, wie Bauer).
+
+            Wie radikal wünschen sie sich die Revolution? Das zeigt die Kurve. Jede Figur hat dort ein Zeichen mit eigener Form und ihrem Buchstaben. Es steht auf der Stufe, die sie sich beim jeweiligen Ereignis wünscht.
+          en: |
+            Four invented characters go with you: Armand de Valcourt, a nobleman (sign A, as in aristocrat), Étienne Lenoir, a townsman from Paris (P, as in Paris), Marie Thibault, a market woman (M, as in Marie), and Jacques Moreau, a farmer (F, as in farmer).
+
+            How radical do they want the revolution to be? The curve shows it. Each character has a mark there with its own shape and letter. It stands at the level the character wishes for at each event.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+          offen:
+            jahr: 1789
+            name:
+              de: Menschenrechte
+              en: Declaration of Rights
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+          texte:
+            titel: &id001
+              de: Revolutionskurve
+              en: Revolution curve
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 2 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 2 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 2 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig; 1789 Sturm auf die Bastille: Stufe 3: entschlossen. Als Nächstes folgt: 1789 Menschenrechte."
+          en: "Curve of the revolution with 2 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined. Next comes: 1789 Declaration of Rights."
+  - type: section
+    id: erklaerung
+    title:
+      de: Für wen galt das?
+      en: For whom did it hold?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Was die Erklärung verspricht.** Sie nennt als Rechte, die jeder Mensch von Natur aus hat: **Freiheit, Eigentum, Sicherheit** und den **Widerstand gegen Unterdrückung**. Die Macht geht nun von der **Nation** aus, also von allen Menschen des Landes, nicht vom König. Und das Gesetz soll für alle gleich sein.
+
+            **Für wen sie galt.** Mit „Mensch“ und „Bürger“ waren 1789 aber vor allem Männer gemeint. Frauen durften nicht wählen. Deshalb schrieb Olympe de Gouges 1791 eine „Erklärung der Rechte der Frau“. In den Kolonien, den von Frankreich beherrschten Gebieten in Übersee, gab es weiter Sklaverei: Menschen gehörten anderen wie eine Sache. Denn Pflanzer und Händler verdienten viel an ihrer Arbeit. Erst 1794 wurde sie aufgehoben. Auch beim Wählen zählte bald, wie viel man besaß.
+
+            **Was blieb.** Das Versprechen war also größer als die Wirklichkeit. Trotzdem wurde die Erklärung zum Vorbild für viele spätere Verfassungen.
+          en: |
+            **What the declaration promises.** It names rights that every person has by nature: **freedom, property, security** and **resistance to oppression**. Power now comes from the **nation**, that is, from all the people of the country, not from the king. And the law should be the same for all.
+
+            **For whom it held.** But in 1789 "man" and "citizen" meant mostly men. Women were not allowed to vote. That is why Olympe de Gouges wrote a "Declaration of the Rights of Woman" in 1791. In the colonies, the lands overseas that France ruled, there was still slavery: people belonged to others like a thing. Plantation owners and merchants earned a lot from their work. It was not abolished until 1794. Soon it also mattered for voting how much you owned.
+
+            **What remained.** So the promise was bigger than reality. Even so, the declaration became a model for many later constitutions.
+      - type: text
+        text:
+          de: |
+            Was hielten die Menschen von der Erklärung? Das hing von ihrer Lage ab. Hier sprechen vier Figuren. Sie sind erfunden, gestützt auf Quellen der Zeit.
+          en: |
+            What did people think of the declaration? That depended on their situation. Here four characters speak. They are invented, based on sources of the time.
+      - type: text
+        text:
+          de: |
+            **Armand de Valcourt** (Adliger, erfunden): „Alle gleich? Meine Vorfahren haben für den König gekämpft. Soll ein Händler jetzt dieselben Rechte haben wie ich?“
+
+            **Étienne Lenoir** (Bürger aus Paris, Buchdrucker, erfunden): „Endlich steht es schwarz auf weiß: Ich bin frei und habe Rechte. Wir drucken die Erklärung noch heute.“
+
+            **Marie Thibault** (Marktfrau in Paris, erfunden): „Schöne Worte. Aber was nützen sie, wenn das Brot zu teuer ist? Und wo stehen wir Frauen?“
+
+            **Jacques Moreau** (Bauer, erfunden): „Wenn die Abgaben an den Grundherrn wegfallen, zählt für mich jedes Wort. Aber erst muss das Land mir gehören.“
+          en: |
+            **Armand de Valcourt** (nobleman, invented): "All equal? My ancestors fought for the king. Should a merchant now have the same rights as I?"
+
+            **Étienne Lenoir** (townsman from Paris, printer, invented): "At last it is written down: I am free and I have rights. We will print the declaration today."
+
+            **Marie Thibault** (market woman in Paris, invented): "Fine words. But what good are they if bread is too dear? And where do we women stand?"
+
+            **Jacques Moreau** (farmer, invented): "If the dues to the lord fall away, every word counts for me. But first the land must be mine."
+      - type: text
+        text:
+          de: |
+            Die Zeichen auf der Kurve oben sind die Meinung der Figuren, kein Beweis.
+
+            Was ist von der Erklärung geblieben? **Heute** steht ihr wichtigster Gedanke, der Schutz jedes Menschen, im **Grundgesetz** der Bundesrepublik Deutschland von 1949:
+          en: |
+            The marks on the curve above are the opinion of the characters, not proof.
+
+            What is left of the declaration? **Today** its most important idea, the protection of every person, stands in the **Basic Law** of the Federal Republic of Germany of 1949:
+      - type: quote
+        text:
+          de: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+          en: Human dignity is inviolable. To respect and protect it is the duty of all state authority.
+        origin:
+          author: Parlamentarischer Rat
+          work:
+            de: Grundgesetz, Artikel 1 Absatz 1
+            en: Basic Law, article 1 paragraph 1
+          year:
+            de: "1949"
+            en: "1949"
+        source:
+          de: Amtlicher Text, englisch in eigener Übersetzung
+          en: Official text, English in own translation
+        licence: CC0-1.0
+      - type: figure
+        image: images/le-barbier-menschenrechte.jpg
+        alt:
+          de: "Ein Gemälde: Zwei Tafeln wie Gesetzestafeln mit den Artikeln der Erklärung, darüber ein Auge in einem Dreieck und allegorische Figuren."
+          en: "A painting: two tablets like law tablets with the articles of the declaration, above them an eye in a triangle and allegorical figures."
+        caption:
+          de: "Original: Die Erklärung der Menschen- und Bürgerrechte von 1789, Gemälde (zugeschrieben Jean-Jacques-François Le Barbier), Musée Carnavalet."
+          en: "Original: The Declaration of the Rights of Man and of the Citizen of 1789, painting (attributed to Jean-Jacques-François Le Barbier), Musée Carnavalet."
+        source:
+          de: Wikimedia Commons, Reproduktion des Musée Carnavalet
+          en: Wikimedia Commons, reproduction of the Musée Carnavalet
+        author: Le Barbier (zugeschrieben)
+        licence: CC0-1.0
+      - type: definition
+        term:
+          de: Menschen- und Bürgerrechte
+          en: Rights of Man and of the Citizen
+        explanation:
+          de: "Rechte, die in Frankreich 1789 allen Menschen von Geburt an zugesprochen wurden, aber damals vor allem für Männer galten."
+          en: "Rights granted in France in 1789 to all people from birth, but which then applied mainly to men."
+      - type: definition
+        term:
+          de: Grundgesetz
+          en: Basic Law
+        explanation:
+          de: Die Verfassung der Bundesrepublik Deutschland von 1949. Sie beginnt mit den Grundrechten.
+          en: The constitution of the Federal Republic of Germany of 1949. It begins with the basic rights.
+      - type: definition
+        term:
+          de: Nation
+          en: Nation
+        explanation:
+          de: Alle Menschen eines Landes zusammen, als Volk gesehen.
+          en: All the people of a country together, seen as one people.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: hoehe-menschenrechte
+        type: multiple-choice
+        text:
+          de: "Die Erklärung der Menschen- und Bürgerrechte ist ein Text, kein Kampf. Sie will aber die alte Ordnung der Vorrechte beenden. Die Skala geht von Stufe 1: gemäßigt bis Stufe 5: radikal. Welche Stufen passen für die Erklärung auf der Revolutionskurve? Wähle alle, die du gut begründen kannst."
+          en: "The Declaration of the Rights of Man and of the Citizen is a text, not a fight. But it wants to end the old order of privileges. The scale goes from Level 1: moderate to Level 5: radical. Which levels fit the declaration on the revolution curve? Choose all you can justify well."
+        options:
+          - text:
+              de: "Stufe 1: gemäßigt"
+              en: "Level 1: moderate"
+            correct: false
+            info:
+              de: Die Erklärung ist mehr als eine kleine Änderung. Sie stellt die Vorrechte des Adels in Frage.
+              en: The declaration is more than a small change. It questions the privileges of the nobility.
+          - text:
+              de: "Stufe 2: reformfreudig"
+              en: "Level 2: reform-minded"
+            correct: true
+            info:
+              de: Sie ändert Gesetze und Rechte, aber ohne Gewalt.
+              en: It changes laws and rights, but without violence.
+          - text:
+              de: "Stufe 3: entschlossen"
+              en: "Level 3: determined"
+            correct: true
+            info:
+              de: "Sie setzt klar ein neues Prinzip: alle gleich an Rechten."
+              en: "It clearly sets a new principle: all equal in rights."
+          - text:
+              de: "Stufe 4: hart"
+              en: "Level 4: harsh"
+            correct: false
+            info:
+              de: Es gab keine Gewalt in diesem Text. Hart wurde es erst später.
+              en: There was no violence in this text. Things only became harsh later.
+          - text:
+              de: "Stufe 5: radikal"
+              en: "Level 5: radical"
+            correct: false
+            info:
+              de: Das passt nicht. Der König blieb, und der Text war ein Beschluss, kein Umsturz.
+              en: That does not fit. The king stayed, and the text was a decision, not an overthrow.
+        explanation:
+          de: "Ein Urteil auf der Skala: Eine Erklärung ändert viel, aber ohne Gewalt."
+          en: "A judgement on the scale: a declaration changes much, but without violence."
+      - id: menschenrechte-wer
+        type: single-choice
+        text:
+          de: "Marie Thibault, eine Marktfrau, liest Artikel 1: „Die Menschen sind von Geburt frei und gleich an Rechten.“ Was bedeutet das 1789 für sie?"
+          en: 'Marie Thibault, a market woman, reads article 1: "Men are born free and equal in rights." What does that mean for her in 1789?'
+        options:
+          - text:
+              de: "Sie darf nun wie die Männer wählen und mitbestimmen."
+              en: "She may now vote and have a say like the men."
+            correct: false
+            info:
+              de: "Das Wahlrecht blieb Männern vorbehalten."
+              en: "The right to vote stayed reserved for men."
+          - text:
+              de: "Sie darf wählen, aber nur, wenn sie viel besitzt."
+              en: "She may vote, but only if she owns a lot."
+            correct: false
+            info:
+              de: "Frauen durften auch mit Besitz nicht wählen."
+              en: "Women could not vote even with property."
+          - text:
+              de: "Gleiche Rechte auf dem Papier, aber kein Wahlrecht."
+              en: "Equal rights on paper, but no right to vote."
+            correct: true
+            info:
+              de: "Das war der Widerspruch zwischen Wort und Wirklichkeit."
+              en: "That was the contradiction between word and reality."
+          - text:
+              de: "Für sie ändert sich nichts, weil nur der Adel Rechte hat."
+              en: "Nothing changes, because only nobles have rights now."
+            correct: false
+            info:
+              de: "Die Vorrechte des Adels fielen gerade."
+              en: "The privileges of the nobility had just ended."
+        explanation:
+          de: "Die Erklärung versprach mehr, als sie 1789 hielt."
+          en: "The declaration promised more than it kept in 1789."
+      - id: stimmen-zuordnen
+        type: matching
+        text:
+          de: Wer sagt was? Ordne den vier erfundenen Figuren ihre Sicht zu.
+          en: Who says what? Match the four invented characters to their view.
+        pairs:
+          - left:
+              de: Armand de Valcourt
+              en: Armand de Valcourt
+            right:
+              de: "Er fragt, ob ein Händler dieselben Rechte haben soll."
+              en: "He asks whether a merchant should have the same rights."
+          - left:
+              de: Étienne Lenoir
+              en: Étienne Lenoir
+            right:
+              de: "Er will den Text noch heute drucken."
+              en: "He wants to print the text today."
+          - left:
+              de: Marie Thibault
+              en: Marie Thibault
+            right:
+              de: "Sie fragt, was schöne Worte bei teurem Brot nützen."
+              en: "She asks what good fine words are when bread is dear."
+          - left:
+              de: Jacques Moreau
+              en: Jacques Moreau
+            right:
+              de: "Er will, dass zuerst das Land ihm gehört."
+              en: "He wants the land to be his first."
+        explanation:
+          de: Jede Figur sieht die Erklärung aus ihrer Lage. Verschiedene Sichten stehen nebeneinander.
+          en: Each character sees the declaration from their situation. Different views stand side by side.
+  - type: section
+    id: ausblick
+    title:
+      de: Die Kurve geht weiter
+      en: The curve goes on
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wo steht die Erklärung im Vergleich zum Schwur und zum Sturm? Das zeigt die Kurve. Die Erklärung steht auf Stufe 2: reformfreudig, weil ein Beschluss die Rechte änderte, ohne Gewalt. Als Nächstes folgt 1791 die Verfassung.
+          en: |
+            Where does the declaration stand compared with the oath and the storming? The curve shows it. The declaration is at Level 2: reform-minded, because a decision changed the rights, without violence. Next comes the constitution of 1791.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: gemäßigt
+              en: moderate
+            - de: reformfreudig
+              en: reform-minded
+            - de: entschlossen
+              en: determined
+            - de: hart
+              en: harsh
+            - de: radikal
+              en: radical
+          punkte:
+            - jahr: 1789
+              name:
+                de: Ballhausschwur
+                en: Tennis Court Oath
+              stufe: 2
+            - jahr: 1789
+              name:
+                de: Sturm auf die Bastille
+                en: Storming of the Bastille
+              stufe: 3
+            - jahr: 1789
+              name:
+                de: Menschenrechte
+                en: Declaration of Rights
+              stufe: 2
+          offen:
+            jahr: 1791
+            name:
+              de: Verfassung
+              en: Constitution
+          figuren:
+            - name:
+                de: Armand de Valcourt
+                en: Armand de Valcourt
+              kuerzel:
+                de: A
+                en: A
+              stufen:
+                - 1
+                - 1
+                - 1
+            - name:
+                de: Étienne Lenoir
+                en: Étienne Lenoir
+              kuerzel:
+                de: P
+                en: P
+              stufen:
+                - 2
+                - 3
+                - 3
+            - name:
+                de: Marie Thibault
+                en: Marie Thibault
+              kuerzel:
+                de: M
+                en: M
+              stufen:
+                - 3
+                - 4
+                - 3
+            - name:
+                de: Jacques Moreau
+                en: Jacques Moreau
+              kuerzel:
+                de: B
+                en: F
+              stufen:
+                - 3
+                - 3
+                - 4
+          texte:
+            titel: *id001
+            satz:
+              de: "Kurve der Revolution: Auf einer Skala von gemäßigt bis radikal sind 3 Ereignisse eingetragen. Die Sätze unter der Kurve nennen jeden Punkt."
+              en: "Curve of the revolution: on a scale from moderate to radical, 3 events are entered. The sentences below the curve name each point."
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren und die Stufe, die sie sich wünschen:"
+              en: "The characters and the level they wish for:"
+        nojs:
+          de: "Kurve der Revolution mit 3 Punkten: 1789 Ballhausschwur: Stufe 2: reformfreudig; 1789 Sturm auf die Bastille: Stufe 3: entschlossen; 1789 Menschenrechte: Stufe 2: reformfreudig. Als Nächstes folgt: 1791 Verfassung."
+          en: "Curve of the revolution with 3 points: 1789 Tennis Court Oath: Level 2: reform-minded; 1789 Storming of the Bastille: Level 3: determined; 1789 Declaration of Rights: Level 2: reform-minded. Next comes: 1791 Constitution."

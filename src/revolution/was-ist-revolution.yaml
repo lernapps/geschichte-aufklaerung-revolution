@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Was ist eine Revolution?
+  en: What is a revolution?
+description:
+  de: Revolution und Reform unterscheiden; Ursachen, Anlass und Folgen am Beispiel 1789.
+  en: Telling revolution from reform; causes, trigger and consequences using 1789 as an example.
+competencies:
+  - was-ist-eine-revolution
+scope:
+  de: "Eine Revolution ist ein tiefer, meist schneller Umbruch von Staat und Gesellschaft, oft von unten und mit Gewalt, aber Gewalt ist nicht ihr Kern. Eine Reform ändert in Schritten, meist von oben, die alte Ordnung bleibt. Bei einer Revolution fragt man nach Ursachen, Anlass und Folgen. Zur Leitfrage: Ursachen waren die Ordnung der Stände, Schulden, ungerechte Steuern und die Ideen der Aufklärung, Anlass der hohe Brotpreis. Der Dritte Stand wollte mitbestimmen, die Menschen in Paris hungerten und fürchteten die Soldaten. Die Revolution nützte dem Dritten Stand, Frauen blieben ausgeschlossen."
+  en: "A revolution is a deep, usually quick upheaval of state and society, often from below and with violence, but violence is not its core. A reform changes in steps, mostly from above, and the old order stays. With a revolution you ask about causes, trigger and consequences. On the key question: causes were the order of estates, debts, unfair taxes and the ideas of the Enlightenment, the trigger was the high price of bread. The Third Estate wanted a say, the people of Paris were hungry and feared the soldiers. The revolution helped the Third Estate, women stayed excluded."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Reform oder Revolution?
+      en: Reform or revolution?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du hast gesehen, wie in Frankreich 1789 die alte Ordnung ins Wanken geriet. War das eine **Revolution** oder nur eine Änderung?
+
+            Ein Vergleich hilft: Eine Stadt baut einen neuen Radweg. Eine andere schafft ihre Regierung ab und setzt eine neue ein. Das eine ist eine kleine Änderung, das andere ein Umsturz. Für einen solchen Umsturz steht das Wort Revolution.
+          en: |
+            You have seen how the old order began to shake in France in 1789. Was that a **revolution** or just a change?
+
+            A comparison helps: one town builds a new cycle path. Another town abolishes its government and sets up a new one. The one is a small change, the other an overthrow. The word for such an overthrow is revolution.
+  - type: section
+    id: erklaerung
+    title:
+      de: Merkmale einer Revolution
+      en: Features of a revolution
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eine **Revolution** ist ein tiefer und meist schneller Umbruch: Staat und Zusammenleben werden ganz anders. Die alte Ordnung wird abgelöst, oft von unten, also durch das Volk, und oft mit Gewalt. Gewalt und eine bestimmte Dauer sind aber keine festen Merkmale: Entscheidend ist, dass die Ordnung abgelöst wird. Eine **Reform** dagegen verändert Schritt für Schritt, meist von oben, also durch die Herrschenden. Die alte Ordnung bleibt dabei bestehen.
+
+            Bei jeder Revolution kannst du drei Fragen stellen, so wie bei 1789:
+
+            - **Ursachen:** Was war schon lange schlecht? Zum Beispiel Schulden, Ungerechtigkeit und der Wunsch nach neuen Rechten.
+            - **Anlass:** Was löste sie aus? Zum Beispiel ein hoher Brotpreis.
+            - **Folgen:** Was wurde anders? Zum Beispiel neue Rechte und eine neue Verfassung.
+          en: |
+            A **revolution** is a deep and usually quick upheaval: the state and the way people live together become quite different. The old order is replaced, often from below, that is, by the people, and often with violence. But violence or a certain length are not fixed features: what counts is that the order is replaced. A **reform**, in contrast, changes step by step, mostly from above, that is, by the rulers. The old order stays in place.
+
+            With every revolution you can ask three questions, as with 1789:
+
+            - **Causes:** What had long been bad? For example debts, injustice and the wish for new rights.
+            - **Trigger:** What set it off? For example a high price of bread.
+            - **Consequences:** What became different? For example new rights and a new constitution.
+      - type: definition
+        term:
+          de: Revolution
+          en: Revolution
+        explanation:
+          de: Ein tiefer und meist schneller Umbruch von Staat und Gesellschaft, oft von unten und mit Gewalt.
+          en: A deep and usually quick upheaval of state and society, often from below and with violence.
+      - type: definition
+        term:
+          de: Reform
+          en: Reform
+        explanation:
+          de: Eine Änderung in Schritten, meist von oben, die die bestehende Ordnung verbessert.
+          en: A change in steps, mostly from above, that improves the existing order.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: reform-oder-revolution
+        type: single-choice
+        text:
+          de: "Ein König senkt per Gesetz die Abgaben der Bauern. Ein Jahr später stürzt das Volk den König und gründet eine Republik, also einen Staat ohne König. Welche Aussage ordnet beides richtig ein?"
+          en: "A king lowers the farmers' dues by law. A year later the people overthrow the king and found a republic, a state without a king. Which statement classifies both correctly?"
+        options:
+          - text:
+              de: Erst eine Revolution von oben, dann eine Reform.
+              en: First a revolution from above, then a reform.
+            correct: false
+            info:
+              de: Eine Reform ändert in Schritten, hier bleibt die Ordnung im ersten Fall.
+              en: A reform changes in steps; in the first case the order stays.
+          - text:
+              de: Beides sind Revolutionen, weil sich etwas ändert.
+              en: Both are revolutions because something changes.
+            correct: false
+            info:
+              de: Änderung allein macht noch keine Revolution.
+              en: Change alone does not make a revolution.
+          - text:
+              de: Beides sind Reformen, weil niemand gestorben ist.
+              en: Both are reforms because no one died.
+            correct: false
+            info:
+              de: Ob Menschen starben, entscheidet das nicht. Entscheidend ist, ob die Ordnung abgelöst wird.
+              en: Whether people died does not decide it. What decides is whether the order is replaced.
+          - text:
+              de: Erst eine Reform von oben, dann eine Revolution.
+              en: First a reform from above, then a revolution.
+            correct: true
+            info:
+              de: Reform bessert die Ordnung, Revolution löst sie ab.
+              en: Reform improves the order, revolution replaces it.
+        explanation:
+          de: Eine Revolution ersetzt die Ordnung. Eine Reform bessert sie.
+          en: A revolution replaces the order. A reform improves it.
+      - id: ursache-anlass-folge
+        type: matching
+        text:
+          de: Ordne drei Dinge der Revolution von 1789 zu.
+          en: Match three things of the revolution of 1789.
+        pairs:
+          - left:
+              de: Die Schulden des Staates über viele Jahre
+              en: The state's debts over many years
+            right:
+              de: Ursache
+              en: Cause
+          - left:
+              de: Der hohe Brotpreis nach der schlechten Ernte
+              en: The high price of bread after the bad harvest
+            right:
+              de: Anlass
+              en: Trigger
+          - left:
+              de: Die Erklärung der Menschen- und Bürgerrechte
+              en: The Declaration of the Rights of Man and of the Citizen
+            right:
+              de: Folge
+              en: Consequence
+        explanation:
+          de: Ursachen wirken lange, der Anlass löst aus, Folgen kommen danach.
+          en: Causes work for a long time, the trigger sets off, consequences follow.
+      - id: revolution-immer-gewalt
+        type: single-choice
+        text:
+          de: "Ein Land wechselt ohne einen einzigen Toten seine Ordnung: Die Bürger setzen die Regierung ab und beschließen eine neue Verfassung. Ist das eine Revolution?"
+          en: "A country changes its order without a single death: citizens depose the government and pass a new constitution. Is that a revolution?"
+        options:
+          - text:
+              de: Ja, denn die ganze Ordnung wird umgewälzt.
+              en: Yes, because the whole order is overturned.
+            correct: true
+            info:
+              de: Gewalt gehört oft dazu, ist aber nicht das Merkmal.
+              en: Violence often belongs, but is not the feature.
+          - text:
+              de: Nein, denn ohne Tote ist es nur eine Reform.
+              en: No, because without deaths it is only a reform.
+            correct: false
+            info:
+              de: Hier wird die ganze Ordnung abgelöst. Das ist mehr als eine Reform.
+              en: Here the whole order is replaced. That is more than a reform.
+          - text:
+              de: Nein, denn eine Revolution braucht einen König, der gestürzt wird.
+              en: No, because a revolution needs a king who is overthrown.
+            correct: false
+            info:
+              de: Es kann auch eine andere Regierung sein.
+              en: It can also be another government.
+          - text:
+              de: Ja, aber nur, wenn es länger als ein Jahr dauert.
+              en: Yes, but only if it lasts longer than a year.
+            correct: false
+            info:
+              de: Die Dauer ist kein Merkmal.
+              en: Duration is not a feature.
+        explanation:
+          de: Entscheidend ist der Umbruch der Ordnung, nicht die Gewalt.
+          en: What is decisive is the upheaval of the order, not the violence.
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage
+      en: Judgement on the key question
+    blocks:
+      - type: text
+        text:
+          de: "Die **Leitfrage** dieses Kapitels war: Warum wurde aus der Unzufriedenheit in Frankreich eine Revolution, und wem nützte sie?"
+          en: "The **key question** of this chapter was: Why did unhappiness in France turn into a revolution, and who gained from it?"
+      - id: urteil-kapitel-2
+        type: single-choice
+        text:
+          de: "Welche Antwort auf die Leitfrage ist am besten begründet?"
+          en: "Which answer to the key question is best justified?"
+        options:
+          - text:
+              de: "Teures Brot allein führte dazu. Sie nützte allen Menschen in gleicher Weise."
+              en: "Dear bread alone led to it. It helped all people in the same way."
+            correct: false
+            info:
+              de: "Es gab auch alte Ursachen, und Frauen hatten weniger Rechte."
+              en: "There were also old causes, and women had fewer rights."
+          - text:
+              de: "Alte Ursachen und teures Brot. Sie nützte vor allem Männern des Dritten Standes."
+              en: "Old causes and dear bread. It helped mainly men of the Third Estate."
+            correct: true
+            info:
+              de: "Sie trennt Ursachen und Anlass und fragt, wem es nützte."
+              en: "It separates causes and trigger and asks who gained."
+          - text:
+              de: "Alte Ursachen und teures Brot. Sie nützte Frauen und Männern in gleicher Weise."
+              en: "Old causes and dear bread. It helped women and men in the same way."
+            correct: false
+            info:
+              de: "Frauen durften nicht wählen."
+              en: "Women could not vote."
+          - text:
+              de: "Die Pläne des Königs führten dazu. Sie nützte vor allem Adel und Klerus."
+              en: "The king's plans led to it. It helped mainly nobility and clergy."
+            correct: false
+            info:
+              de: "Adel und Klerus verloren Vorrechte."
+              en: "Nobility and clergy lost privileges."
+        explanation:
+          de: "Eine begründete Antwort trennt Ursache und Anlass und fragt, wem es nützte."
+          en: "A justified answer separates cause and trigger and asks who gained."
+      - type: open-task
+        id: lage-1789-erklaeren
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in Frankreich 1789 war und was die Menschen dazu brachte, sich gegen die alte Ordnung zu wehren."
+          en: "Describe in your own words what the situation in France was like in 1789 and what made people stand up against the old order."
+        points:
+          - text:
+              de: "Ich erkläre, dass Klerus und Adel Vorrechte hatten und der Dritte Stand die Last trug und kaum mitbestimmen durfte."
+              en: "I explain that clergy and nobility had privileges and that the Third Estate carried the burden and had hardly any say."
+            source: /revolution/ursachen/#erklaerung
+          - text:
+              de: "Ich erkläre, dass der Staat Schulden hatte, der König Geld brauchte und das Brot nach einer schlechten Ernte teuer war."
+              en: "I explain that the state had debts, the king needed money and bread was expensive after a bad harvest."
+            source: /revolution/ursachen/#erklaerung
+          - text:
+              de: "Ich erkläre, dass die Ideen der Aufklärung die Ordnung der Stände ungerecht erscheinen ließen."
+              en: "I explain that the ideas of the Enlightenment made the order of estates seem unfair."
+            source: /revolution/ursachen/#erklaerung
+          - text:
+              de: "Ich erkläre, was der Dritte Stand und die Menschen in Paris wollten und warum sie handelten."
+              en: "I explain what the Third Estate and the people of Paris wanted and why they acted."
+            source: /revolution/revolution-1789/#erklaerung
+          - text:
+              de: "Ich verbinde die Gründe in ganzen Sätzen, zum Beispiel mit „weil“ und „deshalb“."
+              en: 'I link the reasons in full sentences, for example with "because" and "so".'
+            kind: form
+        solution:
+          de: |
+            In Frankreich galt 1789 noch die Ordnung der Stände. Klerus und Adel hatten Vorrechte und wollten sie behalten. Der Dritte Stand, also Bürgertum, Bauern und alle anderen, zahlte fast alle Steuern und durfte kaum mitbestimmen. Die Ideen der Aufklärung sagten aber, dass alle Menschen frei und gleich sind.
+
+            Der Staat hatte hohe Schulden. Deshalb rief der König die Generalstände zusammen. Der Dritte Stand wollte mehr mitbestimmen. Weil der König das ablehnte, erklärte sich der Dritte Stand zur Nationalversammlung und schwor, bis zu einer Verfassung zusammenzubleiben.
+
+            Die Menschen in Paris hungerten, weil das Brot teuer war, und hatten Angst vor den Soldaten des Königs. Deshalb holten sie sich Waffen und stürmten die Bastille.
+          en: |
+            In 1789 the order of estates still held in France. Clergy and nobility had privileges and wanted to keep them. The Third Estate, that is, the middle class, farmers and everyone else, paid almost all the taxes and had hardly any say. But the ideas of the Enlightenment said that all people are free and equal.
+
+            The state had large debts. So the king called the Estates-General. The Third Estate wanted more say. Because the king refused, the Third Estate declared itself the National Assembly and swore to stay together until there was a constitution.
+
+            The people of Paris were hungry because bread was expensive, and they were afraid of the king's soldiers. So they got weapons and stormed the Bastille.

@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Wiederholung: Reich und Kaiserkrönung."
+  en: "Recap: the Empire and the imperial coronation."
+recap:
+  - geschichte/heiliges-roemisches-reich
+  - geschichte/kaiserkroenung-800
+scope:
+  de: |
+    Wiederholung: Das Heilige Römische Reich entstand, als Otto der Große, Herrscher über die deutschen Gebiete und Teile Italiens, 962 vom Papst zum Kaiser gekrönt wurde. Es war ein Verbund vieler Fürstentümer und Städte unter einem Kaiser (kurz: das Alte Reich). Im Jahr 800 krönte Papst Leo III. Karl den Großen in Rom zum Kaiser.
+  en: |
+    Recap: the Holy Roman Empire arose when Otto the Great, ruler of the German lands and parts of Italy, was crowned emperor by the pope in 962. It was an association of many principalities and towns under one emperor (in short: the Old Empire). In the year 800 Pope Leo III crowned Charlemagne emperor in Rome.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - **Entstehung des Heiligen Römischen Reiches:** Ich kann erklären, wie das Heilige Römische Reich entstand und was es war.
+
+        Es begann mit König Otto dem Großen: Er herrschte über die deutschen Gebiete und eroberte Teile Italiens, und 962 krönte ihn der Papst in Rom zum Kaiser. Aus seiner Herrschaft wurde das **Heilige Römische Reich**, kurz das Alte Reich.
+
+        Es war kein einheitlicher Staat. Zu ihm gehörten viele Städte und Fürstentümer, also Gebiete, in denen ein Fürst regierte. Über allen stand der Kaiser.
+
+        - **Kaiserkrönung im Jahr 800:** Ich kann sagen, wer Karl den Großen im Jahr 800 zum Kaiser krönte. Bei der Krönung setzte der Papst Karl die Krone auf.
+      en: |
+        Can you do this already?
+
+        - **Origin of the Holy Roman Empire:** I can explain how the Holy Roman Empire arose and what it was.
+
+        It began with King Otto the Great: he ruled the German lands and conquered parts of Italy, and in 962 the pope crowned him emperor in Rome. His rule grew into the **Holy Roman Empire**, in short the Old Empire.
+
+        It was not a single state. Many towns and principalities belonged to it, that is, areas ruled by a prince. The emperor stood above them all.
+
+        - **Imperial coronation in the year 800:** I can say who crowned Charlemagne emperor in the year 800. At the coronation the pope put the crown on Charlemagne.
+  - type: self-test
+    question:
+      de: Wer setzte Karl dem Großen im Jahr 800 die Kaiserkrone auf?
+      en: Who put the imperial crown on Charlemagne in the year 800?
+    options:
+      - text:
+          de: Der Papst
+          en: The pope
+        correct: true
+        info:
+          de: Leo III. krönte Karl in Rom.
+          en: Leo III crowned Charlemagne in Rome.
+      - text:
+          de: Karl selbst
+          en: Charlemagne himself
+        correct: false
+        info:
+          de: Das tat erst Napoleon im Jahr 1804.
+          en: Only Napoleon did that, in 1804.
